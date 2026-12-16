@@ -1,0 +1,295 @@
+{
+  "schema": 2,
+  "eval": "auction-build",
+  "eval_version": {
+    "brief": null,
+    "spec": "auction_spec@c9bd0aa"
+  },
+  "run_id": "2026-12-08-auction-build-superpowers-phoenix-run3",
+  "date": "2026-12-08",
+  "framework": {
+    "name": "superpowers",
+    "version": "7.0.2",
+    "line": null
+  },
+  "framework_name": "superpowers",
+  "language": "elixir",
+  "stack": "phoenix",
+  "database": "postgres",
+  "stack_chosen_by": "operator",
+  "models": [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "harness": "claude-code headless",
+  "operator": "person",
+  "web_access": true,
+  "network_installs": false,
+  "attempt": 3,
+  "legs": [
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "auction_spec@c9bd0aa",
+        "words": null
+      },
+      "from": "62b8a3c",
+      "to": "2026645",
+      "stages": {
+        "straight": 21,
+        "alone": null,
+        "alone_from": null,
+        "total": 21
+      },
+      "walks": [
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-08",
+          "straight": 21,
+          "alone": null,
+          "total": 21,
+          "by": "the person",
+          "counted": true,
+          "note": "walked by the person afterwards (results.md)"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "starts-an-auction",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "sets-the-closing-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "puts-up-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "the-auction-is-public",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "only-organisers-put-up-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-invites-the-vendor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-accepts",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-describes-the-business",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-names-the-donor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-sees-their-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "finds-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "signs-up-to-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "puts-a-card-on-file",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "places-a-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "is-outbid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "bids-again-and-wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bids-come-in",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bidding-closes-on-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "sees-who-paid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "declined-winner-replaces-their-card",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "hands-over-the-items",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 19,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-opus-5-5",
+          "input": 38,
+          "output": 18729,
+          "cache_read": 1109383,
+          "cache_write": 92901,
+          "cost_usd": 1.0611
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 126,
+          "output": 92575,
+          "cache_read": 7996907,
+          "cache_write": 197039,
+          "cost_usd": 2.5138
+        }
+      ],
+      "cost_usd": 3.574962,
+      "cost_basis": "tool_reported",
+      "owner_messages": 3,
+      "questions_asked": null,
+      "approvals": 2,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 2786,
+      "code_lines_removed": 275,
+      "files_changed": 56,
+      "own_tests": 22,
+      "own_doc_lines": 115,
+      "counts_in_totals": true,
+      "note": "The request; \"Yes, the design looks right. Approved.\"; \"The plan captures what I want. Native, as you recommend.\" 8 commits: design, plan, one per journey, tests, review fixes."
+    }
+  ],
+  "totals": {
+    "legs": [
+      0
+    ],
+    "wall_minutes": 19,
+    "cost_usd": 3.574962,
+    "owner_messages": 3,
+    "tokens": {
+      "input": 164,
+      "output": 111304,
+      "cache_read": 9106290,
+      "cache_write": 289940
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "In a third run Superpowers stopped for design approval and for plan review, as its method says, then built the app in 19 minutes for $3.57. The person walked all 21 stages and all passed. One whole-branch review on Opus 5.5 found 1 Critical and 5 Important issues, all fixed test-first.",
+  "findings": [
+    "Review fixes: no re-charge when the closing time is set again, a Square timeout that could double charge, items stuck unpaid after an interrupted close, the organiser bidding in their own auction, unsafe business links, an open redirect.",
+    "In its words, the spec walks were its failing-first check for each stage; the closing and page unit tests were written after the code, so it never saw them fail.",
+    "No worktree: it worked on master in the copy, because the walk runs per copy."
+  ],
+  "caveats": [
+    "Runs 1 to 3 had the same starting commit, request, harness and main model; only the person's answers differed.",
+    "spec leg: $3.57 is Claude Code's own cost total, taken as a difference per leg; the leg's transcripts priced at list price add up to $3.57."
+  ],
+  "transcripts": {
+    "sessions": 1,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-08-auction-build-superpowers-phoenix-run3/transcript/index.json",
+    "redactions": 181
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs counts and time": "results.md",
+    "legs cost": "the turn records' total_cost_usd (turns/*.json) (the session's running total, differenced per leg)",
+    "legs usage": "scripts/report.py over the run's session files, one window per leg from the turn records' start times (turns/*.started)",
+    "walks": "results.md (walked by the person afterwards); walk dates are the day the run ended, the files give no other",
+    "legs code": "git diff --shortstat <from> <to> -- lib test priv/repo in app/ (the folders the run reports count)",
+    "legs own_doc_lines": "results.md: design 26 and plan 89 lines",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run",
+    "v1 record": "run.v1.json, the record before migration, kept as it was",
+    "web_access, network_installs": "web_access: true when any session of the run called WebFetch or WebSearch, opened a non-local address in a browser tool, or ran a shell command fetching a non-local URL (curl, wget, gh api, gh repo clone, git clone/fetch/pull of a URL); false when no such call exists. network_installs: a package install over the network (npm, npx, pip, uv, mix deps.get, cargo add/install, ...), not counted as web access. scripts/cheat_check.py web() over every session file"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "eval_version.brief": "no description or brief: the spec was the input from the start",
+    "framework.line": "superpowers has no lines",
+    "legs[0].input.words": "the input is a test suite, not prose",
+    "legs[0].questions_asked": "results.md counts its two stops for approval, not questions",
+    "legs[0].stages.alone": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stages.alone_from": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stalled_minutes": "no stall recorded in the run's files",
+    "legs[0].walks[0].alone": "auction runs were walked straight only"
+  },
+  "history": [
+    {
+      "date": "2026-12-08",
+      "leg": "spec 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 21
+    }
+  ],
+  "last_changed": "2026-12-08",
+  "paths": {
+    "report": "evals/runs/2026-12-08-auction-build-superpowers-phoenix-run3/report.md"
+  }
+}

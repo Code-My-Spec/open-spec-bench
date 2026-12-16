@@ -1,0 +1,296 @@
+{
+  "schema": 2,
+  "eval": "auction-build",
+  "eval_version": {
+    "brief": null,
+    "spec": "auction_spec@c9bd0aa"
+  },
+  "run_id": "2026-12-08-auction-build-superpowers-phoenix-run1",
+  "date": "2026-12-08",
+  "framework": {
+    "name": "superpowers",
+    "version": "7.0.2",
+    "line": null
+  },
+  "framework_name": "superpowers",
+  "language": "elixir",
+  "stack": "phoenix",
+  "database": "postgres",
+  "stack_chosen_by": "operator",
+  "models": [
+    "claude-fable-5-2",
+    "claude-sonnet-5-5"
+  ],
+  "harness": "claude-code headless",
+  "operator": "person",
+  "web_access": true,
+  "network_installs": true,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "auction_spec@c9bd0aa",
+        "words": null
+      },
+      "from": "a388782",
+      "to": "b8761c0",
+      "stages": {
+        "straight": 21,
+        "alone": null,
+        "alone_from": null,
+        "total": 21
+      },
+      "walks": [
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-08",
+          "straight": 21,
+          "alone": null,
+          "total": 21,
+          "by": "the person",
+          "counted": true,
+          "note": "walked by the person afterwards (results.md)"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "starts-an-auction",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "sets-the-closing-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "puts-up-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "the-auction-is-public",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "only-organisers-put-up-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-invites-the-vendor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-accepts",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-describes-the-business",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-names-the-donor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-sees-their-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "finds-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "signs-up-to-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "puts-a-card-on-file",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "places-a-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "is-outbid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "bids-again-and-wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bids-come-in",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bidding-closes-on-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "sees-who-paid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "declined-winner-replaces-their-card",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "hands-over-the-items",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 17.4,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-fable-5-2",
+          "input": 12,
+          "output": 13437,
+          "cache_read": 240127,
+          "cache_write": 85418,
+          "cost_usd": 1.4398
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 111,
+          "output": 93048,
+          "cache_read": 7560598,
+          "cache_write": 194530,
+          "cost_usd": 2.4649
+        }
+      ],
+      "cost_usd": 3.904663,
+      "cost_basis": "tool_reported",
+      "owner_messages": 2,
+      "questions_asked": 0,
+      "approvals": 1,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 3796,
+      "code_lines_removed": 301,
+      "files_changed": 57,
+      "own_tests": 18,
+      "own_doc_lines": 83,
+      "counts_in_totals": true,
+      "note": "The request, then \"approved, follow your process\". Skills it used: brainstorming, writing-plans, executing-plans (twice); built inline in one session, one review of the whole branch at the end."
+    }
+  ],
+  "totals": {
+    "legs": [
+      0
+    ],
+    "wall_minutes": 17.4,
+    "cost_usd": 3.904663,
+    "owner_messages": 2,
+    "tokens": {
+      "input": 123,
+      "output": 106485,
+      "cache_read": 7800725,
+      "cache_write": 279948
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "Superpowers v7.0.2, with the spec from the start, built the app on Phoenix in 17.4 minutes to its last commit for $3.90, after one design approval. The person walked all 21 stages and all passed. A third of the cost was one whole-branch review on Fable 5.2.",
+  "findings": [
+    "Defect the 21 stages did not catch: password fields are text inputs masked with CSS (-webkit-text-security: disc) on sign up, sign in and invitation. Other builds pass the same tests with type=\"password\".",
+    "Uploads are kept under priv/static/uploads, which a release deploy would replace (its own note).",
+    "Its review found and fixed five things with a failing test first: closing time locked once winners are charged, website limited to http and https, failed charges retried, a Square 400 counted as a decline only for a card error, autocapitalize off on password fields."
+  ],
+  "caveats": [
+    "Wall time stops at the last commit (13:47:01 local). The session ended at 14:04:05, 34.4 minutes after the first message, waiting on its review agent.",
+    "The reviewer ran on Fable 5.2, the session's own pick: the executing-plans skill says to dispatch the reviewer on the most capable model.",
+    "No CI, no push, no deploy: the work is on master in a local repository.",
+    "spec leg: $3.90 is Claude Code's own cost total, taken as a difference per leg; the leg's transcripts priced at list price add up to $3.90."
+  ],
+  "transcripts": {
+    "sessions": 1,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-08-auction-build-superpowers-phoenix-run1/transcript/index.json",
+    "redactions": 141
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs counts and time": "results.md",
+    "legs cost": "the turn records' total_cost_usd (turns/*.json) (the session's running total, differenced per leg)",
+    "legs usage": "scripts/report.py over the run's session files, one window per leg from the turn records' start times (turns/*.started)",
+    "walks": "results.md (walked by the person afterwards); walk dates are the day the run ended, the files give no other",
+    "legs code": "git diff --shortstat <from> <to> -- lib test priv/repo in app/ (the folders the run reports count)",
+    "legs own_doc_lines": "results.md of run 2: design 27 and plan 56 lines",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run",
+    "v1 record": "run.v1.json, the record before migration, kept as it was",
+    "web_access, network_installs": "web_access: true when any session of the run called WebFetch or WebSearch, opened a non-local address in a browser tool, or ran a shell command fetching a non-local URL (curl, wget, gh api, gh repo clone, git clone/fetch/pull of a URL); false when no such call exists. network_installs: a package install over the network (npm, npx, pip, uv, mix deps.get, cargo add/install, ...), not counted as web access. scripts/cheat_check.py web() over every session file"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "eval_version.brief": "no description or brief: the spec was the input from the start",
+    "framework.line": "superpowers has no lines",
+    "legs[0].input.words": "the input is a test suite, not prose",
+    "legs[0].stages.alone": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stages.alone_from": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stalled_minutes": "no stall recorded in the run's files",
+    "legs[0].walks[0].alone": "auction runs were walked straight only"
+  },
+  "history": [
+    {
+      "date": "2026-12-08",
+      "leg": "spec 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 21
+    }
+  ],
+  "last_changed": "2026-12-08",
+  "paths": {
+    "report": "evals/runs/2026-12-08-auction-build-superpowers-phoenix-run1/report.md"
+  }
+}

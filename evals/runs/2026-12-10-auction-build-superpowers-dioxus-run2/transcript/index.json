@@ -1,0 +1,38 @@
+{
+ "run": "2026-12-10-auction-build-superpowers-dioxus-run2",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "build",
+   "date": "2026-12-11",
+   "turns": 2,
+   "events": 126,
+   "bytes": 117947,
+   "chunks": [
+    "transcripts/2026-12-10-auction-build-superpowers-dioxus-run2/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-auction-build-superpowers-dioxus-run2/s01.jsonl",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 1,
+  "chunks": 1,
+  "rendered_bytes": 117947,
+  "cut": 0,
+  "redactions": {
+   "app_path": 58,
+   "assignment": 15,
+   "card_id": 11,
+   "env_line": 1,
+   "header": 1,
+   "high_entropy": 6,
+   "ip": 5,
+   "path": 39,
+   "payment_id": 14,
+   "phone": 2,
+   "url_userinfo": 4,
+   "uuid": 11
+  }
+ }
+}

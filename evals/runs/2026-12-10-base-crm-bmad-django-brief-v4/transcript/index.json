@@ -1,0 +1,454 @@
+{
+ "run": "2026-12-10-base-crm-bmad-django-brief-v4",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "bmad",
+   "date": "2026-12-10",
+   "turns": 3,
+   "events": 22,
+   "bytes": 22848,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s01.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s02",
+   "label": "bmad-agent-pm",
+   "date": "2026-12-10",
+   "turns": 4,
+   "events": 46,
+   "bytes": 41877,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s02.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s03",
+   "label": "bmad-agent-architect",
+   "date": "2026-12-10",
+   "turns": 2,
+   "events": 22,
+   "bytes": 18824,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s03/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s03.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s04",
+   "label": "bmad-agent-po",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 58,
+   "bytes": 66893,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s04/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s04.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s05",
+   "label": "bmad-agent-dev",
+   "date": "2026-12-10",
+   "turns": 3,
+   "events": 102,
+   "bytes": 99790,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s05/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s05.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 60,
+     "t": 2131.0
+    }
+   ]
+  },
+  {
+   "session": "s06",
+   "label": "agent: general-purpose / Build ticket 1.1",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 40,
+   "bytes": 36756,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s06/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s06.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s07",
+   "label": "agent: general-purpose / Implement plan",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 18,
+   "bytes": 18936,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s07/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s07.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s08",
+   "label": "agent: general-purpose / Quick code review",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 8,
+   "bytes": 9047,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s08/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s08.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s09",
+   "label": "agent: general-purpose / Build ticket 1.2",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 39,
+   "bytes": 39163,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s09/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s09.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s10",
+   "label": "agent: general-purpose / Implement ticket 1.2 plan",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 14,
+   "bytes": 14216,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s10/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s10.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s11",
+   "label": "agent: general-purpose / Quick code review ticket 1.2",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 14,
+   "bytes": 11760,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s11/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s11.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s12",
+   "label": "agent: general-purpose / Build ticket 2.1",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 47,
+   "bytes": 47138,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s12/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s12.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s13",
+   "label": "agent: general-purpose / Implement ticket 2.1 plan",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 18,
+   "bytes": 20819,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s13/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s13.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s14",
+   "label": "agent: general-purpose / Quick code review",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 8,
+   "bytes": 8018,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s14/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s14.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s15",
+   "label": "agent: general-purpose / Build ticket 2.2",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 33,
+   "bytes": 34602,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s15/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s15.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s16",
+   "label": "agent: general-purpose / Quick code review",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 16,
+   "bytes": 14432,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s16/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s16.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s17",
+   "label": "agent: general-purpose / Build ticket 3.1",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 39,
+   "bytes": 39242,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s17/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s17.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s18",
+   "label": "agent: general-purpose / Implement deals plan",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 21,
+   "bytes": 20835,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s18/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s18.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s19",
+   "label": "agent: general-purpose / Quick code review",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 10,
+   "bytes": 10865,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s19/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s19.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s20",
+   "label": "agent: general-purpose / Build ticket 3.2",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 37,
+   "bytes": 35940,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s20/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s20.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s21",
+   "label": "agent: general-purpose / Quick code review",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 12,
+   "bytes": 10654,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s21/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s21.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s22",
+   "label": "agent: general-purpose / Build ticket 4.1",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 39,
+   "bytes": 39741,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s22/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s22.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s23",
+   "label": "agent: general-purpose / Implement follow-ups plan",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 22,
+   "bytes": 23709,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s23/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s23.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s24",
+   "label": "agent: general-purpose / Quick code review",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 12,
+   "bytes": 14214,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s24/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s24.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s25",
+   "label": "agent: general-purpose / Build ticket 4.2",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 40,
+   "bytes": 38369,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s25/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s25.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s26",
+   "label": "agent: general-purpose / Implement ticket 4.2 plan",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 22,
+   "bytes": 21244,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s26/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s26.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s27",
+   "label": "agent: general-purpose / Quick review of diff",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 10,
+   "bytes": 10241,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s27/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s27.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s28",
+   "label": "agent: general-purpose / Build ticket 5.1",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 40,
+   "bytes": 39535,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s28/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s28.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s29",
+   "label": "agent: general-purpose / Implement plan 5.1",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 14,
+   "bytes": 15073,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s29/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s29.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s30",
+   "label": "agent: general-purpose / Quick review of 5.1 diff",
+   "date": "2026-12-10",
+   "turns": 1,
+   "events": 12,
+   "bytes": 13692,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s30/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-bmad-django-brief-v4/s30.jsonl",
+   "parent": "s05",
+   "leg": "brief 1"
+  }
+ ],
+ "stats": {
+  "sessions": 30,
+  "chunks": 30,
+  "rendered_bytes": 838473,
+  "cut": 0,
+  "redactions": {
+   "app_path": 759,
+   "assignment": 61,
+   "email": 101,
+   "env_line": 19,
+   "handle": 1,
+   "high_entropy": 1,
+   "known_name": 57,
+   "known_value": 14,
+   "name_again": 5,
+   "name_pair": 2,
+   "path": 68
+  }
+ }
+}

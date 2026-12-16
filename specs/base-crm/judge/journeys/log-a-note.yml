@@ -1,0 +1,10 @@
+slug: log-a-note
+title: "Log a note on a contact"
+starts_on: the seed, signed in as Maya
+stages:
+  - id: adds-a-note
+    name: Add
+    done_when: "Saving Wants logo by March, hates green on Priya Shah's page shows it at the top with Maya Hollis and today's date"
+  - id: seen-by-the-team
+    name: Seen by the team
+    done_when: "Signed in as Sam, Priya's page shows the same note, newest first above the seeded note"

@@ -1,0 +1,40 @@
+{
+ "run": "2026-12-08-auction-build-superpowers-phoenix-run2",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "build",
+   "date": "2026-12-08",
+   "turns": 1,
+   "events": 52,
+   "bytes": 54319,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-superpowers-phoenix-run2/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-superpowers-phoenix-run2/s01.jsonl",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 1,
+  "chunks": 1,
+  "rendered_bytes": 54319,
+  "cut": 0,
+  "redactions": {
+   "app_path": 24,
+   "assignment": 9,
+   "card_id": 9,
+   "dom_id": 1,
+   "env_line": 1,
+   "high_entropy": 5,
+   "keyword_value": 2,
+   "known_value": 1,
+   "local_host": 1,
+   "payment_id": 7,
+   "phone": 2,
+   "token_prefix": 2,
+   "url_userinfo": 1,
+   "uuid": 3
+  }
+ }
+}

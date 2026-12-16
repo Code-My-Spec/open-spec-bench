@@ -1,0 +1,43 @@
+# A run's app, raw transcripts, working files and walk state stay on disk beside the run, never in git.
+# Of a run's folder only the published record is tracked: run.json, report.md and the redacted transcript/
+# (whole-session files and index.json; its chunked copies repeat them, evals/SCHEMA.md).
+evals/runs/*/*
+!evals/runs/*/run.json
+!evals/runs/*/report.md
+!evals/runs/*/transcript/
+evals/runs/*/transcript/*/
+evals/runs/*/app/
+evals/runs/*/app-*/
+evals/runs/*/copies/
+evals/runs/*/plant/
+evals/runs/*/source/
+evals/runs/*/walk/
+evals/runs/*/leg-walk/
+evals/runs/*/walk-to-spec/
+evals/runs/*/turns/
+evals/runs/*/sessions.log
+evals/runs/*/session-id
+evals/runs/*/.home/
+evals/runs/*/base/
+evals/runs/*/walks/stack-walk/state/
+evals/runs/*/db-seed/*.log
+evals/runs/*/to-spec-walk/*.log
+evals/runs/.current
+# A new run's raw transcripts: never in git. The published runs' redacted transcript/ is tracked (evals/SCHEMA.md).
+evals/runs/*/transcripts/
+# Rendered transcripts and the redactor's private side files.
+rendered/
+# The site bundle export_site.py writes.
+site/
+# The other tools' pinned installs (scripts/evalrun.py puts them there).
+frameworks/
+results.csv
+node_modules/
+test-results/
+playwright-report/
+__pycache__/
+.env
+.env.*
+*.db
+*.db-*
+.DS_Store

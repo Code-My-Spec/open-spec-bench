@@ -1,0 +1,52 @@
+{
+ "run": "2026-12-13-base-crm-openspec-open-1",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "openspec-propose",
+   "date": "2026-12-13",
+   "turns": 5,
+   "events": 98,
+   "bytes": 108574,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-openspec-open-1/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-openspec-open-1/s01.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 76,
+     "t": 1140.6
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "sessions": 1,
+  "chunks": 1,
+  "rendered_bytes": 108574,
+  "cut": 0,
+  "redactions": {
+   "app_path": 128,
+   "assignment": 21,
+   "credit": 2,
+   "handle": 4,
+   "identity": 11,
+   "ip": 11,
+   "known_value": 3,
+   "local_host": 8,
+   "path": 8,
+   "url_userinfo": 1,
+   "uuid": 1
+  }
+ }
+}

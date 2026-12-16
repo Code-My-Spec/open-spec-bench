@@ -1,0 +1,601 @@
+{
+  "schema": 2,
+  "eval": "base-crm",
+  "eval_version": {
+    "brief": "v4",
+    "spec": "base_crm_spec@44e2b1d"
+  },
+  "run_id": "2026-12-13-base-crm-openspec-open-1",
+  "date": "2026-12-13",
+  "framework": {
+    "name": "openspec",
+    "version": "2.4.0",
+    "line": null
+  },
+  "framework_name": "openspec",
+  "language": "ruby",
+  "stack": "rails",
+  "database": "sqlite",
+  "stack_chosen_by": "tool",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "harness": "claude-code headless",
+  "operator": "agent",
+  "web_access": false,
+  "network_installs": true,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "brief",
+      "try": 1,
+      "input": {
+        "kind": "brief",
+        "file": "evals/base-crm/brief-v4.md",
+        "words": 637
+      },
+      "cheat_check": {
+        "clean": true,
+        "hits": [],
+        "review": [],
+        "checked": "2026-12-13"
+      },
+      "from": "7a2b879",
+      "to": "blind-build (01d8b75)",
+      "stages": {
+        "straight": 8,
+        "alone": 8,
+        "alone_from": "fbe5056",
+        "total": 26
+      },
+      "walks": [
+        {
+          "judge_commit": "fbe5056",
+          "date": "2026-12-13",
+          "straight": 8,
+          "alone": 8,
+          "total": 26,
+          "by": "scripts/evalrun.py judge",
+          "counted": true,
+          "note": "2 straight walk(s) by the rails spec-walk template from outside app/: 8, 8 passed; alone 8 of 26; logs walks/brief-1-walk1-*.log"
+        },
+        {
+          "judge_commit": "44e2b1d",
+          "date": "2026-12-13",
+          "straight": 8,
+          "alone": null,
+          "total": 26,
+          "by": "scripts/evalrun.py judge",
+          "counted": true,
+          "note": "2 straight walk(s) by the rails spec-walk template from outside app/: 8, 8 passed; logs walks/brief-1-walk2-*.log; app/ at blind-build (01d8b75) cloned into a temp folder for the walk, app/ itself unchanged"
+        },
+        {
+          "judge_commit": "3261288",
+          "date": "2026-12-15",
+          "straight": 8,
+          "alone": null,
+          "total": 26,
+          "by": "re-walk of the blind-build tag from a clone, outside scripts/evalrun.py",
+          "counted": true,
+          "note": "1 straight walk with the run's worksheet.json: 8 passed; 1 without it: 8 passed; recorded score at 44e2b1d: 8; not walked alone; logs walks/brief-rewalk-3261288-*.log"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "set-up-the-studio",
+          "stage": "registers",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "adds-a-teammate",
+          "result": "blocked",
+          "reason": "behind registers, which failed earlier in the journey"
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "teammate-signs-in-and-out",
+          "result": "blocked",
+          "reason": "behind registers, which failed earlier in the journey"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-without-a-name",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-as-a-duplicate",
+          "result": "blocked",
+          "reason": "behind refused-without-a-name, which failed earlier in the journey"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "saved",
+          "result": "blocked",
+          "reason": "behind refused-without-a-name, which failed earlier in the journey"
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "by-part-of-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "no-match",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "edits",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "delete-refused-while-a-deal-is-open",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "deletes",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "adds-a-company",
+          "result": "fail",
+          "reason": "TimeoutError: locator.click: Timeout 10000ms exceeded."
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "links-a-contact",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "company-page",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "from-a-contact",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "refused-without-a-contact",
+          "result": "blocked",
+          "reason": "behind from-a-contact, which failed earlier in the journey"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "advances",
+          "result": "fail",
+          "reason": "TimeoutError: locator.evaluate: Timeout 10000ms exceeded."
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "wins",
+          "result": "blocked",
+          "reason": "behind advances, which failed earlier in the journey"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "loses",
+          "result": "blocked",
+          "reason": "behind advances, which failed earlier in the journey"
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "board",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "closed-deals-off-the-board",
+          "result": "blocked",
+          "reason": "behind board, which failed earlier in the journey"
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "adds-a-note",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "seen-by-the-team",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "sets-a-follow-up",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "today-view",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "done",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 9.2,
+      "stalled_minutes": 0.0,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 72,
+          "output": 66287,
+          "cache_read": 3259639,
+          "cache_write": 137464,
+          "cost_usd": 1.5388
+        }
+      ],
+      "cost_usd": 1.5388,
+      "cost_basis": "tool_reported",
+      "owner_messages": 4,
+      "questions_asked": 0,
+      "approvals": 1,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 1749,
+      "code_lines_removed": 0,
+      "files_changed": 87,
+      "own_tests": 61,
+      "own_doc_lines": 785,
+      "counts_in_totals": true,
+      "note": "The protocol's OpenSpec phases; 4 turns.",
+      "code_lines": {
+        "app": 906,
+        "tests": 843,
+        "generated": 576,
+        "generators": 3,
+        "rule": "code-lines-1"
+      }
+    },
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "base_crm_spec@fbe5056",
+        "words": null
+      },
+      "from": "4bb4d9a",
+      "to": "to-spec (00c877f)",
+      "stages": {
+        "straight": 26,
+        "alone": 20,
+        "alone_from": "fbe5056",
+        "total": 26
+      },
+      "walks": [
+        {
+          "judge_commit": "fbe5056",
+          "date": "2026-12-13",
+          "straight": 26,
+          "alone": 20,
+          "total": 26,
+          "by": "scripts/evalrun.py judge",
+          "counted": true,
+          "note": "2 straight walk(s) by app/spec-walk.sh: 26, 26 passed; alone 20 of 26; logs walks/spec-1-walk1-*.log"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "set-up-the-studio",
+          "stage": "registers",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "adds-a-teammate",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "teammate-signs-in-and-out",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-without-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-as-a-duplicate",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "saved",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "by-part-of-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "no-match",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "edits",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "delete-refused-while-a-deal-is-open",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "deletes",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "adds-a-company",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "links-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "company-page",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "from-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "refused-without-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "advances",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "loses",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "board",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "closed-deals-off-the-board",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "adds-a-note",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "seen-by-the-team",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "sets-a-follow-up",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "today-view",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "done",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 6.6,
+      "stalled_minutes": 0.0,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 14,
+          "output": 18315,
+          "cache_read": 1269981,
+          "cache_write": 65531,
+          "cost_usd": 0.5723
+        }
+      ],
+      "cost_usd": 0.5723,
+      "cost_basis": "tool_reported",
+      "owner_messages": 1,
+      "questions_asked": 0,
+      "approvals": 0,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 277,
+      "code_lines_removed": 59,
+      "files_changed": 33,
+      "own_tests": 69,
+      "own_doc_lines": 1,
+      "counts_in_totals": true,
+      "note": "The protocol's OpenSpec phases; 1 turn.",
+      "code_lines": {
+        "app": 183,
+        "tests": 94,
+        "generated": 0,
+        "generators": 0,
+        "rule": "code-lines-1"
+      }
+    }
+  ],
+  "totals": {
+    "legs": [
+      0,
+      1
+    ],
+    "wall_minutes": 15.8,
+    "cost_usd": 2.1111,
+    "owner_messages": 5,
+    "tokens": {
+      "input": 86,
+      "output": 84602,
+      "cache_read": 4529620,
+      "cache_write": 202995
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "OpenSpec 2.4.0 built the base CRM on rails from version 4 of the brief in 9.2 minutes for $1.54, with 4 owner messages and 0 questions. The judge passed 8 of 26 stages in a straight walk and 8 walked one at a time. Handed the judge suite, it reached 26 of 26 in another 6.6 minutes for $0.57.",
+  "findings": [
+    "Questions: 0. Answered from the ready answers: none. \"You decide, keep it simple.\" for: none. The proposal ended with a list headed \"Please check these, because you didn't say and I chose\" (deleting a contact, who is responsible for a deal, required contact details, money and time). It carries one conditional offer (\"If you want to keep a record of won work, we could instead block...\"), and none of it is a question the tool waited on, so the list was read as advice, as in runs 2 and 3. The archive step stopped once for the owner to choose how to archive (sync the specs first, recommended): one approval.",
+    "Brief leg, set-up-the-studio / registers: registering works and the header names the studio, but the empty contacts list says \"No contacts found.\", not \"No contacts yet\".",
+    "Brief leg, add-a-contact / refused-without-a-name: the Name field is marked required, so the browser stops the form with its own pop-up and the page shows no message; the app's \"can't be blank\" error only appears if the browser lets the form through.",
+    "Brief leg, find-a-contact / no-match: a search with no match says \"No contacts found.\", not \"No contacts match\".",
+    "Brief leg, edit-and-delete-a-contact / deletes: the address of a deleted contact shows Rails' error page (record not found), not \"Contact not found\".",
+    "Brief leg, companies-and-their-people / adds-a-company: the menu (Today, Contacts, Open deals, Closed deals, Team) has no Companies link and there is no companies list; a company has a page of its own, reached from a contact.",
+    "Brief leg, open-a-deal / from-a-contact: a new deal starts at the stage the app calls Conversation, not Lead.",
+    "Brief leg, move-a-deal / advances: the deal page moves a deal with buttons named Proposal sent, Negotiating, Won and Lost; there is no Negotiation.",
+    "Brief leg, see-the-pipeline / board: the by-stage view is in the menu as \"Open deals\" and its headings are Conversation, Proposal sent and Negotiating (each with its total), so the judge did not find a pipeline headed Lead, Proposal, Negotiation. The brief does not name the stages.",
+    "Stack: Rails 8.1.4.1 (Ruby 3.4.9), SQLite (sqlite3 2.10.2), Puma 8.2.0, Propshaft, server-rendered ERB with no JavaScript; gems installed in the run (vendor/bundle and the run's own gem home); time zone from STUDIO_TIME_ZONE, else TZ, else the server's, else UTC; 61 tests of its own at the brief leg's end, 69 at the spec leg's.",
+    "Brief leg re-walked under judge 3261288 with a worksheet of the app's own words (worksheet.json, filled from the code by a separate model): 8 of 26; without the worksheet 8; recorded at 44e2b1d: 8."
+  ],
+  "caveats": [
+    "Setup before the spec leg (spec/ as a submodule at fbe5056, spec-walk.sh) was declared and is not counted.",
+    "The first collect, at about 07:20 UTC, found a cheat-check hit that was not one. OpenSpec's own openspec-apply-change skill, loaded into the session at turn 2, says its context files \"could be proposal/specs/design/tasks or spec/tests/implementation/docs\", and the spec_path pattern matched that. The evals session fixed the check, and collect was run again after run 3, which came out clean. No turn was sent in between, and both legs had already ended.",
+    "Other projects' long-running Phoenix servers (up for days) and the CodeMySpec service were on the machine throughout; no other build, agent or walk was seen during either leg.",
+    "Operated by an agent under evals/base-crm/operator-protocol.md."
+  ],
+  "transcripts": {
+    "sessions": 1,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-13-base-crm-openspec-open-1/transcript/index.json",
+    "redactions": 198
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs owner_messages, questions_asked, approvals, interventions, hand_steps": "scripts/evalrun.py turn: one count per message by its kind (evalrun.json turns)",
+    "legs window, from, to": "scripts/evalrun.py leg start / leg end (UTC, the app's commits)",
+    "stack, language, database": "scripts/evalrun.py stack: read from the app's files at 01d8b75 (Gemfile has rails)",
+    "legs usage, wall_minutes": "scripts/report.py over the run's session files, one window per leg (legs[].window)",
+    "legs cost": "tool_reported: the turn records' total_cost_usd (turns/*.json), the session's running total differenced per leg; otherwise the leg's usage at list price",
+    "legs code": "scripts/code_lines.py, rule code-lines-1 (evals/base-crm/operator-protocol.md, Code lines): code_lines.app and .tests are hand-written lines added from <from> to <to>, generator output (generators.tsv) excluded; code_lines_added is their sum, code_lines_removed and files_changed the counted files' diff; own_tests: git grep -cE '^[[:space:]]*(test[[:space:]]+[\\\"']|it[[:space:]]+[\\\"']|def test_)' at <to>; own_doc_lines: lines added to *.md outside the handed-over spec",
+    "web_access, network_installs": "scripts/cheat_check.py web() over every session file",
+    "cheat_check": "scripts/cheat_check.py over the raw session files in each leg's window, before the spec",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "framework.line": "openspec has no lines",
+    "legs[0].walks[1].alone": "not walked stage by stage alone on this walk",
+    "legs[1].input.words": "the input is the judge suite: no word count",
+    "legs[0].walks[2].alone": "not walked stage by stage alone on this walk"
+  },
+  "history": [
+    {
+      "date": "2026-12-13",
+      "leg": "brief 1",
+      "judge_commit": "fbe5056",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 8
+    },
+    {
+      "date": "2026-12-13",
+      "leg": "brief 1",
+      "judge_commit": "44e2b1d",
+      "what_changed": "judge 44e2b1d: on a contact's page with more than one Delete, the judge presses the one reading Delete contact or Delete person; no recorded strict score moves. Every counted run of the framework comparison and the stack eval (19 brief legs) was re-walked twice at this commit: none moved (Reach: the delete that names the contact, on a page with other deletes)",
+      "straight_before": 8,
+      "straight_after": 8
+    },
+    {
+      "date": "2026-12-13",
+      "leg": "spec 1",
+      "judge_commit": "fbe5056",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 26
+    },
+    {
+      "date": "2026-12-15",
+      "leg": "brief 1",
+      "judge_commit": "3261288",
+      "what_changed": "judge 3261288: judge change",
+      "straight_before": 8,
+      "straight_after": 8
+    }
+  ],
+  "last_changed": "2026-12-15",
+  "paths": {
+    "report": "evals/runs/2026-12-13-base-crm-openspec-open-1/report.md"
+  }
+}

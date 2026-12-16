@@ -1,0 +1,10 @@
+slug: find-a-contact
+title: "Find a contact"
+starts_on: the seed, signed in as Maya
+stages:
+  - id: by-part-of-a-name
+    name: Search by part of a name
+    done_when: "Typing pri lists Priya Shah only"
+  - id: no-match
+    name: No match
+    done_when: "Typing zzz shows No contacts match"

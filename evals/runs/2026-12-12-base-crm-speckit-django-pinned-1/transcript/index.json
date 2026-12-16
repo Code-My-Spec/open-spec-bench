@@ -1,0 +1,49 @@
+{
+ "run": "2026-12-12-base-crm-speckit-django-pinned-1",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "speckit-constitution",
+   "date": "2026-12-12",
+   "turns": 11,
+   "events": 122,
+   "bytes": 140267,
+   "chunks": [
+    "transcripts/2026-12-12-base-crm-speckit-django-pinned-1/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-12-base-crm-speckit-django-pinned-1/s01.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 90,
+     "t": 1687.7
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "sessions": 1,
+  "chunks": 1,
+  "rendered_bytes": 140267,
+  "cut": 0,
+  "redactions": {
+   "app_path": 82,
+   "assignment": 10,
+   "email": 8,
+   "env_line": 5,
+   "high_entropy": 1,
+   "known_value": 6,
+   "path": 13,
+   "uuid": 2
+  }
+ }
+}

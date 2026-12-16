@@ -1,0 +1,10 @@
+slug: open-a-deal
+title: "Open a deal"
+starts_on: the seed, signed in as Maya
+stages:
+  - id: from-a-contact
+    name: Create from a contact
+    done_when: "On Lena Fox's page, saving Fox portraits site, $2,000 shows it on her page at stage Lead, owner Maya Hollis"
+  - id: refused-without-a-contact
+    name: Refused without a contact
+    done_when: "Saving a deal from the deals page with no contact shows Contact can't be blank and no deal is created"

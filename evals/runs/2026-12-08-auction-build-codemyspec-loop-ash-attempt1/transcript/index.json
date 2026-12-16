@@ -1,0 +1,214 @@
+{
+ "run": "2026-12-08-auction-build-codemyspec-loop-ash-attempt1",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "main",
+   "date": "2026-12-08",
+   "turns": 63,
+   "events": 141,
+   "bytes": 168300,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s01.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s02",
+   "label": "build",
+   "date": "2026-12-08",
+   "turns": 4,
+   "events": 12,
+   "bytes": 22944,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s02.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s03",
+   "label": "organiser-starts-an-auction",
+   "date": "2026-12-08",
+   "turns": 91,
+   "events": 141,
+   "bytes": 290121,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s03/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s03.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s04",
+   "label": "organiser-starts-an-auction",
+   "date": "2026-12-08",
+   "turns": 15,
+   "events": 33,
+   "bytes": 70365,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s04/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s04.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s05",
+   "label": "vendor-joins-the-auction",
+   "date": "2026-12-08",
+   "turns": 29,
+   "events": 70,
+   "bytes": 161956,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s05/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s05.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s06",
+   "label": "vendor-joins-the-auction",
+   "date": "2026-12-08",
+   "turns": 11,
+   "events": 19,
+   "bytes": 36214,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s06/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s06.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s07",
+   "label": "close-gaps-organiser-starts-an-auction",
+   "date": "2026-12-08",
+   "turns": 43,
+   "events": 81,
+   "bytes": 154202,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s07/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s07.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s08",
+   "label": "close-gaps-organiser-starts-an-auction",
+   "date": "2026-12-08",
+   "turns": 8,
+   "events": 16,
+   "bytes": 36086,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s08/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s08.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s09",
+   "label": "parent-bids-and-wins",
+   "date": "2026-12-08",
+   "turns": 16,
+   "events": 47,
+   "bytes": 115309,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s09/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s09.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s10",
+   "label": "parent-bids-and-wins",
+   "date": "2026-12-08",
+   "turns": 8,
+   "events": 16,
+   "bytes": 29061,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s10/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s10.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s11",
+   "label": "check-vendor-joins-spec-walk",
+   "date": "2026-12-08",
+   "turns": 27,
+   "events": 44,
+   "bytes": 90859,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s11/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s11.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s12",
+   "label": "check-vendor-joins-spec-walk",
+   "date": "2026-12-08",
+   "turns": 14,
+   "events": 18,
+   "bytes": 41222,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s12/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s12.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s13",
+   "label": "organiser-closes-and-hands-over",
+   "date": "2026-12-08",
+   "turns": 73,
+   "events": 96,
+   "bytes": 229603,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s13/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s13.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s14",
+   "label": "organiser-closes-and-hands-over",
+   "date": "2026-12-08",
+   "turns": 10,
+   "events": 12,
+   "bytes": 39713,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s14/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/s14.jsonl",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 14,
+  "chunks": 14,
+  "rendered_bytes": 1485955,
+  "cut": 0,
+  "redactions": {
+   "app_path": 381,
+   "assignment": 31,
+   "card_id": 10,
+   "credit": 1,
+   "dom_id": 3,
+   "email": 5,
+   "env_line": 4,
+   "handle": 2,
+   "high_entropy": 7,
+   "identity": 15,
+   "keyword_value": 2,
+   "known_value": 63,
+   "local_host": 2,
+   "path": 86,
+   "payment_id": 6,
+   "token_prefix": 8,
+   "tool_id": 656,
+   "url_userinfo": 1,
+   "uuid": 32
+  }
+ }
+}

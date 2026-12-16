@@ -1,0 +1,631 @@
+{
+  "schema": 2,
+  "eval": "base-crm",
+  "eval_version": {
+    "brief": "v4",
+    "spec": "base_crm_spec@4c498fc"
+  },
+  "run_id": "2026-12-10-base-crm-codemyspec-factory-prod",
+  "date": "2026-12-10",
+  "framework": {
+    "name": "codemyspec",
+    "version": null,
+    "line": "factory"
+  },
+  "framework_name": "codemyspec",
+  "language": "elixir",
+  "stack": "ash",
+  "database": "postgres",
+  "stack_chosen_by": "scaffold",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "harness": "codemyspec plant",
+  "operator": null,
+  "web_access": false,
+  "network_installs": false,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "brief",
+      "try": 1,
+      "input": {
+        "kind": "brief",
+        "file": "evals/base-crm/brief-v4.md",
+        "words": 637
+      },
+      "from": "12228ab",
+      "to": "blind-build (7ad097c)",
+      "stages": {
+        "straight": 0,
+        "alone": 0,
+        "alone_from": "e758fde",
+        "total": 26
+      },
+      "walks": [
+        {
+          "judge_commit": "e758fde",
+          "date": "2026-12-10",
+          "straight": 0,
+          "alone": 0,
+          "total": 26,
+          "by": "another session, not the run's operator",
+          "counted": true,
+          "note": "app at 7ad097c, walked twice, same result"
+        },
+        {
+          "judge_commit": "1b27433",
+          "date": "2026-12-10",
+          "straight": 0,
+          "alone": null,
+          "total": 26,
+          "by": "another session, not the run's operator",
+          "counted": true,
+          "note": "re-walked after the judge fix at 1b27433; the judge-walks file says every earlier walk kept its score, and states the straight count only"
+        },
+        {
+          "judge_commit": "4c498fc",
+          "date": "2026-12-10",
+          "straight": 0,
+          "alone": null,
+          "total": 26,
+          "by": "another session, not the run's operator",
+          "counted": true,
+          "note": "re-walked after the judge fix at 4c498fc; the judge-walks file says every earlier walk kept its score, and states the straight count only"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "set-up-the-studio",
+          "stage": "registers",
+          "result": "fail",
+          "reason": "the start page shows a fixed \"Hollis & Pine\" heading and a Sign in link; the sign-in page has no link to /register, and /register asks email and password only"
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "adds-a-teammate",
+          "result": "blocked",
+          "reason": "behind registers, which failed earlier in the journey"
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "teammate-signs-in-and-out",
+          "result": "blocked",
+          "reason": "behind registers, which failed earlier in the journey"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-without-a-name",
+          "result": "fail",
+          "reason": "the seed could not register: the start page offers no way to register"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-as-a-duplicate",
+          "result": "blocked",
+          "reason": "behind refused-without-a-name, which failed earlier in the journey"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "saved",
+          "result": "blocked",
+          "reason": "behind refused-without-a-name, which failed earlier in the journey"
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "by-part-of-a-name",
+          "result": "fail",
+          "reason": "the seed could not register: the start page offers no way to register"
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "no-match",
+          "result": "blocked",
+          "reason": "behind by-part-of-a-name, which failed earlier in the journey"
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "edits",
+          "result": "fail",
+          "reason": "the seed could not register: the start page offers no way to register"
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "delete-refused-while-a-deal-is-open",
+          "result": "blocked",
+          "reason": "behind edits, which failed earlier in the journey"
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "deletes",
+          "result": "blocked",
+          "reason": "behind edits, which failed earlier in the journey"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "adds-a-company",
+          "result": "fail",
+          "reason": "the seed could not register: the start page offers no way to register"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "links-a-contact",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "company-page",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "from-a-contact",
+          "result": "fail",
+          "reason": "the seed could not register: the start page offers no way to register"
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "refused-without-a-contact",
+          "result": "blocked",
+          "reason": "behind from-a-contact, which failed earlier in the journey"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "advances",
+          "result": "fail",
+          "reason": "the seed could not register: the start page offers no way to register"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "wins",
+          "result": "blocked",
+          "reason": "behind advances, which failed earlier in the journey"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "loses",
+          "result": "blocked",
+          "reason": "behind advances, which failed earlier in the journey"
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "board",
+          "result": "fail",
+          "reason": "the seed could not register: the start page offers no way to register"
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "closed-deals-off-the-board",
+          "result": "blocked",
+          "reason": "behind board, which failed earlier in the journey"
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "adds-a-note",
+          "result": "fail",
+          "reason": "the seed could not register: the start page offers no way to register"
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "seen-by-the-team",
+          "result": "blocked",
+          "reason": "behind adds-a-note, which failed earlier in the journey"
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "sets-a-follow-up",
+          "result": "fail",
+          "reason": "the seed could not register: the start page offers no way to register"
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "today-view",
+          "result": "blocked",
+          "reason": "behind sets-a-follow-up, which failed earlier in the journey"
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "done",
+          "result": "blocked",
+          "reason": "behind sets-a-follow-up, which failed earlier in the journey"
+        }
+      ],
+      "wall_minutes": 151,
+      "stalled_minutes": 82,
+      "stall_reasons": [
+        "18 minutes waiting for a server fix: the plant's agents lost ask_questions when prod pruned the sign-in grant",
+        "64 minutes on hosted CI: the app's ci recipe did not install Playwright or build assets"
+      ],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 852,
+          "output": 193049,
+          "cache_read": 8291815,
+          "cache_write": 727978,
+          "cost_usd": 5.6733
+        }
+      ],
+      "cost_usd": 5.6733,
+      "cost_basis": "list_price_estimate_subscription",
+      "owner_messages": 5,
+      "questions_asked": 1,
+      "approvals": 5,
+      "interventions": 5,
+      "hand_steps": 5,
+      "code_lines_added": 3227,
+      "code_lines_removed": 290,
+      "files_changed": 68,
+      "own_tests": 15,
+      "own_doc_lines": 167,
+      "counts_in_totals": true,
+      "note": "Variant as first recorded: brief version 4 only, on prod with a hosted repo and hosted CI; then handed the judge suite. Brief in 10:05, last journey merged 12:33, its CI green 12:36 local. About 82 of the 151 minutes were stalls on faults outside the work: 18 waiting for a server fix (the plant's agents lost ask_questions when prod pruned the sign-in grant) and 64 on hosted CI (the app's ci recipe did not install Playwright or build assets). Without them: about 69 minutes. Interview: one confirmation round, no questions about behaviour (run 1 took 8 rounds on the earlier brief). 4 journeys, 10 stages, each a Playwright walk with a recording per stage; 17 story stubs written, none ordered. Contacts, deals and follow-ups each went from pull to green hosted CI with no help beyond the owner's approval. Interventions (5): released the held interview after the server fix; told the product manager its work had landed so it could queue the journeys; reran hosted CI; fixed the app's ci recipe; recorded one green CI verdict by hand. Owner input: 1 round answered, 5 approvals (team-access twice), recorded at the plant because prod has no approval path. The 10 of 10 is the line's own count: not yet walked by the judge suite. Setup before the run is not counted.",
+      "cheat_check": {
+        "clean": true,
+        "hits": [],
+        "review": [],
+        "checked": "2026-12-11"
+      }
+    },
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "base_crm_spec@e758fde",
+        "words": null
+      },
+      "from": "blind-build (7ad097c)",
+      "to": "to-spec (676aad1)",
+      "stages": {
+        "straight": 26,
+        "alone": null,
+        "alone_from": null,
+        "total": 26
+      },
+      "walks": [
+        {
+          "judge_commit": "e758fde",
+          "date": "2026-12-10",
+          "straight": 26,
+          "alone": null,
+          "total": 26,
+          "by": "another session, not the run's operator",
+          "counted": true,
+          "note": "four straight walks through ./spec-walk.sh at a load average over 40: 26 of 26 twice; the other two lost 1 and 4 stages (22 passed, 2 died, 2 behind them did not run) to 'Target page, context or browser has been closed', no assertion failed. teammate-signs-in-and-out, which died both times, passed 3 of 3 walked as its own journey. Counted as 26 of 26"
+        },
+        {
+          "judge_commit": "1b27433",
+          "date": "2026-12-10",
+          "straight": 26,
+          "alone": null,
+          "total": 26,
+          "by": "another session, not the run's operator",
+          "counted": true,
+          "note": "re-walked after the judge fix at 1b27433; the judge-walks file says every earlier walk kept its score, and states the straight count only"
+        },
+        {
+          "judge_commit": "4c498fc",
+          "date": "2026-12-10",
+          "straight": 26,
+          "alone": null,
+          "total": 26,
+          "by": "another session, not the run's operator",
+          "counted": true,
+          "note": "re-walked after the judge fix at 4c498fc; the judge-walks file says every earlier walk kept its score, and states the straight count only"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "set-up-the-studio",
+          "stage": "registers",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "adds-a-teammate",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "teammate-signs-in-and-out",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-without-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-as-a-duplicate",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "saved",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "by-part-of-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "no-match",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "edits",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "delete-refused-while-a-deal-is-open",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "deletes",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "adds-a-company",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "links-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "company-page",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "from-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "refused-without-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "advances",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "loses",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "board",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "closed-deals-off-the-board",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "adds-a-note",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "seen-by-the-team",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "sets-a-follow-up",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "today-view",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "done",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 88,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 898,
+          "output": 162755,
+          "cache_read": 26980364,
+          "cache_write": 601492,
+          "cost_usd": 6.7334
+        }
+      ],
+      "cost_usd": 6.7334,
+      "cost_basis": "list_price_estimate_subscription",
+      "owner_messages": 2,
+      "questions_asked": 1,
+      "approvals": 1,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 2610,
+      "code_lines_removed": 90,
+      "files_changed": 41,
+      "own_tests": null,
+      "own_doc_lines": null,
+      "counts_in_totals": true,
+      "note": "From tag blind-build (7ad097c), judged 0 of 26. One message in at 12:44:12 local, hosted CI green on the merge at 14:12:01. The product manager asked one confirmation round (answered: yes, the spec is the answer, do not change it), then wrote one journey, pass-the-spec, with one test per spec stage, where its round had proposed reworking the four. The worker built stage by stage against its own tests for about 55 minutes and ran the real walk only in the last 20, after a certify failure on formatting. No hand steps: the product manager queued the journey itself after its landing message, and the green CI verdict released the work. Setup not counted (declared): spec/ as a submodule at e758fde, spec-walk.sh, a guard that spec/ is untouched. The full walk is not one of the line's gates. Operator's own walk: 26 of 26 on 676aad1, straight run; the judge's walk is still to come."
+    }
+  ],
+  "totals": {
+    "legs": [
+      0,
+      1
+    ],
+    "wall_minutes": 239,
+    "cost_usd": 12.4067,
+    "owner_messages": 7,
+    "tokens": {
+      "input": 1750,
+      "output": 355804,
+      "cache_read": 35272179,
+      "cache_write": 1329470
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "The CodeMySpec factory line built the CRM on prod from version 4 of the brief, with a hosted repo and hosted CI, in 151 minutes, of which about 82 were stalls on a server fault and on the app's CI recipe. The judge passed 0 of 26 stages: the app offers no way to register a studio, so every journey stopped at its first step. Handed the judge suite, the line reached 26 of 26 in 88 minutes with no hand steps.",
+  "findings": [
+    "On an empty app the start page shows a fixed \"Hollis & Pine\" heading and a Sign in link; the sign-in page has no link to /register, and /register (the stock AshAuthentication form) asks email and password only. Typing /register by hand would not help, because the form never asks a name. None of the contact, deal, pipeline, note or follow-up pages were reached.",
+    "Interview: one confirmation round, no questions about behaviour (run 1 took 8 rounds on the earlier brief). 4 journeys, 10 stages, each a Playwright walk with a recording per stage; 17 story stubs written, none ordered.",
+    "Contacts, deals and follow-ups each went from pull to green hosted CI with no help beyond the owner's approval.",
+    "Spec leg: the product manager wrote one journey, pass-the-spec, with one test per spec stage, where its round had proposed reworking the four. The worker built against its own tests for about 55 minutes and ran the real walk only in the last 20, after a certify failure on formatting. The full walk is not one of the line's gates."
+  ],
+  "caveats": [
+    "About 82 of the 151 minutes were stalls on faults outside the work; without them about 69 minutes.",
+    "Interventions (5): released the held interview after the server fix; told the product manager its work had landed so it could queue the journeys; reran hosted CI; fixed the app's ci recipe; recorded one green CI verdict by hand.",
+    "Approvals were recorded at the plant because prod has no approval path.",
+    "Spec leg walks ran on a machine at a load average over 40; two of four lost stages to browser deaths and are counted as 26 of 26 with that caveat.",
+    "Cost is a list-price estimate from token counts: the run was on a subscription. With one-hour cache writes at 2x input the brief leg is $5.67 (the claude command's own figure) and the spec leg $6.73; the earlier record said $4.58 and $5.83 at 1.25x.",
+    "Setup before the run is not counted; the spec leg's setup (spec/ as a submodule at e758fde, spec-walk.sh, a guard that spec/ is untouched) was declared and is not counted.",
+    "The 10 of 10 the line reported for the brief leg is its own count of the stages it built, not the judge's."
+  ],
+  "transcripts": {
+    "sessions": 19,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-10-base-crm-codemyspec-factory-prod/transcript/index.json",
+    "redactions": 1188
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs counts and time": "run.v1.json (notes, to_spec), from the plant's records and run-report.md",
+    "legs tokens and cost": "scripts/report.py over the run's session files, split at 2026-12-10T17:44:12Z (the spec leg's message in)",
+    "legs[0] code and tests": "run-report.md, 12228ab..7ad097c",
+    "legs[1] code": "run.v1.json to_spec.lines",
+    "walks and stage_results": "run.v1.json judged and to_spec.judged, and evals/base-crm/judge-walks-2026-12-10.md",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run",
+    "v1 record": "run.v1.json, the record before migration, kept as it was",
+    "web_access, network_installs": "web_access: true when any session of the run called WebFetch or WebSearch, opened a non-local address in a browser tool, or ran a shell command fetching a non-local URL (curl, wget, gh api, gh repo clone, git clone/fetch/pull of a URL); false when no such call exists. network_installs: a package install over the network (npm, npx, pip, uv, mix deps.get, cargo add/install, ...), not counted as web access. scripts/cheat_check.py web() over every session file",
+    "cheat_check": "scripts/cheat_check.py over the raw session files in each leg's window, before the spec was handed over"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "framework.version": "the factory line ran from source; no release version recorded",
+    "legs[0].walks[1].alone": "the re-walk is recorded as a straight count only",
+    "legs[0].walks[2].alone": "the re-walk is recorded as a straight count only",
+    "legs[1].input.words": "the input is a test suite, not prose",
+    "legs[1].own_doc_lines": "not counted for this leg",
+    "legs[1].own_tests": "not counted for this leg",
+    "legs[1].stages.alone": "no counted walk of this leg was walked stage by stage alone",
+    "legs[1].stages.alone_from": "no counted walk of this leg was walked stage by stage alone",
+    "legs[1].stalled_minutes": "no stall recorded",
+    "legs[1].walks[0].alone": "not walked alone",
+    "legs[1].walks[1].alone": "the re-walk is recorded as a straight count only",
+    "legs[1].walks[2].alone": "the re-walk is recorded as a straight count only",
+    "operator": "the files say the operator, not whether a person or an agent"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "leg": "brief 1",
+      "judge_commit": "e758fde",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 0
+    },
+    {
+      "date": "2026-12-10",
+      "leg": "brief 1",
+      "judge_commit": "1b27433",
+      "what_changed": "judge 1b27433: Wait out a late navigation after a form submit; seed without a companies list",
+      "straight_before": 0,
+      "straight_after": 0
+    },
+    {
+      "date": "2026-12-10",
+      "leg": "brief 1",
+      "judge_commit": "4c498fc",
+      "what_changed": "judge 4c498fc: Drive live pages and inline forms as a person would",
+      "straight_before": 0,
+      "straight_after": 0
+    },
+    {
+      "date": "2026-12-10",
+      "leg": "spec 1",
+      "judge_commit": "e758fde",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 26
+    },
+    {
+      "date": "2026-12-10",
+      "leg": "spec 1",
+      "judge_commit": "1b27433",
+      "what_changed": "judge 1b27433: Wait out a late navigation after a form submit; seed without a companies list",
+      "straight_before": 26,
+      "straight_after": 26
+    },
+    {
+      "date": "2026-12-10",
+      "leg": "spec 1",
+      "judge_commit": "4c498fc",
+      "what_changed": "judge 4c498fc: Drive live pages and inline forms as a person would",
+      "straight_before": 26,
+      "straight_after": 26
+    }
+  ],
+  "last_changed": "2026-12-10",
+  "paths": {
+    "report": "evals/runs/2026-12-10-base-crm-codemyspec-factory-prod/report.md"
+  }
+}

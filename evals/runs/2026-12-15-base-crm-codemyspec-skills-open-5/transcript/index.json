@@ -1,0 +1,51 @@
+{
+ "run": "2026-12-15-base-crm-codemyspec-skills-open-5",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "codemyspec:specify",
+   "date": "2026-12-15",
+   "turns": 7,
+   "events": 146,
+   "bytes": 141229,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-5/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-5/s01.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 104,
+     "t": 1830.6
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "sessions": 1,
+  "chunks": 1,
+  "rendered_bytes": 141229,
+  "cut": 0,
+  "redactions": {
+   "app_path": 85,
+   "assignment": 7,
+   "bearer": 2,
+   "email": 12,
+   "env_line": 1,
+   "high_entropy": 4,
+   "identity": 3,
+   "known_value": 10,
+   "name_possessive": 5,
+   "path": 15
+  }
+ }
+}

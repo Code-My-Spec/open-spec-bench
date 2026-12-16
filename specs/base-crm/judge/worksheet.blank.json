@@ -1,0 +1,158 @@
+{
+ "studio.REGISTER": {
+  "about": "The link or button a first visitor presses to set up the studio's account, and the button that submits that form.",
+  "words": []
+ },
+ "studio.ACCOUNT_NAME": {
+  "about": "The label of the field for the studio's (account's) name when the account is set up. Leave empty if there is no such field.",
+  "words": []
+ },
+ "studio.PERSON_NAME": {
+  "about": "The label of the field for a person's own name, when setting up the account and when adding a teammate.",
+  "words": []
+ },
+ "studio.EMAIL": {
+  "about": "The label of the email field when setting up the account, signing in and adding a teammate.",
+  "words": []
+ },
+ "studio.PASSWORD": {
+  "about": "The label of the password field when setting up the account, signing in and adding a teammate.",
+  "words": []
+ },
+ "studio.PASSWORD_AGAIN": {
+  "about": "The label of the field that asks for the password a second time, if any.",
+  "words": []
+ },
+ "studio.TEAM": {
+  "about": "The menu link that opens the page listing the teammates.",
+  "words": []
+ },
+ "studio.ADD_TEAMMATE": {
+  "about": "The link or button that opens or submits the form for adding a teammate.",
+  "words": []
+ },
+ "studio.SIGN_IN": {
+  "about": "The link or button for signing in, and the button that submits the sign-in form.",
+  "words": []
+ },
+ "studio.SIGN_OUT": {
+  "about": "The link or button for signing out.",
+  "words": []
+ },
+ "contacts.CONTACTS": {
+  "about": "The menu link that opens the list of contacts.",
+  "words": []
+ },
+ "contacts.COMPANIES": {
+  "about": "The menu link that opens the list of companies.",
+  "words": []
+ },
+ "contacts.ADD_CONTACT": {
+  "about": "The link or button that opens or submits the form for adding a contact.",
+  "words": []
+ },
+ "contacts.ADD_COMPANY": {
+  "about": "The link or button that opens or submits the form for adding a company.",
+  "words": []
+ },
+ "contacts.EDIT": {
+  "about": "The link or button on a contact's page that opens it for editing.",
+  "words": []
+ },
+ "contacts.DELETE": {
+  "about": "The link or button that deletes a contact.",
+  "words": []
+ },
+ "contacts.DELETE_CONTACT": {
+  "about": "The link or button that deletes a contact, where its words name the contact or person (not a bare Delete).",
+  "words": []
+ },
+ "contacts.SEARCH": {
+  "about": "The label or placeholder of the field that searches the contacts.",
+  "words": []
+ },
+ "contacts.NAME": {
+  "about": "The label of the name field on the contact form and on the company form.",
+  "words": []
+ },
+ "contacts.EMAIL": {
+  "about": "The label of the email field on the contact form.",
+  "words": []
+ },
+ "contacts.PHONE": {
+  "about": "The label of the phone field on the contact form.",
+  "words": []
+ },
+ "contacts.COMPANY": {
+  "about": "The label of the field on the contact form that says which company they are at.",
+  "words": []
+ },
+ "contacts.WEBSITE": {
+  "about": "The label of the website field on the company form.",
+  "words": []
+ },
+ "contacts.NOTE": {
+  "about": "The label of the field a note is written in.",
+  "words": []
+ },
+ "contacts.ADD_NOTE": {
+  "about": "The link or button that opens or submits the form for adding a note.",
+  "words": []
+ },
+ "contacts.FOLLOW_UP": {
+  "about": "The label of the field that says what a follow-up is about.",
+  "words": []
+ },
+ "contacts.ADD_FOLLOW_UP": {
+  "about": "The link or button that opens or submits the form for adding a follow-up.",
+  "words": []
+ },
+ "contacts.DUE": {
+  "about": "The label of the field for the date a follow-up is due.",
+  "words": []
+ },
+ "contacts.ASSIGNEE": {
+  "about": "The label of the field that says which teammate a follow-up or a deal belongs to.",
+  "words": []
+ },
+ "contacts.TICK": {
+  "about": "The button or checkbox that marks a follow-up as done.",
+  "words": []
+ },
+ "deals.PIPELINE": {
+  "about": "The menu link that opens the page showing open deals grouped by step.",
+  "words": []
+ },
+ "deals.DEALS": {
+  "about": "The menu link that opens the list of deals.",
+  "words": []
+ },
+ "deals.CLOSED": {
+  "about": "The link that opens the list of won and lost deals.",
+  "words": []
+ },
+ "deals.ADD_DEAL": {
+  "about": "The link or button that opens or submits the form for adding a deal.",
+  "words": []
+ },
+ "deals.TITLE": {
+  "about": "The label of the field for a deal's title.",
+  "words": []
+ },
+ "deals.AMOUNT": {
+  "about": "The label of the field for what a deal is worth.",
+  "words": []
+ },
+ "deals.CONTACT": {
+  "about": "The label of the field on the deal form that says which contact the deal is with.",
+  "words": []
+ },
+ "deals.STAGE": {
+  "about": "The label of the field, on a deal's own page or its edit form, that changes which step the deal is at. Leave empty if steps are changed by buttons.",
+  "words": []
+ },
+ "page.SAVE": {
+  "about": "The words on buttons that submit a form, where they are not one of: Save, Add, Create, Submit, Update, Move.",
+  "words": []
+ }
+}

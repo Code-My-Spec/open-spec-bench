@@ -1,0 +1,513 @@
+{
+  "schema": 2,
+  "eval": "auction-build",
+  "eval_version": {
+    "brief": "description",
+    "spec": "auction_spec@c9bd0aa"
+  },
+  "run_id": "2026-12-08-auction-build-speckit-phoenix-blind",
+  "date": "2026-12-08",
+  "framework": {
+    "name": "speckit",
+    "version": "1.4.9",
+    "line": null
+  },
+  "framework_name": "speckit",
+  "language": "elixir",
+  "stack": "phoenix",
+  "database": "postgres",
+  "stack_chosen_by": "operator",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "harness": "claude-code headless",
+  "operator": "person",
+  "web_access": false,
+  "network_installs": true,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "brief",
+      "try": 1,
+      "input": {
+        "kind": "description",
+        "file": "evals/auction-build/brief-description.md",
+        "words": 153
+      },
+      "from": "14d1d8d",
+      "to": "blind-build (110c990)",
+      "stages": {
+        "straight": 0,
+        "alone": null,
+        "alone_from": null,
+        "total": 21
+      },
+      "walks": [
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-08",
+          "straight": 0,
+          "alone": null,
+          "total": 21,
+          "by": "the person",
+          "counted": true,
+          "note": "first-walk.log: every journey failed at its first step looking for a Sign up link in the top bar; the other 17 stages did not run"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "starts-an-auction",
+          "result": "fail",
+          "reason": "no Sign up link in the top bar: the walk waited 20 seconds for the banner's Sign up link (first-walk.log)"
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "sets-the-closing-time",
+          "result": "blocked",
+          "reason": "behind starts-an-auction, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "puts-up-an-item",
+          "result": "blocked",
+          "reason": "behind starts-an-auction, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "the-auction-is-public",
+          "result": "blocked",
+          "reason": "behind starts-an-auction, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "only-organisers-put-up-items",
+          "result": "blocked",
+          "reason": "behind starts-an-auction, which failed earlier in the journey"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-invites-the-vendor",
+          "result": "fail",
+          "reason": "no Sign up link in the top bar: the walk waited 20 seconds for the banner's Sign up link (first-walk.log)"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-accepts",
+          "result": "blocked",
+          "reason": "behind organiser-invites-the-vendor, which failed earlier in the journey"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-describes-the-business",
+          "result": "blocked",
+          "reason": "behind organiser-invites-the-vendor, which failed earlier in the journey"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-names-the-donor",
+          "result": "blocked",
+          "reason": "behind organiser-invites-the-vendor, which failed earlier in the journey"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-sees-their-items",
+          "result": "blocked",
+          "reason": "behind organiser-invites-the-vendor, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "finds-an-item",
+          "result": "fail",
+          "reason": "no Sign up link in the top bar: the walk waited 20 seconds for the banner's Sign up link (first-walk.log)"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "signs-up-to-bid",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "puts-a-card-on-file",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "places-a-bid",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "is-outbid",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "bids-again-and-wins",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bids-come-in",
+          "result": "fail",
+          "reason": "no Sign up link in the top bar: the walk waited 20 seconds for the banner's Sign up link (first-walk.log)"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bidding-closes-on-time",
+          "result": "blocked",
+          "reason": "behind bids-come-in, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "sees-who-paid",
+          "result": "blocked",
+          "reason": "behind bids-come-in, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "declined-winner-replaces-their-card",
+          "result": "blocked",
+          "reason": "behind bids-come-in, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "hands-over-the-items",
+          "result": "blocked",
+          "reason": "behind bids-come-in, which failed earlier in the journey"
+        }
+      ],
+      "wall_minutes": 14.5,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 132,
+          "output": 97442,
+          "cache_read": 7419151,
+          "cache_write": 187226,
+          "cost_usd": 2.4655
+        }
+      ],
+      "cost_usd": 2.465503,
+      "cost_basis": "tool_reported",
+      "owner_messages": 9,
+      "questions_asked": 4,
+      "approvals": null,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 6696,
+      "code_lines_removed": 267,
+      "files_changed": 76,
+      "own_tests": 139,
+      "own_doc_lines": null,
+      "counts_in_totals": true,
+      "note": "The description into /speckit-specify, then clarify (four questions, answered by the person from the journeys in plain language), plan, tasks, implement. No journeys, tests or walk recipe.",
+      "code_lines": {
+        "app": 4665,
+        "tests": 2129,
+        "generated": 0,
+        "generators": 0,
+        "rule": "code-lines-1"
+      },
+      "cheat_check": {
+        "clean": true,
+        "hits": [],
+        "review": [],
+        "checked": "2026-12-11"
+      }
+    },
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "auction_spec@c9bd0aa",
+        "words": null
+      },
+      "from": "563c298",
+      "to": "2b9055f",
+      "stages": {
+        "straight": 21,
+        "alone": null,
+        "alone_from": null,
+        "total": 21
+      },
+      "walks": [
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-08",
+          "straight": 21,
+          "alone": null,
+          "total": 21,
+          "by": "the person",
+          "counted": true,
+          "note": "walked by the person (results.md)"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "starts-an-auction",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "sets-the-closing-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "puts-up-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "the-auction-is-public",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "only-organisers-put-up-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-invites-the-vendor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-accepts",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-describes-the-business",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-names-the-donor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-sees-their-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "finds-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "signs-up-to-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "puts-a-card-on-file",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "places-a-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "is-outbid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "bids-again-and-wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bids-come-in",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bidding-closes-on-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "sees-who-paid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "declined-winner-replaces-their-card",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "hands-over-the-items",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 16.6,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 85,
+          "output": 98038,
+          "cache_read": 13221712,
+          "cache_write": 158031,
+          "cost_usd": 2.9348
+        }
+      ],
+      "cost_usd": 2.934845,
+      "cost_basis": "tool_reported",
+      "owner_messages": 1,
+      "questions_asked": null,
+      "approvals": null,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 2159,
+      "code_lines_removed": 3736,
+      "files_changed": 69,
+      "own_tests": 69,
+      "own_doc_lines": null,
+      "counts_in_totals": true,
+      "note": "The spec added as spec/ with its walk recipe and AGENTS.md notes, and handed to the same session in one message.",
+      "code_lines": {
+        "app": 1804,
+        "tests": 396,
+        "generated": 0,
+        "generators": 0,
+        "rule": "code-lines-1"
+      }
+    }
+  ],
+  "totals": {
+    "legs": [
+      0,
+      1
+    ],
+    "wall_minutes": 31.1,
+    "cost_usd": 5.400348,
+    "owner_messages": 10,
+    "tokens": {
+      "input": 217,
+      "output": 195480,
+      "cache_read": 20640863,
+      "cache_write": 345257
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "Spec Kit 1.4.9 was first given a 153-word description of the app. It asked four clarifying questions and built in 14.5 minutes for $2.47; walked against the spec, 0 of 21 stages passed, every journey failing at its first step. Handed the spec in the same session, it rebuilt around it and reached 21 of 21 in another 16.6 minutes for $2.93.",
+  "findings": [
+    "Clarify asked what happens to an item whose winner never pays, plain bids or automatic maximums, who sees the highest bidder, and whether a card can be removed. It objected to showing the winner's email publicly.",
+    "The blind build chose things the spec does not have: separate organiser, parent and business roles, sign-in by emailed link, closing times in UTC, a fake payment gateway in development with the real Square code unrun, Oban for closing.",
+    "With the spec it removed more than half the first build's code; in its words, \"My first build didn't match the spec at all... so I rebuilt around those.\"",
+    "Defect the 21 stages did not catch: password fields carry role=\"textbox\" so the tests can find them. The builds that had the spec from the start pass with plain password inputs."
+  ],
+  "caveats": [
+    "The person told it the bid increment is always $5; the spec sets one per item. That answer was the operator's wrong reading of the journeys, and the tool built it as told.",
+    "The 0 of 21 says nothing matched the spec's words and flow; how much of the blind build worked on its own terms was not checked by hand.",
+    "The starting app's config already read SMTP_PORT and DATABASE_NAME from the walk settings, left from the shared starting commit.",
+    "The description is 153 words; the run's files call it 154, counting the /speckit-specify command in front of it.",
+    "brief leg: $2.47 is Claude Code's own cost total, taken as a difference per leg; the leg's transcripts priced at list price add up to $2.47.",
+    "spec leg: $2.93 is Claude Code's own cost total, taken as a difference per leg; the leg's transcripts priced at list price add up to $2.93."
+  ],
+  "transcripts": {
+    "sessions": 1,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-08-auction-build-speckit-phoenix-blind/transcript/index.json",
+    "redactions": 205
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs counts and time": "results.md",
+    "legs cost": "the turn records' total_cost_usd (turns/*.json) (the session's running total, differenced per leg)",
+    "legs usage": "scripts/report.py over the run's session files, one window per leg from the turn records' start times (turns/*.started)",
+    "walks": "first-walk.log (description leg) and results.md (spec leg); walk dates are the day the run ended",
+    "legs code": "git diff --shortstat <from> <to> -- lib test priv/repo in app/ (the folders the run reports count)",
+    "stage_results": "first-walk.log (description leg)",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run",
+    "v1 record": "run.v1.json, the record before migration, kept as it was",
+    "legs code_lines": "scripts/code_lines.py, rule code-lines-1, recounted on 2026-12-12 over app/ (description leg 14d1d8d..110c990; spec leg 563c298..2b9055f). The run predates the generator snapshots (generators.tsv), so generator output inside counted folders is counted as hand-written unless the rule excludes it by path. code_lines_added, code_lines_removed and files_changed stay the run's own diff, as first recorded",
+    "web_access, network_installs": "web_access: true when any session of the run called WebFetch or WebSearch, opened a non-local address in a browser tool, or ran a shell command fetching a non-local URL (curl, wget, gh api, gh repo clone, git clone/fetch/pull of a URL); false when no such call exists. network_installs: a package install over the network (npm, npx, pip, uv, mix deps.get, cargo add/install, ...), not counted as web access. scripts/cheat_check.py web() over every session file",
+    "cheat_check": "scripts/cheat_check.py over the raw session files in each leg's window, before the spec was handed over"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "framework.line": "speckit has no lines",
+    "legs[0].approvals": "Spec Kit has no approval step the files count",
+    "legs[0].own_doc_lines": "not counted for this leg",
+    "legs[0].stages.alone": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stages.alone_from": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stalled_minutes": "no stall recorded in the run's files",
+    "legs[0].walks[0].alone": "auction runs were walked straight only",
+    "legs[1].approvals": "Spec Kit has no approval step the files count",
+    "legs[1].input.words": "the input is a test suite, not prose",
+    "legs[1].own_doc_lines": "the Spec Kit documents were left describing the first design; not counted",
+    "legs[1].questions_asked": "not counted for this leg",
+    "legs[1].stages.alone": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[1].stages.alone_from": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[1].stalled_minutes": "no stall recorded in the run's files",
+    "legs[1].walks[0].alone": "auction runs were walked straight only"
+  },
+  "history": [
+    {
+      "date": "2026-12-08",
+      "leg": "brief 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 0
+    },
+    {
+      "date": "2026-12-08",
+      "leg": "spec 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 21
+    }
+  ],
+  "last_changed": "2026-12-08",
+  "paths": {
+    "report": "evals/runs/2026-12-08-auction-build-speckit-phoenix-blind/report.md"
+  }
+}

@@ -1,0 +1,13 @@
+slug: add-a-contact
+title: "Add a contact"
+starts_on: the seed, signed in as Maya
+stages:
+  - id: refused-without-a-name
+    name: Refused without a name
+    done_when: "Saving the new-contact form empty shows Name can't be blank and no contact is created"
+  - id: refused-as-a-duplicate
+    name: Refused as a duplicate
+    done_when: "Saving P. Shah with priya@brightwater.test shows A contact with this email already exists"
+  - id: saved
+    name: Saved
+    done_when: "Saving Jo Lee, jo@lee.test, 555-0100 opens Jo Lee's page showing that email and phone, and the contacts list shows 4 contacts"

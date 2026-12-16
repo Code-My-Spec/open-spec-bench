@@ -1,0 +1,214 @@
+{
+ "run": "2026-12-07-auction-build-codemyspec-loop-phoenix",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "main",
+   "date": "2026-12-08",
+   "turns": 73,
+   "events": 191,
+   "bytes": 173008,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s01.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s02",
+   "label": "build",
+   "date": "2026-12-08",
+   "turns": 26,
+   "events": 78,
+   "bytes": 68007,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s02.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s03",
+   "label": "organiser-starts-an-auction",
+   "date": "2026-12-08",
+   "turns": 20,
+   "events": 36,
+   "bytes": 88591,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s03/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s03.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s04",
+   "label": "organiser-starts-an-auction",
+   "date": "2026-12-08",
+   "turns": 29,
+   "events": 71,
+   "bytes": 154523,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s04/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s04.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s05",
+   "label": "organiser-starts-an-auction",
+   "date": "2026-12-08",
+   "turns": 9,
+   "events": 13,
+   "bytes": 47736,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s05/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s05.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s06",
+   "label": "vendor-joins-the-auction",
+   "date": "2026-12-08",
+   "turns": 12,
+   "events": 31,
+   "bytes": 64529,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s06/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s06.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s07",
+   "label": "vendor-joins-the-auction",
+   "date": "2026-12-08",
+   "turns": 46,
+   "events": 99,
+   "bytes": 173239,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s07/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s07.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s08",
+   "label": "vendor-joins-the-auction",
+   "date": "2026-12-08",
+   "turns": 12,
+   "events": 18,
+   "bytes": 55349,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s08/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s08.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s09",
+   "label": "parent-bids-and-wins",
+   "date": "2026-12-08",
+   "turns": 24,
+   "events": 68,
+   "bytes": 84100,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s09/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s09.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s10",
+   "label": "parent-bids-and-wins",
+   "date": "2026-12-08",
+   "turns": 33,
+   "events": 93,
+   "bytes": 158260,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s10/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s10.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s11",
+   "label": "parent-bids-and-wins",
+   "date": "2026-12-08",
+   "turns": 11,
+   "events": 15,
+   "bytes": 46746,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s11/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s11.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s12",
+   "label": "organiser-closes-and-hands-over",
+   "date": "2026-12-08",
+   "turns": 12,
+   "events": 27,
+   "bytes": 75297,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s12/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s12.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s13",
+   "label": "organiser-closes-and-hands-over",
+   "date": "2026-12-08",
+   "turns": 24,
+   "events": 65,
+   "bytes": 113680,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s13/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s13.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s14",
+   "label": "organiser-closes-and-hands-over",
+   "date": "2026-12-08",
+   "turns": 8,
+   "events": 18,
+   "bytes": 42559,
+   "chunks": [
+    "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s14/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-07-auction-build-codemyspec-loop-phoenix/s14.jsonl",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 14,
+  "chunks": 14,
+  "rendered_bytes": 1345624,
+  "cut": 0,
+  "redactions": {
+   "app_path": 417,
+   "assignment": 30,
+   "bearer": 1,
+   "card_id": 11,
+   "email": 7,
+   "env_line": 5,
+   "high_entropy": 10,
+   "identity": 33,
+   "keyword_value": 2,
+   "known_value": 44,
+   "local_host": 2,
+   "path": 48,
+   "payment_id": 10,
+   "phone": 2,
+   "project": 1,
+   "token_prefix": 2,
+   "tool_id": 276,
+   "url_query": 6,
+   "uuid": 52
+  }
+ }
+}

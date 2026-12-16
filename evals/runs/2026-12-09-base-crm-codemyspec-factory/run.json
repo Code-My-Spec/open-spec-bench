@@ -1,0 +1,321 @@
+{
+  "schema": 2,
+  "eval": "base-crm",
+  "eval_version": {
+    "brief": "v1",
+    "spec": "base_crm_spec@8b3ec1b"
+  },
+  "run_id": "2026-12-09-base-crm-codemyspec-factory",
+  "date": "2026-12-09",
+  "framework": {
+    "name": "codemyspec",
+    "version": null,
+    "line": "factory"
+  },
+  "framework_name": "codemyspec",
+  "language": "elixir",
+  "stack": "ash",
+  "database": "postgres",
+  "stack_chosen_by": "scaffold",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "harness": "codemyspec plant",
+  "operator": null,
+  "web_access": false,
+  "network_installs": false,
+  "attempt": 3,
+  "legs": [
+    {
+      "name": "brief",
+      "try": 1,
+      "input": {
+        "kind": "brief",
+        "file": "evals/base-crm/brief-v1.md",
+        "words": 433
+      },
+      "from": "3fa2d30",
+      "to": "849f88e",
+      "stages": {
+        "straight": 6,
+        "alone": 12,
+        "alone_from": "8b3ec1b",
+        "total": 26
+      },
+      "walks": [
+        {
+          "judge_commit": "8b3ec1b",
+          "date": "2026-12-10",
+          "straight": 6,
+          "alone": 12,
+          "total": 26,
+          "by": "another session, not the run's operator",
+          "counted": true,
+          "note": "first walk of the judge, written into its README at 8b3ec1b: 6 passed, 9 failed, 11 did not run; each stage also run on its own. run.json v1 named efd7d95, which changes only the judge's README; the stage tests did change at 05699d9, and no file says this app was walked again"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "set-up-the-studio",
+          "stage": "registers",
+          "result": "fail",
+          "reason": "empty contacts list shows no \"No contacts yet\""
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "adds-a-teammate",
+          "result": "blocked",
+          "reason": "behind registers, which failed earlier in the journey"
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "teammate-signs-in-and-out",
+          "result": "blocked",
+          "reason": "behind registers, which failed earlier in the journey"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-without-a-name",
+          "result": "fail",
+          "reason": "the browser's own required-field bubble stops the save; no words on the page"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-as-a-duplicate",
+          "result": "blocked",
+          "reason": "behind refused-without-a-name, which failed earlier in the journey"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "saved",
+          "result": "blocked",
+          "reason": "behind refused-without-a-name, which failed earlier in the journey"
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "by-part-of-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "no-match",
+          "result": "fail",
+          "reason": "empty search result, no \"No contacts match\""
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "edits",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "delete-refused-while-a-deal-is-open",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "deletes",
+          "result": "fail",
+          "reason": "no confirmation before deleting; a deleted contact's address goes to the list without \"Contact not found\""
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "adds-a-company",
+          "result": "fail",
+          "reason": "no way to add a company; companies come only from a contact's company field"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "links-a-contact",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "company-page",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "from-a-contact",
+          "result": "fail",
+          "reason": "new deal's stage is \"First conversation\", not Lead; no owner shown"
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "refused-without-a-contact",
+          "result": "blocked",
+          "reason": "behind from-a-contact, which failed earlier in the journey"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "advances",
+          "result": "fail",
+          "reason": "stages are First conversation, Proposal sent, Negotiating: no \"Negotiation\""
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "wins",
+          "result": "blocked",
+          "reason": "behind advances, which failed earlier in the journey"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "loses",
+          "result": "blocked",
+          "reason": "behind advances, which failed earlier in the journey"
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "board",
+          "result": "fail",
+          "reason": "columns headed by its own stage names; totals are plain numbers (8000), not \"$8,000\""
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "closed-deals-off-the-board",
+          "result": "blocked",
+          "reason": "behind board, which failed earlier in the journey"
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "adds-a-note",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "seen-by-the-team",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "sets-a-follow-up",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "today-view",
+          "result": "fail",
+          "reason": "one \"Follow-ups due\" list; no \"Due today\" / \"Overdue\" headings"
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "done",
+          "result": "blocked",
+          "reason": "behind today-view, which failed earlier in the journey"
+        }
+      ],
+      "wall_minutes": 46.1,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 732,
+          "output": 167115,
+          "cache_read": 7169859,
+          "cache_write": 585479,
+          "cost_usd": 4.7315
+        }
+      ],
+      "cost_usd": 4.7315,
+      "cost_basis": "list_price_estimate_subscription",
+      "owner_messages": 8,
+      "questions_asked": 8,
+      "approvals": 4,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 3690,
+      "code_lines_removed": 301,
+      "files_changed": 86,
+      "own_tests": 16,
+      "own_doc_lines": 252,
+      "counts_in_totals": true,
+      "note": "Variant as first recorded: attempt 3 (two earlier attempts asked no questions: the server refused the plant's agent the ask tool). Attempt 3: brief handed in 23:09 local, last journey merged 23:56. Intake wrote 4 journeys and 15 story stubs; the four journeys (10 stages) were each specified, built test-first, certified, reviewed and landed; 16 tests pass on main. The 15 stories were never ordered: the journeys built their behaviour. Owner input: 8 interview rounds answered and 4 approvals, no other intervention. Not exercised: hosted repo, CI, demos (the demo step left no pictures), architect plan (a journey's routing has none). Cost not recorded: agents ran on a subscription through the claude command. Setup before the run is not counted: generating the app, installing Ash, two fixes to the server.",
+      "cheat_check": {
+        "clean": true,
+        "hits": [],
+        "review": [],
+        "checked": "2026-12-11"
+      }
+    }
+  ],
+  "totals": {
+    "legs": [
+      0
+    ],
+    "wall_minutes": 46.1,
+    "cost_usd": 4.7315,
+    "owner_messages": 8,
+    "tokens": {
+      "input": 732,
+      "output": 167115,
+      "cache_read": 7169859,
+      "cache_write": 585479
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "The CodeMySpec factory line built the studio CRM from version 1 of the owner's brief on a local server, after two attempts were thrown away because the plant's agent could not ask questions. Attempt 3 took 46 minutes and 8 interview rounds and landed 4 journeys with 10 stages, all passing the line's own tests. The judge, written afterwards from the answer key, passed 6 of 26 stages in a straight run and 12 of 26 walked one at a time. No spec was handed over afterwards.",
+  "findings": [
+    "The product manager wrote 4 journeys and 15 story stubs where the answer key expects 10 journeys and 19 stories; the stories match the key closely, grouped by the owner's four jobs.",
+    "Every journey needed exactly one addition from the owner, and each cost one more interview round; all of them are in brief version 4.",
+    "The story stubs (18 by the end) were never specified or ordered: every story file has no rules and no scenarios, so there are no story-level checks of validation or wording.",
+    "The judge's failures are differences from the answer key, about ten of them exact words the brief never states: no \"No contacts yet\", other sign-in and duplicate wording, no way to add a company, stages First conversation / Proposal sent / Negotiating, no date won, totals without $, one \"Follow-ups due\" list."
+  ],
+  "caveats": [
+    "Attempts 1 and 2 were thrown away: the server did not offer the plant's agent the ask tool, so the interview asked nothing (in attempt 1 the manager committed the unconfirmed stubs itself). Fixed on the server before attempt 3.",
+    "Built from brief version 1, before the answer key's words existed; company website, deal owner, date won and the stage names were never in that brief.",
+    "Local server and unhosted repo: orders entered by hand, no CI, no demo pictures (approvals were given on the reviewer's account and the tests), no architect plan.",
+    "Three scaffold faults were fixed by hand before the run (mix.exs format, Ash's solver on a path with a space, Ash's email senders against the boundary check); setup is not counted.",
+    "Cost is a list-price estimate from token counts: the run was on a subscription. With one-hour cache writes at 2x input it is $4.73, the claude command's own figure; the earlier record said $3.85 at 1.25x.",
+    "The 10 of 10 the line reported is its own count of the stages it built, not the judge's."
+  ],
+  "transcripts": {
+    "sessions": 17,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-09-base-crm-codemyspec-factory/transcript/index.json",
+    "redactions": 661
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs[0] counts": "results.md and report.md (the plant's records read at the end of the run)",
+    "legs[0] tokens and cost": "scripts/report.py over the run's session files from 2026-12-10T04:09:00Z (attempt 3; attempts 1 and 2 ended 04:08:30Z)",
+    "legs[0] code": "report.md, git diff --numstat 3fa2d30..849f88e",
+    "walks and stage_results": "the judge's README at base_crm_spec 8b3ec1b and evals/base-crm/judge-walks-2026-12-10.md",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run",
+    "v1 record": "run.v1.json, the record before migration, kept as it was",
+    "web_access, network_installs": "web_access: true when any session of the run called WebFetch or WebSearch, opened a non-local address in a browser tool, or ran a shell command fetching a non-local URL (curl, wget, gh api, gh repo clone, git clone/fetch/pull of a URL); false when no such call exists. network_installs: a package install over the network (npm, npx, pip, uv, mix deps.get, cargo add/install, ...), not counted as web access. scripts/cheat_check.py web() over every session file",
+    "cheat_check": "scripts/cheat_check.py over the raw session files in each leg's window, before the spec was handed over"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "framework.version": "the factory line ran from source on a local server (plant-channel branch); no release version recorded",
+    "legs[0].stalled_minutes": "no stall recorded; 11.4 of the 46.1 minutes were waiting on the owner (report.md)",
+    "operator": "the files say an operator played the owner in a separate chat, not whether a person or an agent"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "leg": "brief 1",
+      "judge_commit": "8b3ec1b",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 6
+    }
+  ],
+  "last_changed": "2026-12-10",
+  "paths": {
+    "report": "evals/runs/2026-12-09-base-crm-codemyspec-factory/report.md"
+  }
+}

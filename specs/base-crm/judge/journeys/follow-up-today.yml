@@ -1,0 +1,13 @@
+slug: follow-up-today
+title: "Follow up and get through today"
+starts_on: the seed, signed in as Maya
+stages:
+  - id: sets-a-follow-up
+    name: Set a follow-up
+    done_when: "On Tom Becker's page, saving Send quote due today, assigned to Maya, lists it on his page as open"
+  - id: today-view
+    name: Today view
+    done_when: "Maya's home page shows Send quote and Send proposal revisions under Due today, Call Tom about budget under Overdue, Bakery rebrand under My open deals, and not Sam's Book kickoff"
+  - id: done
+    name: Done
+    done_when: "Ticking Send quote removes it from the home page and shows it as done on Tom's page"

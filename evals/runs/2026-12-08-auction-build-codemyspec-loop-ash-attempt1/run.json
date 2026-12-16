@@ -1,0 +1,312 @@
+{
+  "schema": 2,
+  "eval": "auction-build",
+  "eval_version": {
+    "brief": null,
+    "spec": "auction_spec@c9bd0aa"
+  },
+  "run_id": "2026-12-08-auction-build-codemyspec-loop-ash-attempt1",
+  "date": "2026-12-08",
+  "framework": {
+    "name": "codemyspec",
+    "version": null,
+    "line": "loop"
+  },
+  "framework_name": "codemyspec",
+  "language": "elixir",
+  "stack": "ash",
+  "database": "postgres",
+  "stack_chosen_by": "operator",
+  "models": [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "harness": "codemyspec loop",
+  "operator": "person",
+  "web_access": false,
+  "network_installs": false,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "auction_spec@c9bd0aa",
+        "words": null
+      },
+      "from": "8b6aed1",
+      "to": "8aacbac",
+      "stages": {
+        "straight": 21,
+        "alone": null,
+        "alone_from": null,
+        "total": 21
+      },
+      "walks": [
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-08",
+          "straight": 21,
+          "alone": null,
+          "total": 21,
+          "by": "the operator",
+          "counted": true,
+          "note": "21 of 21 at the end, on main, after the spec was put back at its own commit (writeup.md); writeup.md does not say who walked it"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "starts-an-auction",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "sets-the-closing-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "puts-up-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "the-auction-is-public",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "only-organisers-put-up-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-invites-the-vendor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-accepts",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-describes-the-business",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-names-the-donor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-sees-their-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "finds-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "signs-up-to-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "puts-a-card-on-file",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "places-a-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "is-outbid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "bids-again-and-wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bids-come-in",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bidding-closes-on-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "sees-who-paid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "declined-winner-replaces-their-card",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "hands-over-the-items",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 167,
+      "stalled_minutes": null,
+      "stall_reasons": [
+        "the queue was held for about an hour while main was repaired (writeup.md)"
+      ],
+      "usage": [
+        {
+          "model": "claude-opus-5-5",
+          "input": 14,
+          "output": 1512,
+          "cache_read": 41973,
+          "cache_write": 15010,
+          "cost_usd": 0.1588
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 660,
+          "output": 124595,
+          "cache_read": 9873775,
+          "cache_write": 363065,
+          "cost_usd": 3.6869
+        }
+      ],
+      "cost_usd": 3.8457,
+      "cost_basis": "list_price_from_tokens",
+      "owner_messages": 0,
+      "questions_asked": null,
+      "approvals": null,
+      "interventions": 5,
+      "hand_steps": null,
+      "code_lines_added": 3044,
+      "code_lines_removed": 237,
+      "files_changed": 52,
+      "own_tests": null,
+      "own_doc_lines": null,
+      "counts_in_totals": true,
+      "note": "The four journeys from the spec handed in by id, three in order and the fourth again after it was stopped by mistake; every stage test written up front; line feeding left on at the start.",
+      "code_lines": {
+        "app": 2393,
+        "tests": 86,
+        "generated": 0,
+        "generators": 0,
+        "rule": "code-lines-1"
+      }
+    }
+  ],
+  "totals": {
+    "legs": [
+      0
+    ],
+    "wall_minutes": 167,
+    "cost_usd": 3.8457,
+    "owner_messages": 0,
+    "tokens": {
+      "input": 674,
+      "output": 126107,
+      "cache_read": 9915748,
+      "cache_write": 378075
+    }
+  },
+  "status": "thrown-away",
+  "publish": true,
+  "summary": "The CodeMySpec loop's first Ash attempt reached 21 of 21 stages in 167 minutes for $3.85 at list price, and was thrown away. The operator stepped in five times, the queue was held for about an hour, and a task queued by the manager changed a test inside the spec, which its reviewer passed. The setup faults that started it were the operator's: line feeding left on and every stage test written up front.",
+  "findings": [
+    "With every stage test written before the first hand-in, the loop's run step (mix test) failed on journeys nobody had built; the coder was sent back three times with nothing to change.",
+    "The manager made the build green by taking the spec walks out of the checks, and the reviewer accepted it on the manager's word.",
+    "A task queued from review gaps edited a test under spec/, committed there, and moved main's spec pointer to a commit the spec's repository does not have. Its reviewer passed it, and setup then failed for every later work.",
+    "A stopped journey could not be taken back; the loop was changed mid-run to get it back.",
+    "The app is built on Ash: 11 resources in 4 domains, policies, AshPhoenix forms, no Ecto schemas or changesets (writeup.md)."
+  ],
+  "caveats": [
+    "Thrown away and run again from scratch as attempt 2; kept for the record. It is not a clean run of the loop.",
+    "Cost: $3.85 from the transcripts at list price, the same as the run's cost.txt. The write-up said $3.80. Either way it is not comparable with a clean run: about $0.50 is gap tasks, journey 1 includes six turns sent back for nothing, and the hour the queue was held cost nothing.",
+    "Owner messages are 0: the journeys were handed in by id through the manager endpoint, and the person's one message to the manager came through the support channel, as the operator.",
+    "The app's folder was reused by attempt 2. Code counts are from the repository bundle in the run's transcript archive: git diff --shortstat 8b6aed1 8aacbac -- lib test priv/repo."
+  ],
+  "transcripts": {
+    "sessions": 14,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/transcript/index.json",
+    "redactions": 1315
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs counts and time": "writeup.md (2 h 47 min, 07:59 to 10:46 local)",
+    "legs tokens and cost": "scripts/report.py over the run's session files (the whole run)",
+    "legs code": "the repository bundle in source/ash-failed-attempt-transcripts.tar.gz, git diff --shortstat 8b6aed1 8aacbac -- lib test priv/repo",
+    "legs owner_messages": "owner_messages: messages the person typed to the loop's agents as the owner, from the loop's records (the manager's conversation; the product manager's asks say they came from the manager, not a person). Loop notices, hand-ins by id through the manager endpoint and messages sent through the support channel are not counted; the loop's records: manager.jsonl",
+    "walks": "writeup.md",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run",
+    "v1 record": "run.v1.json, the record before migration, kept as it was",
+    "legs code_lines": "scripts/code_lines.py, rule code-lines-1, recounted on 2026-12-12 over app/ (spec leg 8b6aed1..8aacbac, over the repository bundle the run kept). The run predates the generator snapshots (generators.tsv), so generator output inside counted folders is counted as hand-written unless the rule excludes it by path. code_lines_added, code_lines_removed and files_changed stay the run's own diff, as first recorded",
+    "web_access, network_installs": "web_access: true when any session of the run called WebFetch or WebSearch, opened a non-local address in a browser tool, or ran a shell command fetching a non-local URL (curl, wget, gh api, gh repo clone, git clone/fetch/pull of a URL); false when no such call exists. network_installs: a package install over the network (npm, npx, pip, uv, mix deps.get, cargo add/install, ...), not counted as web access. scripts/cheat_check.py web() over every session file"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "eval_version.brief": "no description or brief: the journeys were handed in already specified, from the spec",
+    "framework.version": "no loop version recorded",
+    "legs[0].approvals": "not counted in the run's files",
+    "legs[0].hand_steps": "writeup.md counts five interventions without saying which were steps done by hand",
+    "legs[0].input.words": "the input is a test suite, not prose",
+    "legs[0].own_doc_lines": "not counted in the run's files",
+    "legs[0].own_tests": "not counted in the run's files",
+    "legs[0].questions_asked": "no interview ran: the journeys arrived specified",
+    "legs[0].stages.alone": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stages.alone_from": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stalled_minutes": "writeup.md: the queue was held for about an hour; not measured exactly",
+    "legs[0].walks[0].alone": "auction runs were walked straight only"
+  },
+  "history": [
+    {
+      "date": "2026-12-08",
+      "leg": "spec 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 21
+    }
+  ],
+  "last_changed": "2026-12-08",
+  "paths": {
+    "report": "evals/runs/2026-12-08-auction-build-codemyspec-loop-ash-attempt1/report.md"
+  }
+}

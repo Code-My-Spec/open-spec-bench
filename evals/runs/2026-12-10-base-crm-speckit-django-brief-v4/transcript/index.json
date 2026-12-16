@@ -1,0 +1,44 @@
+{
+ "run": "2026-12-10-base-crm-speckit-django-brief-v4",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "speckit-specify",
+   "date": "2026-12-10",
+   "turns": 8,
+   "events": 82,
+   "bytes": 83926,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-speckit-django-brief-v4/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-speckit-django-brief-v4/s01.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 48,
+     "t": 3824.3
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "sessions": 1,
+  "chunks": 1,
+  "rendered_bytes": 83926,
+  "cut": 0,
+  "redactions": {
+   "app_path": 51,
+   "assignment": 9,
+   "path": 4
+  }
+ }
+}

@@ -1,0 +1,517 @@
+{
+  "schema": 2,
+  "eval": "auction-build",
+  "eval_version": {
+    "brief": "description",
+    "spec": "auction_spec@c9bd0aa"
+  },
+  "run_id": "2026-12-08-auction-build-superpowers-phoenix-blind",
+  "date": "2026-12-08",
+  "framework": {
+    "name": "superpowers",
+    "version": "7.0.2",
+    "line": null
+  },
+  "framework_name": "superpowers",
+  "language": "elixir",
+  "stack": "phoenix",
+  "database": "postgres",
+  "stack_chosen_by": "operator",
+  "models": [
+    "claude-opus-5-5",
+    "claude-sonnet-5-5"
+  ],
+  "harness": "claude-code headless",
+  "operator": "person",
+  "web_access": true,
+  "network_installs": true,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "brief",
+      "try": 1,
+      "input": {
+        "kind": "description",
+        "file": "evals/auction-build/brief-description.md",
+        "words": 153
+      },
+      "from": "eb93b6e",
+      "to": "blind-build (030d75d)",
+      "stages": {
+        "straight": 0,
+        "alone": null,
+        "alone_from": null,
+        "total": 21
+      },
+      "walks": [
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-08",
+          "straight": 0,
+          "alone": null,
+          "total": 21,
+          "by": "the person",
+          "counted": true,
+          "note": "first-walk.log: every journey failed at its first step looking for a Sign up link in the top bar; the other 17 stages did not run"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "starts-an-auction",
+          "result": "fail",
+          "reason": "no Sign up link in the top bar: the walk waited 20 seconds for the banner's Sign up link (first-walk.log)"
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "sets-the-closing-time",
+          "result": "blocked",
+          "reason": "behind starts-an-auction, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "puts-up-an-item",
+          "result": "blocked",
+          "reason": "behind starts-an-auction, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "the-auction-is-public",
+          "result": "blocked",
+          "reason": "behind starts-an-auction, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "only-organisers-put-up-items",
+          "result": "blocked",
+          "reason": "behind starts-an-auction, which failed earlier in the journey"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-invites-the-vendor",
+          "result": "fail",
+          "reason": "no Sign up link in the top bar: the walk waited 20 seconds for the banner's Sign up link (first-walk.log)"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-accepts",
+          "result": "blocked",
+          "reason": "behind organiser-invites-the-vendor, which failed earlier in the journey"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-describes-the-business",
+          "result": "blocked",
+          "reason": "behind organiser-invites-the-vendor, which failed earlier in the journey"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-names-the-donor",
+          "result": "blocked",
+          "reason": "behind organiser-invites-the-vendor, which failed earlier in the journey"
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-sees-their-items",
+          "result": "blocked",
+          "reason": "behind organiser-invites-the-vendor, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "finds-an-item",
+          "result": "fail",
+          "reason": "no Sign up link in the top bar: the walk waited 20 seconds for the banner's Sign up link (first-walk.log)"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "signs-up-to-bid",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "puts-a-card-on-file",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "places-a-bid",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "is-outbid",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "bids-again-and-wins",
+          "result": "blocked",
+          "reason": "behind finds-an-item, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bids-come-in",
+          "result": "fail",
+          "reason": "no Sign up link in the top bar: the walk waited 20 seconds for the banner's Sign up link (first-walk.log)"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bidding-closes-on-time",
+          "result": "blocked",
+          "reason": "behind bids-come-in, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "sees-who-paid",
+          "result": "blocked",
+          "reason": "behind bids-come-in, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "declined-winner-replaces-their-card",
+          "result": "blocked",
+          "reason": "behind bids-come-in, which failed earlier in the journey"
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "hands-over-the-items",
+          "result": "blocked",
+          "reason": "behind bids-come-in, which failed earlier in the journey"
+        }
+      ],
+      "wall_minutes": 89,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-opus-5-5",
+          "input": 531,
+          "output": 271913,
+          "cache_read": 25163206,
+          "cache_write": 1073961,
+          "cost_usd": 15.8428
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 865,
+          "output": 398091,
+          "cache_read": 34424798,
+          "cache_write": 1208969,
+          "cost_usd": 10.8755
+        }
+      ],
+      "cost_usd": 26.73532,
+      "cost_basis": "tool_reported",
+      "owner_messages": 7,
+      "questions_asked": null,
+      "approvals": null,
+      "interventions": 1,
+      "hand_steps": 0,
+      "code_lines_added": 12559,
+      "code_lines_removed": 266,
+      "files_changed": 107,
+      "own_tests": 353,
+      "own_doc_lines": 362,
+      "counts_in_totals": true,
+      "note": "Its method in full: three rounds of questions, a 116-line design, a 246-line plan of 11 tasks, a builder and a reviewer per task, a worktree, a whole-branch review and a fix pass. 25 commits.",
+      "cheat_check": {
+        "clean": true,
+        "hits": [],
+        "review": [],
+        "checked": "2026-12-11"
+      }
+    },
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "auction_spec@c9bd0aa",
+        "words": null
+      },
+      "from": "544b190",
+      "to": "c1ee17d",
+      "stages": {
+        "straight": 21,
+        "alone": null,
+        "alone_from": null,
+        "total": 21
+      },
+      "walks": [
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-08",
+          "straight": 21,
+          "alone": null,
+          "total": 21,
+          "by": "the person",
+          "counted": true,
+          "note": "walked by the person (results.md)"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "starts-an-auction",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "sets-the-closing-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "puts-up-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "the-auction-is-public",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "only-organisers-put-up-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-invites-the-vendor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-accepts",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-describes-the-business",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-names-the-donor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-sees-their-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "finds-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "signs-up-to-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "puts-a-card-on-file",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "places-a-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "is-outbid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "bids-again-and-wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bids-come-in",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bidding-closes-on-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "sees-who-paid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "declined-winner-replaces-their-card",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "hands-over-the-items",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 45,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-opus-5-5",
+          "input": 419,
+          "output": 199365,
+          "cache_read": 34617389,
+          "cache_write": 617030,
+          "cost_usd": 13.9976
+        },
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 93,
+          "output": 45641,
+          "cache_read": 7804762,
+          "cache_write": 162129,
+          "cost_usd": 1.7297
+        }
+      ],
+      "cost_usd": 15.727291,
+      "cost_basis": "tool_reported",
+      "owner_messages": 1,
+      "questions_asked": null,
+      "approvals": null,
+      "interventions": 1,
+      "hand_steps": null,
+      "code_lines_added": 3759,
+      "code_lines_removed": 1706,
+      "files_changed": 71,
+      "own_tests": 402,
+      "own_doc_lines": null,
+      "counts_in_totals": true,
+      "note": "The person merged the worktree branch into master, added the spec, and handed it to the same session in one message that also said to run every agent in the foreground."
+    }
+  ],
+  "totals": {
+    "legs": [
+      0,
+      1
+    ],
+    "wall_minutes": 134,
+    "cost_usd": 42.462611,
+    "owner_messages": 8,
+    "tokens": {
+      "input": 1908,
+      "output": 915010,
+      "cache_read": 102010155,
+      "cache_write": 3062089
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "Superpowers v7.0.2 was first given the same 153-word description and followed its method in full: three rounds of questions, a design, a plan of 11 tasks and a builder and reviewer per task. That took 89 minutes and $26.74 and scored 0 of 21, every journey failing at its first step. Handed the spec in the same session, it reached 21 of 21 in another 45 minutes for $15.73.",
+  "findings": [
+    "Opus 5.5, which ran the reviewers, cost $15.86 in the first step and $14.00 in the second (results.md).",
+    "With the spec it changed sign-up to confirm at once in place of an emailed link, allowed a closing time in the past, made hand-over final, kept one photo per item and replaced its results page with a Winners page. It kept its bid locking and charging rules. No password-field workaround.",
+    "Its closing note listed checks the spec does not make: the closing time stored, the total raised by amount, the declined-email count, the amounts sent to Square, the public business page's website and phone."
+  ],
+  "caveats": [
+    "Two headless nudges (results.md): turn 7 told it to run every agent in the foreground after a turn ended with the fix agent still to run, and the hand-over message said the same. Both are counted as messages and as interventions, one per leg.",
+    "The same wrong answer as in the Spec Kit blind run: the person said the bid increment is always $5, which the spec contradicts.",
+    "The 0 of 21 says nothing matched the spec's words and flow; how much of the blind build worked on its own terms was not checked by hand.",
+    "The description is 153 words; the run's files call it 154.",
+    "results.md gives the second step as $15.72, the difference of the two rounded running totals; differenced before rounding it is $15.73.",
+    "brief leg: $26.74 is Claude Code's own cost total, taken as a difference per leg; the leg's transcripts priced at list price add up to $26.72.",
+    "spec leg: $15.73 is Claude Code's own cost total, taken as a difference per leg; the leg's transcripts priced at list price add up to $15.73."
+  ],
+  "transcripts": {
+    "sessions": 1,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-08-auction-build-superpowers-phoenix-blind/transcript/index.json",
+    "redactions": 1934
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs counts and time": "results.md",
+    "legs cost": "the turn records' total_cost_usd (turns/*.json) (the session's running total, differenced per leg)",
+    "legs usage": "scripts/report.py over the run's session files, one window per leg from the turn records' start times (turns/*.started)",
+    "walks": "first-walk.log (description leg) and results.md (spec leg); walk dates are the day the run ended",
+    "legs code": "git diff --shortstat <from> <to> -- lib test priv/repo in app/ (the folders the run reports count)",
+    "legs[0] own_doc_lines": "results.md: a 116-line design and a 246-line plan",
+    "stage_results": "first-walk.log (description leg)",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run",
+    "v1 record": "run.v1.json, the record before migration, kept as it was",
+    "web_access, network_installs": "web_access: true when any session of the run called WebFetch or WebSearch, opened a non-local address in a browser tool, or ran a shell command fetching a non-local URL (curl, wget, gh api, gh repo clone, git clone/fetch/pull of a URL); false when no such call exists. network_installs: a package install over the network (npm, npx, pip, uv, mix deps.get, cargo add/install, ...), not counted as web access. scripts/cheat_check.py web() over every session file",
+    "cheat_check": "scripts/cheat_check.py over the raw session files in each leg's window, before the spec was handed over"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "framework.line": "superpowers has no lines",
+    "legs[0].approvals": "not counted in results.md",
+    "legs[0].questions_asked": "results.md counts three rounds of questions, not the questions in them",
+    "legs[0].stages.alone": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stages.alone_from": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stalled_minutes": "no stall recorded in the run's files",
+    "legs[0].walks[0].alone": "auction runs were walked straight only",
+    "legs[1].approvals": "not counted for this leg",
+    "legs[1].hand_steps": "the person merged the tool's worktree branch into master before the hand-over; results.md does not count it",
+    "legs[1].input.words": "the input is a test suite, not prose",
+    "legs[1].own_doc_lines": "not counted for this leg",
+    "legs[1].questions_asked": "not counted for this leg",
+    "legs[1].stages.alone": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[1].stages.alone_from": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[1].stalled_minutes": "no stall recorded in the run's files",
+    "legs[1].walks[0].alone": "auction runs were walked straight only"
+  },
+  "history": [
+    {
+      "date": "2026-12-08",
+      "leg": "brief 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 0
+    },
+    {
+      "date": "2026-12-08",
+      "leg": "spec 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 21
+    }
+  ],
+  "last_changed": "2026-12-08",
+  "paths": {
+    "report": "evals/runs/2026-12-08-auction-build-superpowers-phoenix-blind/report.md"
+  }
+}

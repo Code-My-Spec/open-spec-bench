@@ -1,0 +1,106 @@
+{
+ "run": "2026-12-09-auction-build-codemyspec-factory-ash-run1",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "build",
+   "date": "2026-12-09",
+   "turns": 17,
+   "events": 81,
+   "bytes": 145341,
+   "chunks": [
+    "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s01.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s02",
+   "label": "build",
+   "date": "2026-12-09",
+   "turns": 12,
+   "events": 40,
+   "bytes": 101471,
+   "chunks": [
+    "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s02.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s03",
+   "label": "build",
+   "date": "2026-12-09",
+   "turns": 11,
+   "events": 37,
+   "bytes": 98079,
+   "chunks": [
+    "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s03/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s03.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s04",
+   "label": "build",
+   "date": "2026-12-09",
+   "turns": 24,
+   "events": 90,
+   "bytes": 130633,
+   "chunks": [
+    "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s04/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s04.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s05",
+   "label": "build",
+   "date": "2026-12-09",
+   "turns": 5,
+   "events": 25,
+   "bytes": 28696,
+   "chunks": [
+    "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s05/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s05.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s06",
+   "label": "build",
+   "date": "2026-12-09",
+   "turns": 11,
+   "events": 41,
+   "bytes": 49381,
+   "chunks": [
+    "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s06/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-09-auction-build-codemyspec-factory-ash-run1/s06.jsonl",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 6,
+  "chunks": 6,
+  "rendered_bytes": 553601,
+  "cut": 0,
+  "redactions": {
+   "app_path": 379,
+   "assignment": 52,
+   "card_id": 13,
+   "env_line": 4,
+   "high_entropy": 7,
+   "identity": 4,
+   "keyword_value": 4,
+   "known_value": 1,
+   "local_host": 1,
+   "payment_id": 20,
+   "phone": 2,
+   "token_prefix": 1,
+   "url_query": 2,
+   "url_userinfo": 2,
+   "uuid": 22
+  }
+ }
+}

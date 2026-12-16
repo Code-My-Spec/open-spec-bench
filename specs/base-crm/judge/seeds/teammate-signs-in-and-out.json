@@ -1,0 +1,25 @@
+{
+  "stage": "teammate-signs-in-and-out",
+  "studio": {
+    "name": "Hollis & Pine"
+  },
+  "people": [
+    {
+      "name": "Maya Hollis",
+      "email": "maya@hollispine.test",
+      "password": "example-walk-1",
+      "role": "owner"
+    },
+    {
+      "name": "Sam Ortiz",
+      "email": "sam@hollispine.test",
+      "password": "example-walk-1",
+      "role": "teammate"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "deals": [],
+  "follow_ups": [],
+  "notes": []
+}

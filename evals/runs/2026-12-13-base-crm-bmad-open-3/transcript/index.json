@@ -1,0 +1,406 @@
+{
+ "run": "2026-12-13-base-crm-bmad-open-3",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "bmad",
+   "date": "2026-12-13",
+   "turns": 4,
+   "events": 71,
+   "bytes": 71421,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s01.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s02",
+   "label": "agent: general-purpose / Implement the studio CRM plan",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 38,
+   "bytes": 34198,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s02.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s03",
+   "label": "agent: general-purpose / Quick review of CRM diff",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 12,
+   "bytes": 13788,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s03/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s03.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s04",
+   "label": "bmad-agent-pm",
+   "date": "2026-12-13",
+   "turns": 4,
+   "events": 38,
+   "bytes": 40351,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s04/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s04.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s05",
+   "label": "agent: general-purpose / BMad next-step lookup",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 10,
+   "bytes": 6568,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s05/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s05.jsonl",
+   "parent": "s04",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s06",
+   "label": "bmad-agent-architect",
+   "date": "2026-12-13",
+   "turns": 3,
+   "events": 69,
+   "bytes": 71515,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s06/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s06.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s07",
+   "label": "agent: general-purpose / Quick review of serve change",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 10,
+   "bytes": 12455,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s07/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s07.jsonl",
+   "parent": "s06",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s08",
+   "label": "bmad-agent-po",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 40,
+   "bytes": 48637,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s08/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s08.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s09",
+   "label": "agent: general-purpose / Validate ticket tree and stories",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 26,
+   "bytes": 28597,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s09/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s09.jsonl",
+   "parent": "s08",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s10",
+   "label": "bmad-agent-dev",
+   "date": "2026-12-13",
+   "turns": 2,
+   "events": 80,
+   "bytes": 79409,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s10/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s10.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 46,
+     "t": 2369.3
+    }
+   ]
+  },
+  {
+   "session": "s11",
+   "label": "agent: general-purpose / Build ticket 1.1 unattended",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 51,
+   "bytes": 57276,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s11/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s11.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s12",
+   "label": "agent: general-purpose / Quick review of ticket 1.1",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 16,
+   "bytes": 17178,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s12/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s12.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s13",
+   "label": "agent: general-purpose / Build ticket 1.2 unattended",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 66,
+   "bytes": 67884,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s13/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s13.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s14",
+   "label": "agent: general-purpose / Implement ticket 1.2 plan",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 30,
+   "bytes": 34645,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s14/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s14.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s15",
+   "label": "agent: general-purpose / Quick review of ticket 1.2",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 22,
+   "bytes": 23565,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s15/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s15.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s16",
+   "label": "agent: general-purpose / Build ticket 2.1 unattended",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 52,
+   "bytes": 55281,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s16/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s16.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s17",
+   "label": "agent: general-purpose / Quick review of ticket 2.1",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 16,
+   "bytes": 15750,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s17/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s17.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s18",
+   "label": "agent: general-purpose / Build ticket 2.2 unattended",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 42,
+   "bytes": 46296,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s18/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s18.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s19",
+   "label": "agent: general-purpose / Quick review of ticket 2.2",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 16,
+   "bytes": 17698,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s19/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s19.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s20",
+   "label": "agent: general-purpose / Build ticket 3.1 unattended",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 54,
+   "bytes": 59980,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s20/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s20.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s21",
+   "label": "agent: general-purpose / Quick review of ticket 3.1 diff",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 14,
+   "bytes": 16744,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s21/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s21.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s22",
+   "label": "agent: general-purpose / Build ticket 4.1 unattended",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 51,
+   "bytes": 58447,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s22/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s22.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s23",
+   "label": "agent: general-purpose / Quick review of ticket 4.1 diff",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 22,
+   "bytes": 21741,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s23/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s23.jsonl",
+   "parent": "s10",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s24",
+   "label": "agent: general-purpose / Make the spec walk pass",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 68,
+   "bytes": 76057,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s24/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s24.jsonl",
+   "parent": "s10",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s25",
+   "label": "agent: general-purpose / Implement spec-walk plan",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 40,
+   "bytes": 48030,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s25/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s25.jsonl",
+   "parent": "s10",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s26",
+   "label": "agent: general-purpose / Quick review of spec-walk diff",
+   "date": "2026-12-13",
+   "turns": 1,
+   "events": 20,
+   "bytes": 21287,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-bmad-open-3/s26/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-bmad-open-3/s26.jsonl",
+   "parent": "s10",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 26,
+  "chunks": 26,
+  "rendered_bytes": 1044798,
+  "cut": 0,
+  "redactions": {
+   "app_path": 824,
+   "assignment": 93,
+   "bearer": 2,
+   "credit": 1,
+   "email": 298,
+   "env_line": 19,
+   "handle": 2,
+   "high_entropy": 12,
+   "identity": 213,
+   "known_name": 45,
+   "known_value": 23,
+   "local_host": 1,
+   "name_again": 102,
+   "name_pair": 46,
+   "name_possessive": 5,
+   "path": 177,
+   "tool_id": 1,
+   "url_query": 1,
+   "uuid": 32
+  }
+ }
+}

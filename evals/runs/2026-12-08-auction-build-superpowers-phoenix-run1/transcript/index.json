@@ -1,0 +1,52 @@
+{
+ "run": "2026-12-08-auction-build-superpowers-phoenix-run1",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "build",
+   "date": "2026-12-08",
+   "turns": 3,
+   "events": 112,
+   "bytes": 124828,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-superpowers-phoenix-run1/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-superpowers-phoenix-run1/s01.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s02",
+   "label": "agent: general-purpose / Final whole-branch code review",
+   "date": "2026-12-08",
+   "turns": 1,
+   "events": 16,
+   "bytes": 27080,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-superpowers-phoenix-run1/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-superpowers-phoenix-run1/s02.jsonl",
+   "parent": "s01",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 2,
+  "chunks": 2,
+  "rendered_bytes": 151908,
+  "cut": 0,
+  "redactions": {
+   "app_path": 59,
+   "assignment": 14,
+   "card_id": 19,
+   "env_line": 1,
+   "high_entropy": 5,
+   "local_host": 2,
+   "path": 10,
+   "payment_id": 18,
+   "phone": 2,
+   "tool_id": 1,
+   "url_userinfo": 1,
+   "uuid": 9
+  }
+ }
+}

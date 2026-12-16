@@ -1,0 +1,151 @@
+{
+ "run": "2026-12-15-base-crm-codemyspec-skills-open-3",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "codemyspec:specify",
+   "date": "2026-12-15",
+   "turns": 10,
+   "events": 161,
+   "bytes": 169440,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s01.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 127,
+     "t": 3537.4
+    }
+   ]
+  },
+  {
+   "session": "s02",
+   "label": "agent: general-purpose / Check plan against request",
+   "date": "2026-12-15",
+   "turns": 1,
+   "events": 13,
+   "bytes": 13445,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s02.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s03",
+   "label": "agent: general-purpose / Write J1 browser tests",
+   "date": "2026-12-15",
+   "turns": 1,
+   "events": 28,
+   "bytes": 21900,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s03/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s03.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s04",
+   "label": "agent: general-purpose / Write J2 browser tests",
+   "date": "2026-12-15",
+   "turns": 1,
+   "events": 16,
+   "bytes": 16170,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s04/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s04.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s05",
+   "label": "agent: general-purpose / Write J3 browser tests",
+   "date": "2026-12-15",
+   "turns": 1,
+   "events": 29,
+   "bytes": 27413,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s05/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s05.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s06",
+   "label": "agent: general-purpose / Write J4 notes tests",
+   "date": "2026-12-15",
+   "turns": 1,
+   "events": 14,
+   "bytes": 14698,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s06/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s06.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s07",
+   "label": "agent: general-purpose / Write J5 deals tests",
+   "date": "2026-12-15",
+   "turns": 1,
+   "events": 30,
+   "bytes": 24082,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s07/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s07.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s08",
+   "label": "agent: general-purpose / Write J6 my-day tests",
+   "date": "2026-12-15",
+   "turns": 1,
+   "events": 16,
+   "bytes": 18656,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s08/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-3/s08.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  }
+ ],
+ "stats": {
+  "sessions": 8,
+  "chunks": 8,
+  "rendered_bytes": 305804,
+  "cut": 0,
+  "redactions": {
+   "app_path": 140,
+   "assignment": 42,
+   "email": 1,
+   "high_entropy": 1,
+   "identity": 2,
+   "known_value": 15,
+   "name_again": 2,
+   "name_email_local": 2,
+   "name_pair": 2,
+   "path": 48,
+   "tool_id": 3,
+   "uuid": 11
+  }
+ }
+}

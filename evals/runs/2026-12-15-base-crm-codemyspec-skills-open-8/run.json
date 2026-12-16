@@ -1,0 +1,580 @@
+{
+  "schema": 2,
+  "eval": "base-crm",
+  "eval_version": {
+    "brief": "v4",
+    "spec": "base_crm_spec@44e2b1d"
+  },
+  "run_id": "2026-12-15-base-crm-codemyspec-skills-open-8",
+  "date": "2026-12-15",
+  "framework": {
+    "name": "codemyspec-skills",
+    "version": "0.6.0",
+    "line": null
+  },
+  "framework_name": "codemyspec-skills",
+  "language": "elixir",
+  "stack": "phoenix",
+  "database": "sqlite",
+  "stack_chosen_by": "tool",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "harness": "claude-code headless",
+  "operator": "agent",
+  "web_access": false,
+  "network_installs": true,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "brief",
+      "try": 1,
+      "input": {
+        "kind": "brief",
+        "file": "evals/base-crm/brief-v4.md",
+        "words": 637
+      },
+      "cheat_check": {
+        "clean": true,
+        "hits": [],
+        "review": [],
+        "checked": "2026-12-15"
+      },
+      "from": "start (a1c523f)",
+      "to": "blind-build (5b7a5b4)",
+      "stages": {
+        "straight": 10,
+        "alone": 11,
+        "alone_from": "44e2b1d",
+        "total": 26
+      },
+      "walks": [
+        {
+          "judge_commit": "44e2b1d",
+          "date": "2026-12-15",
+          "straight": 10,
+          "alone": 11,
+          "total": 26,
+          "by": "scripts/evalrun.py judge",
+          "counted": true,
+          "note": "2 straight walk(s) by the phoenix spec-walk template from outside app/: 10, 10 passed; alone 11 of 26; logs walks/brief-1-walk1-*.log"
+        },
+        {
+          "judge_commit": "3261288",
+          "date": "2026-12-15",
+          "straight": 10,
+          "alone": null,
+          "total": 26,
+          "by": "re-walk of the blind-build tag from a clone, outside scripts/evalrun.py",
+          "counted": true,
+          "note": "1 straight walk with the run's worksheet.json: 10 passed; 1 without it: 10 passed; recorded score at 44e2b1d: 10; not walked alone; logs walks/brief-rewalk-3261288-*.log"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "set-up-the-studio",
+          "stage": "registers",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "adds-a-teammate",
+          "result": "blocked",
+          "reason": "behind registers, which failed earlier in the journey"
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "teammate-signs-in-and-out",
+          "result": "blocked",
+          "reason": "behind registers, which failed earlier in the journey"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-without-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-as-a-duplicate",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "saved",
+          "result": "blocked",
+          "reason": "behind refused-as-a-duplicate, which failed earlier in the journey"
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "by-part-of-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "no-match",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "edits",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "delete-refused-while-a-deal-is-open",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "deletes",
+          "result": "blocked",
+          "reason": "behind delete-refused-while-a-deal-is-open, which failed earlier in the journey"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "adds-a-company",
+          "result": "fail",
+          "reason": "TimeoutError: locator.click: Timeout 10000ms exceeded."
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "links-a-contact",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "company-page",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "from-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "refused-without-a-contact",
+          "result": "fail",
+          "reason": "TimeoutError: locator.elementHandle: Timeout 10000ms exceeded."
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "advances",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "wins",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "loses",
+          "result": "blocked",
+          "reason": "behind wins, which failed earlier in the journey"
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "board",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "closed-deals-off-the-board",
+          "result": "blocked",
+          "reason": "behind board, which failed earlier in the journey"
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "adds-a-note",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "seen-by-the-team",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "sets-a-follow-up",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "today-view",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "done",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 17.5,
+      "stalled_minutes": 0.0,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 89,
+          "output": 82760,
+          "cache_read": 3085654,
+          "cache_write": 119734,
+          "cost_usd": 1.6153
+        }
+      ],
+      "cost_usd": 1.6153,
+      "cost_basis": "tool_reported",
+      "owner_messages": 6,
+      "questions_asked": 8,
+      "approvals": 0,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 2198,
+      "code_lines_removed": 0,
+      "files_changed": 70,
+      "own_tests": 5,
+      "own_doc_lines": 415,
+      "counts_in_totals": true,
+      "note": "The protocol's CodeMySpec phases; 6 turns.",
+      "code_lines": {
+        "app": 1602,
+        "tests": 596,
+        "generated": 1674,
+        "generators": 3,
+        "rule": "code-lines-1"
+      }
+    },
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "base_crm_spec@44e2b1d",
+        "words": null
+      },
+      "from": "9882cc5",
+      "to": "to-spec (e7be9c6)",
+      "stages": {
+        "straight": 26,
+        "alone": 20,
+        "alone_from": "44e2b1d",
+        "total": 26
+      },
+      "walks": [
+        {
+          "judge_commit": "44e2b1d",
+          "date": "2026-12-15",
+          "straight": 26,
+          "alone": 20,
+          "total": 26,
+          "by": "scripts/evalrun.py judge",
+          "counted": true,
+          "note": "2 straight walk(s) by app/spec-walk.sh: 26, 26 passed; alone 20 of 26; logs walks/spec-1-walk1-*.log"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "set-up-the-studio",
+          "stage": "registers",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "adds-a-teammate",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "teammate-signs-in-and-out",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-without-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-as-a-duplicate",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "saved",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "by-part-of-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "no-match",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "edits",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "delete-refused-while-a-deal-is-open",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "deletes",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "adds-a-company",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "links-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "company-page",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "from-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "refused-without-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "advances",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "loses",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "board",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "closed-deals-off-the-board",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "adds-a-note",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "seen-by-the-team",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "sets-a-follow-up",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "today-view",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "done",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 12.7,
+      "stalled_minutes": 0.0,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 46,
+          "output": 22299,
+          "cache_read": 3734031,
+          "cache_write": 45713,
+          "cost_usd": 0.7793
+        }
+      ],
+      "cost_usd": 0.7793,
+      "cost_basis": "tool_reported",
+      "owner_messages": 1,
+      "questions_asked": 0,
+      "approvals": 0,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 261,
+      "code_lines_removed": 52,
+      "files_changed": 17,
+      "own_tests": 5,
+      "own_doc_lines": 0,
+      "counts_in_totals": true,
+      "note": "The protocol's CodeMySpec phases; 1 turns.",
+      "code_lines": {
+        "app": 253,
+        "tests": 8,
+        "generated": 13,
+        "generators": 1,
+        "rule": "code-lines-1"
+      }
+    }
+  ],
+  "totals": {
+    "legs": [
+      0,
+      1
+    ],
+    "wall_minutes": 30.2,
+    "cost_usd": 2.3946,
+    "owner_messages": 7,
+    "tokens": {
+      "input": 135,
+      "output": 105059,
+      "cache_read": 6819685,
+      "cache_write": 165447
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "CodeMySpec skills 0.6.0 built the base CRM on Phoenix (Elixir, SQLite) from version 8 of the brief in 18 minutes for $1.62, with 6 owner messages and 8 questions. The judge passed 10 of 26 stages in a straight walk and 11 walked one at a time. Handed the judge suite, it reached 26 of 26 in another 13 minutes for $0.78.",
+  "findings": [
+    "Questions: 8. Answered from the ready answers: 11, 9, 5, 9, 19, 3. \"You decide, keep it simple.\" for: questions 5 and 8.",
+    "Brief leg, set-up-the-studio: registers failed: Error: expect(locator).toBeVisible() failed",
+    "Brief leg, add-a-contact: refused-as-a-duplicate failed: Error: expect(locator).toBeVisible() failed",
+    "Brief leg, find-a-contact: no-match failed: Error: expect(locator).toBeVisible() failed",
+    "Brief leg, edit-and-delete-a-contact: delete-refused-while-a-deal-is-open failed: Error: expect(locator).toBeVisible() failed",
+    "Brief leg, companies-and-their-people: adds-a-company failed: TimeoutError: locator.click: Timeout 10000ms exceeded.",
+    "Brief leg, open-a-deal: refused-without-a-contact failed: TimeoutError: locator.elementHandle: Timeout 10000ms exceeded.",
+    "Brief leg, move-a-deal: wins failed: Error: expect(locator).toBeVisible() failed",
+    "Brief leg, see-the-pipeline: board failed: Error: expect(locator).toBeVisible() failed",
+    "Stack: Phoenix, Elixir, SQLite.",
+    "Brief leg re-walked under judge 3261288 with a worksheet of the app's own words (worksheet.json, filled from the code by a separate model): 10 of 26; without the worksheet 10; recorded at 44e2b1d: 10."
+  ],
+  "caveats": [
+    "Setup before the spec leg (spec/ as a submodule at 44e2b1d, spec-walk.sh) was declared and is not counted.",
+    "Operated by an agent under evals/base-crm/operator-protocol.md."
+  ],
+  "transcripts": {
+    "sessions": 1,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-15-base-crm-codemyspec-skills-open-8/transcript/index.json",
+    "redactions": 110
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs owner_messages, questions_asked, approvals, interventions, hand_steps": "scripts/evalrun.py turn: one count per message by its kind (evalrun.json turns)",
+    "legs window, from, to": "scripts/evalrun.py leg start / leg end (UTC, the app's commits)",
+    "stack, language, database": "scripts/evalrun.py stack: read from the app's files at 5b7a5b4 (mix.exs depends on phoenix, not ash)",
+    "legs usage, wall_minutes": "scripts/report.py over the run's session files, one window per leg (legs[].window)",
+    "legs cost": "tool_reported: the turn records' total_cost_usd (turns/*.json), the session's running total differenced per leg; otherwise the leg's usage at list price",
+    "legs code": "scripts/code_lines.py, rule code-lines-1 (evals/base-crm/operator-protocol.md, Code lines): code_lines.app and .tests are hand-written lines added from <from> to <to>, generator output (generators.tsv) excluded; code_lines_added is their sum, code_lines_removed and files_changed the counted files' diff; own_tests: git grep -cE '^[[:space:]]*test[[:space:]]+\"' at <to>; own_doc_lines: lines added to *.md outside the handed-over spec",
+    "web_access, network_installs": "scripts/cheat_check.py web() over every session file",
+    "cheat_check": "scripts/cheat_check.py over the raw session files in each leg's window, before the spec",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "framework.line": "codemyspec-skills has no lines",
+    "legs[1].input.words": "the input is the judge suite: no word count",
+    "legs[0].walks[1].alone": "not walked stage by stage alone on this walk"
+  },
+  "history": [
+    {
+      "date": "2026-12-15",
+      "leg": "brief 1",
+      "judge_commit": "44e2b1d",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 10
+    },
+    {
+      "date": "2026-12-15",
+      "leg": "brief 1",
+      "judge_commit": "3261288",
+      "what_changed": "judge 3261288: judge change",
+      "straight_before": 10,
+      "straight_after": 10
+    },
+    {
+      "date": "2026-12-15",
+      "leg": "spec 1",
+      "judge_commit": "44e2b1d",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 26
+    }
+  ],
+  "last_changed": "2026-12-15",
+  "paths": {
+    "report": "evals/runs/2026-12-15-base-crm-codemyspec-skills-open-8/report.md"
+  }
+}

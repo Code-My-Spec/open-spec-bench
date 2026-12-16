@@ -1,0 +1,13 @@
+slug: move-a-deal
+title: "Move a deal along the pipeline"
+starts_on: the seed, signed in as Maya
+stages:
+  - id: advances
+    name: Advance
+    done_when: "Moving Bakery rebrand to Negotiation shows stage Negotiation on the deal page"
+  - id: wins
+    name: Win
+    done_when: "Marking it Won shows Won and the date won"
+  - id: loses
+    name: Lose
+    done_when: "Marking Kestrel spring campaign Lost shows Lost"

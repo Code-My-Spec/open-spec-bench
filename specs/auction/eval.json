@@ -1,0 +1,187 @@
+{
+  "eval": "auction-build",
+  "title": "Auction build: a school fun fair's silent auction from a fixed spec",
+  "purpose": "Build a silent auction app for a school fun fair to a fixed reference spec of four journeys and 21 browser-tested stages, then walk the spec against the result.",
+  "kind": "build",
+  "spec_visibility": "public",
+  "note": "No owner's brief exists for this eval yet. Most runs were handed the spec itself from the start. The two blind runs were first given a plain description of the app (below, version \"description\"), then the spec in the same session. The run files call the description 154 words; that count includes the /speckit-specify command in front of it in the Spec Kit run. The text alone is 153 words.",
+  "briefs": [
+    {
+      "version": "description",
+      "file": "specs/auction/description.md",
+      "words": 153,
+      "changed": "the description the blind runs were given first, before the spec (not an owner's brief)"
+    }
+  ],
+  "briefs_from": "the first message of the Superpowers blind run; the Spec Kit blind run sent the same text after /speckit-specify",
+  "spec": {
+    "repo": "auction_spec",
+    "commits": [
+      {
+        "commit": "801f682",
+        "date": "2026-12-07",
+        "what": "A missing link or field fails by name, not by the stage timing out"
+      },
+      {
+        "commit": "c9bd0aa",
+        "date": "2026-12-08",
+        "what": "Stage tests for an Elixir app are generated in the loop's format"
+      }
+    ],
+    "note": "Judging commits, oldest first. The Phoenix loop run was walked at 801f682; every later run at c9bd0aa, which only adds drill/stage_tests.py, so the journeys and tests are the same."
+  },
+  "journeys": [
+    {
+      "file": "journeys/organiser-starts-an-auction.yml",
+      "slug": "organiser-starts-an-auction",
+      "title": "Someone starts an auction, which makes them its organiser, sets when its bidding closes and puts up an item that anyone can see and only its organisers can add",
+      "stages": [
+        {
+          "id": "starts-an-auction",
+          "name": "Starts an auction",
+          "done_when": "A person signs up and, from Start an auction in the top bar, names an auction and presses Start auction; they are told Auction started and land on its page, headed with its name, which says No items yet. and offers them Put up an item, Invite vendor, Winners and Sponsors; the name must be filled in"
+        },
+        {
+          "id": "sets-the-closing-time",
+          "name": "Sets when bidding closes",
+          "done_when": "On the auction's page the organiser fills in Bidding closes at with a time next year and presses Set closing time; they are told Closing time set, and the page says Bidding closes with that time and how long is left"
+        },
+        {
+          "id": "puts-up-an-item",
+          "name": "Puts up an item",
+          "done_when": "Put up an item asks for Title, Description, Starting price ($), Minimum bid increment ($), Donor business, Donor (if not a business above), Value ($) and Photo (jpg or png, up to 5 MB); Put it up with no photo says Photo can't be blank; with a photo, a starting price of 40, an increment of 5, a value of 300 and a donor, they land on the item's page, which shows the photo, Starting bid: $40, Value: $300, Minimum bid increment: $5 and Graciously donated by: the donor"
+        },
+        {
+          "id": "the-auction-is-public",
+          "name": "The auction is public",
+          "done_when": "Someone not signed in finds the auction by its name on the start page and sees the item there with its photo, Starting bid, $40, Donated by its donor and Worth $300; its page shows the same, how long bidding has left and, where the bid form would be, Sign up to bid and Sign in"
+        },
+        {
+          "id": "only-organisers-put-up-items",
+          "name": "Only organisers put up items",
+          "done_when": "A person who signs up themselves is told Account created successfully!, sees no Put up an item on the auction, and opening the address of its form sends them to the start page saying Only administrators can access that page."
+        }
+      ]
+    },
+    {
+      "file": "journeys/vendor-joins-the-auction.yml",
+      "slug": "vendor-joins-the-auction",
+      "title": "A local business is invited, describes itself, and is advertised beside the item it gave",
+      "stages": [
+        {
+          "id": "organiser-invites-the-vendor",
+          "name": "The organiser invites the vendor",
+          "done_when": "From Invite vendor on their auction's page the organiser sends an invitation to an email and is told Invitation sent to that email; the mail it gets has the subject You're invited to and the auction's name"
+        },
+        {
+          "id": "vendor-accepts",
+          "name": "The vendor accepts",
+          "done_when": "The mailed link welcomes them by their email and asks for Full name, Phone and Password; Set password signs them in, saying Welcome! Your vendor account is ready., with My business in the top bar; opening the link again says Invitation link is invalid or it has expired."
+        },
+        {
+          "id": "vendor-describes-the-business",
+          "name": "The vendor describes the business",
+          "done_when": "My business is headed Your business and offers Edit profile, which asks for Business name, Short description, Website, Phone and Logo (jpg or png, up to 5 MB); the name must be filled in; saved with all five they are told Profile saved, and My business is headed with the name and shows the logo, description, website and phone"
+        },
+        {
+          "id": "organiser-names-the-donor",
+          "name": "The organiser names the donor",
+          "done_when": "Putting up an item, the organiser picks the business under Donor business; the item's page says Donated by the business's name, linking to its public page, which is headed with the name and lists the item under Items they gave; Sponsors, on the auction's page, lists the business"
+        },
+        {
+          "id": "vendor-sees-their-items",
+          "name": "The vendor sees their items",
+          "done_when": "My business lists the item under Items given in your name with Current bid: $25; on the auction's page the vendor sees no Put up an item, Invite vendor or Winners; the address of the item form tells them Only administrators can access that page. and the address of the invitation form Only the organiser can invite vendors"
+        }
+      ]
+    },
+    {
+      "file": "journeys/parent-bids-and-wins.yml",
+      "slug": "parent-bids-and-wins",
+      "title": "A parent finds an item, signs up, puts a card on file, bids, is outbid while watching, bids again, wins and has paid",
+      "stages": [
+        {
+          "id": "finds-an-item",
+          "name": "Finds an item without signing in",
+          "done_when": "Not signed in, a parent opens the auction from the start page, sees the item and opens it; Sign up to bid takes them to Sign up to bid, which asks for Full name, Phone, Email and Password"
+        },
+        {
+          "id": "signs-up-to-bid",
+          "name": "Signs up",
+          "done_when": "They sign up and are told Account created successfully!; the top bar shows their email and My bids, which says You have not bid on anything yet.; the item's page offers Add a card to bid in place of the bid form"
+        },
+        {
+          "id": "puts-a-card-on-file",
+          "name": "Puts a card on file",
+          "done_when": "Add a card to bid opens Your card, which says You need a card on file to bid. It is charged only if you win, when bidding closes.; a card Square will not keep is refused with That card was not accepted. Try another one.; a good card says Card saved and returns them to the item, which now has Your bid ($) and Place bid and says The least you can bid is $40.; Card, in the top bar, shows Card on file: VISA ending in 5858"
+        },
+        {
+          "id": "places-a-bid",
+          "name": "Places a bid",
+          "done_when": "A bid of 30 is refused with Bid too low: the least you can bid is $40; a bid of 40 says Bid placed and the item shows Highest bid: $40; My bids lists the item with $40 and Winning"
+        },
+        {
+          "id": "is-outbid",
+          "name": "Is outbid while watching",
+          "done_when": "A second bidder bids 45; without reloading, the parent's open item page shows Highest bid: $45 and tells them You were outbid on the item, the highest bid is now $45.; a bid of 46 is refused with Bid too low: the least you can bid is $50; My bids says Outbid"
+        },
+        {
+          "id": "bids-again-and-wins",
+          "name": "Bids again and wins",
+          "done_when": "They bid 50 and My bids says Winning; the organiser sets the closing time to one that has passed; the item's page says Bidding has closed and Won by the parent's email for $50, and My bids says Won and Paid"
+        }
+      ]
+    },
+    {
+      "file": "journeys/organiser-closes-and-hands-over.yml",
+      "slug": "organiser-closes-and-hands-over",
+      "title": "The organiser sets when bidding closes; when the time comes each item is won and its winner's card charged; the organiser sees who paid, a declined winner replaces their card, and paid items are handed over",
+      "stages": [
+        {
+          "id": "bids-come-in",
+          "name": "Bids come in",
+          "done_when": "In an auction with bidding open and three items up, one bid on at $60 by a bidder with a good card, one at $20 by a bidder whose card will be declined, and one not bid on, the organiser's Winners page says The fair is still open."
+        },
+        {
+          "id": "bidding-closes-on-time",
+          "name": "Bidding closes on time",
+          "done_when": "The organiser sets the closing time to the coming minute and is told Closing time set; when that minute comes, without reloading, the page stops counting down and says Bidding closed; a bid made a moment later from a page opened before is refused with Bidding has closed; the first item is Won by its bidder's email for $60, on the auction's page and on its own, and the unwanted one says No bids"
+        },
+        {
+          "id": "sees-who-paid",
+          "name": "Sees who paid",
+          "done_when": "Winners lists the first item with its winner's full name, email, phone, $60 and paid, the second with its winner, $20 and card declined, the third with No bids, and says Total raised; anyone else opening its address is sent to the start page saying Only the organiser can see the winners"
+        },
+        {
+          "id": "declined-winner-replaces-their-card",
+          "name": "The declined winner replaces their card",
+          "done_when": "The second winner's My bids says Won and Your card was declined., with Replace card; saving a good card there says Card saved and returns them to My bids, which now says Paid; the organiser's Winners page shows that item as paid"
+        },
+        {
+          "id": "hands-over-the-items",
+          "name": "Hands over the items",
+          "done_when": "On Winners the organiser presses Hand over beside the first item, which then reads paid · handed over and offers no button; its winner's My bids says Collected"
+        }
+      ]
+    }
+  ],
+  "stages_total": 21,
+  "judge": "21 Playwright stages in four journeys, walked with `just spec-walk` against the finished app, with a mail catcher and a server that replays recorded Square sandbox calls. A straight run walks each journey's stages in order, and a failed stage blocks the rest of its journey. No auction run was walked stage by stage alone. The spec is the tool's input from the start, except in the blind runs' description leg, where it is hidden until that leg is walked.",
+  "variants": [
+    {
+      "name": "spec-from-start",
+      "legs": [
+        "spec"
+      ],
+      "description": "the whole spec handed over at the start; walked afterwards"
+    },
+    {
+      "name": "description-then-spec",
+      "legs": [
+        "brief",
+        "spec"
+      ],
+      "description": "a plain description of the app first, walked against the spec; then the spec handed to the same session, walked again"
+    }
+  ]
+}

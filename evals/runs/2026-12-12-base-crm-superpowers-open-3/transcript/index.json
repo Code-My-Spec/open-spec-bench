@@ -1,0 +1,63 @@
+{
+ "run": "2026-12-12-base-crm-superpowers-open-3",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "build",
+   "date": "2026-12-12",
+   "turns": 6,
+   "events": 110,
+   "bytes": 112699,
+   "chunks": [
+    "transcripts/2026-12-12-base-crm-superpowers-open-3/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-12-base-crm-superpowers-open-3/s01.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 76,
+     "t": 7905.2
+    }
+   ]
+  },
+  {
+   "session": "s02",
+   "label": "agent: general-purpose / Final whole-branch review",
+   "date": "2026-12-12",
+   "turns": 1,
+   "events": 14,
+   "bytes": 25129,
+   "chunks": [
+    "transcripts/2026-12-12-base-crm-superpowers-open-3/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-12-base-crm-superpowers-open-3/s02.jsonl",
+   "parent": "s01",
+   "leg": "brief 1"
+  }
+ ],
+ "stats": {
+  "sessions": 2,
+  "chunks": 2,
+  "rendered_bytes": 137828,
+  "cut": 0,
+  "redactions": {
+   "app_path": 80,
+   "assignment": 28,
+   "email": 1,
+   "env_line": 2,
+   "identity": 5,
+   "known_name": 16,
+   "path": 19,
+   "uuid": 1
+  }
+ }
+}

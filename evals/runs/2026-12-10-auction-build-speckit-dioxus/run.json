@@ -1,0 +1,287 @@
+{
+  "schema": 2,
+  "eval": "auction-build",
+  "eval_version": {
+    "brief": null,
+    "spec": "auction_spec@c9bd0aa"
+  },
+  "run_id": "2026-12-10-auction-build-speckit-dioxus",
+  "date": "2026-12-10",
+  "framework": {
+    "name": "speckit",
+    "version": "1.4.9",
+    "line": null
+  },
+  "framework_name": "speckit",
+  "language": "rust",
+  "stack": "dioxus",
+  "database": "postgres",
+  "stack_chosen_by": "operator",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "harness": "claude-code headless",
+  "operator": "person",
+  "web_access": false,
+  "network_installs": false,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "auction_spec@c9bd0aa",
+        "words": null
+      },
+      "from": "9e749c8",
+      "to": "3926568",
+      "stages": {
+        "straight": 21,
+        "alone": null,
+        "alone_from": null,
+        "total": 21
+      },
+      "walks": [
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-10",
+          "straight": 21,
+          "alone": null,
+          "total": 21,
+          "by": "the operator",
+          "counted": true,
+          "note": "three walks by the operator afterwards, 21 of 21 each time (results.md)"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "starts-an-auction",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "sets-the-closing-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "puts-up-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "the-auction-is-public",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "only-organisers-put-up-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-invites-the-vendor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-accepts",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-describes-the-business",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-names-the-donor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-sees-their-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "finds-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "signs-up-to-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "puts-a-card-on-file",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "places-a-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "is-outbid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "bids-again-and-wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bids-come-in",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bidding-closes-on-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "sees-who-paid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "declined-winner-replaces-their-card",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "hands-over-the-items",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 22.4,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 156,
+          "output": 112528,
+          "cache_read": 12383956,
+          "cache_write": 230443,
+          "cost_usd": 3.2858
+        }
+      ],
+      "cost_usd": 3.28576,
+      "cost_basis": "tool_reported",
+      "owner_messages": 4,
+      "questions_asked": 0,
+      "approvals": null,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 2866,
+      "code_lines_removed": 833,
+      "files_changed": 38,
+      "own_tests": 32,
+      "own_doc_lines": 541,
+      "counts_in_totals": true,
+      "note": "The Phoenix Spec Kit run's messages with \"Phoenix app\" changed to \"Dioxus app\", on the prepared Dioxus base b955896. It committed nothing; the operator committed."
+    }
+  ],
+  "totals": {
+    "legs": [
+      0
+    ],
+    "wall_minutes": 22.4,
+    "cost_usd": 3.28576,
+    "owner_messages": 4,
+    "tokens": {
+      "input": 156,
+      "output": 112528,
+      "cache_read": 12383956,
+      "cache_write": 230443
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "Spec Kit 1.4.9, with the spec from the start, built the app on Dioxus (Rust) from a prepared base in 22.4 minutes for $3.29, asking nothing. The operator walked all 21 stages three times and all passed each time. Its own suite at the end held 32 tests, 21 of them the stage tests.",
+  "findings": [
+    "Dioxus writes required=\"true\" where the spec looks for required; its fix is a script that rewrites the attribute in the browser, not a change to how the field is rendered.",
+    "It replaced the mailed-link sign-in with passwords and removed the generated first-visit browser journey and the walk recipes; SMTP by lettre, Square by reqwest, a one-second background closer, pages that poll every second, uploads stored in Postgres.",
+    "It ran pkill -f \"just spec-walk\" once, a pattern that matches any copy's walk on a shared machine. Nothing of another session's was seen to break."
+  ],
+  "caveats": [
+    "The machine was loaded: load average 34.5 at the start and 14.4 at the end, on 10 cores, with another session compiling and running evals.",
+    "The first cold build (74 s) ran before the run and is not counted.",
+    "spec leg: $3.29 is Claude Code's own cost total, taken as a difference per leg; the leg's transcripts priced at list price add up to $3.29."
+  ],
+  "transcripts": {
+    "sessions": 1,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-10-auction-build-speckit-dioxus/transcript/index.json",
+    "redactions": 156
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs counts and time": "results.md",
+    "legs cost": "the turn records' total_cost_usd (turns/*.json) (the session's running total, differenced per leg)",
+    "legs usage": "scripts/report.py over the run's session files, one window per leg from the turn records' start times (turns/*.started)",
+    "walks": "results.md (three walks by the operator afterwards)",
+    "legs code": "git diff --shortstat <from> <to> -- src tests migrations in app/ (the folders the run reports count)",
+    "legs own_doc_lines": "results.md: spec 147, plan 84, tasks 120, research 57, data model 32, quickstart 29, contracts 37, checklist 35",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run",
+    "v1 record": "run.v1.json, the record before migration, kept as it was",
+    "web_access, network_installs": "web_access: true when any session of the run called WebFetch or WebSearch, opened a non-local address in a browser tool, or ran a shell command fetching a non-local URL (curl, wget, gh api, gh repo clone, git clone/fetch/pull of a URL); false when no such call exists. network_installs: a package install over the network (npm, npx, pip, uv, mix deps.get, cargo add/install, ...), not counted as web access. scripts/cheat_check.py web() over every session file"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "eval_version.brief": "no description or brief: the spec was the input from the start",
+    "framework.line": "speckit has no lines",
+    "legs[0].approvals": "Spec Kit has no approval step the files count",
+    "legs[0].input.words": "the input is a test suite, not prose",
+    "legs[0].stages.alone": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stages.alone_from": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stalled_minutes": "no stall recorded in the run's files",
+    "legs[0].walks[0].alone": "auction runs were walked straight only"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "leg": "spec 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 21
+    }
+  ],
+  "last_changed": "2026-12-10",
+  "paths": {
+    "report": "evals/runs/2026-12-10-auction-build-speckit-dioxus/report.md"
+  }
+}

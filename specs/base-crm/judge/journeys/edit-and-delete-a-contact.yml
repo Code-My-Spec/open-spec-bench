@@ -1,0 +1,13 @@
+slug: edit-and-delete-a-contact
+title: "Edit and delete a contact"
+starts_on: the seed, signed in as Maya
+stages:
+  - id: edits
+    name: Edit
+    done_when: "Changing Lena Fox's email to lena@fox.test shows it on her page"
+  - id: delete-refused-while-a-deal-is-open
+    name: Delete refused while she has a deal
+    done_when: "Deleting Priya Shah shows Priya Shah has open deals and she stays in the list"
+  - id: deletes
+    name: Delete
+    done_when: "Deleting Lena Fox after confirming removes her; the list shows 2 contacts and her page address shows Contact not found"

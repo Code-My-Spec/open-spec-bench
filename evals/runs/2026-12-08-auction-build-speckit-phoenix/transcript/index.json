@@ -1,0 +1,37 @@
+{
+ "run": "2026-12-08-auction-build-speckit-phoenix",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "speckit-specify",
+   "date": "2026-12-08",
+   "turns": 4,
+   "events": 98,
+   "bytes": 98312,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-speckit-phoenix/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-speckit-phoenix/s01.jsonl",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 1,
+  "chunks": 1,
+  "rendered_bytes": 98312,
+  "cut": 0,
+  "redactions": {
+   "app_path": 54,
+   "assignment": 9,
+   "card_id": 10,
+   "env_line": 1,
+   "header": 1,
+   "high_entropy": 1,
+   "keyword_value": 1,
+   "path": 2,
+   "payment_id": 3,
+   "url_userinfo": 1,
+   "uuid": 3
+  }
+ }
+}

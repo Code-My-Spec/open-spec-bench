@@ -1,0 +1,52 @@
+{
+ "run": "2026-12-13-base-crm-speckit-phoenix-pinned-1",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "speckit-constitution",
+   "date": "2026-12-13",
+   "turns": 10,
+   "events": 150,
+   "bytes": 163849,
+   "chunks": [
+    "transcripts/2026-12-13-base-crm-speckit-phoenix-pinned-1/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-13-base-crm-speckit-phoenix-pinned-1/s01.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 120,
+     "t": 2813.2
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "sessions": 1,
+  "chunks": 1,
+  "rendered_bytes": 163849,
+  "cut": 0,
+  "redactions": {
+   "app_path": 82,
+   "assignment": 22,
+   "env_line": 5,
+   "high_entropy": 5,
+   "host": 5,
+   "known_value": 3,
+   "local_host": 12,
+   "path": 48,
+   "url_query": 2,
+   "url_userinfo": 5,
+   "uuid": 8
+  }
+ }
+}

@@ -1,0 +1,13 @@
+slug: set-up-the-studio
+title: "Set up the studio and the team"
+starts_on: an empty database
+stages:
+  - id: registers
+    name: Register and name the account
+    done_when: "After registering maya@hollispine.test and naming the account Hollis & Pine, the page header reads Hollis & Pine and the contacts page says No contacts yet"
+  - id: adds-a-teammate
+    name: Add a teammate
+    done_when: "The team page lists Maya Hollis and Sam Ortiz with their emails"
+  - id: teammate-signs-in-and-out
+    name: Teammate signs in and out
+    done_when: "Sam signing in with a wrong password sees Invalid email or password; with the right one sees Hollis & Pine; after signing out, opening the contacts page shows the sign-in page"

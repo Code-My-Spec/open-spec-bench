@@ -1,0 +1,13 @@
+slug: companies-and-their-people
+title: "Companies and their people"
+starts_on: the seed, signed in as Maya
+stages:
+  - id: adds-a-company
+    name: Add a company
+    done_when: "Saving Copper Kettle Cafe with website copperkettle.test lists it among 3 companies"
+  - id: links-a-contact
+    name: Link a contact
+    done_when: "Setting Lena Fox's company to Copper Kettle Cafe shows Copper Kettle Cafe on her page"
+  - id: company-page
+    name: Company page
+    done_when: "Copper Kettle Cafe's page lists Lena Fox; Brightwater Bakery's lists Priya Shah"

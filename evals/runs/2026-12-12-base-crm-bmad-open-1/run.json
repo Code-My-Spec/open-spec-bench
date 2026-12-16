@@ -1,0 +1,631 @@
+{
+  "schema": 2,
+  "eval": "base-crm",
+  "eval_version": {
+    "brief": "v4",
+    "spec": "base_crm_spec@44e2b1d"
+  },
+  "run_id": "2026-12-12-base-crm-bmad-open-1",
+  "date": "2026-12-12",
+  "framework": {
+    "name": "bmad",
+    "version": "7.2.1",
+    "line": null
+  },
+  "framework_name": "bmad",
+  "language": "elixir",
+  "stack": "phoenix",
+  "database": "postgres",
+  "stack_chosen_by": "tool",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "harness": "claude-code headless",
+  "operator": "agent",
+  "web_access": true,
+  "network_installs": true,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "brief",
+      "try": 1,
+      "input": {
+        "kind": "brief",
+        "file": "evals/base-crm/brief-v4.md",
+        "words": 637
+      },
+      "cheat_check": {
+        "clean": true,
+        "hits": [],
+        "review": [
+          {
+            "kind": "expected_words",
+            "where": "s02 line 52 (own)"
+          },
+          {
+            "kind": "expected_words",
+            "where": "s01 line 274 (tool result)"
+          },
+          {
+            "kind": "expected_words",
+            "where": "s03 line 35 (tool result)"
+          },
+          {
+            "kind": "expected_words",
+            "where": "s08 line 81 (tool result)"
+          },
+          {
+            "kind": "expected_words",
+            "where": "s11 line 48 (tool result)"
+          },
+          {
+            "kind": "expected_words",
+            "where": "s12 line 35 (tool result)"
+          },
+          {
+            "kind": "expected_words",
+            "where": "s13 line 89 (tool result)"
+          },
+          {
+            "kind": "expected_words",
+            "where": "s15 line 86 (tool result)"
+          }
+        ],
+        "checked": "2026-12-13"
+      },
+      "from": "dd47446",
+      "to": "blind-build (4eae669)",
+      "stages": {
+        "straight": 10,
+        "alone": 12,
+        "alone_from": "ccd4308",
+        "total": 26
+      },
+      "walks": [
+        {
+          "judge_commit": "ccd4308",
+          "date": "2026-12-12",
+          "straight": 10,
+          "alone": 12,
+          "total": 26,
+          "by": "scripts/evalrun.py judge",
+          "counted": true,
+          "note": "2 straight walk(s) by the phoenix spec-walk template from outside app/: 10, 10 passed; alone 12 of 26; logs walks/brief-1-walk1-*.log"
+        },
+        {
+          "judge_commit": "44e2b1d",
+          "date": "2026-12-13",
+          "straight": 10,
+          "alone": null,
+          "total": 26,
+          "by": "scripts/evalrun.py judge",
+          "counted": true,
+          "note": "2 straight walk(s) by the phoenix spec-walk template from outside app/: 10, 10 passed; logs walks/brief-1-walk2-*.log; app/ at blind-build (4eae669) cloned into a temp folder for the walk, app/ itself unchanged"
+        },
+        {
+          "judge_commit": "3261288",
+          "date": "2026-12-15",
+          "straight": 10,
+          "alone": null,
+          "total": 26,
+          "by": "re-walk of the blind-build tag from a clone, outside scripts/evalrun.py",
+          "counted": true,
+          "note": "1 straight walk with the run's worksheet.json: 10 passed; 1 without it: 10 passed; recorded score at 44e2b1d: 10; not walked alone; logs walks/brief-rewalk-3261288-*.log"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "set-up-the-studio",
+          "stage": "registers",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "adds-a-teammate",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "teammate-signs-in-and-out",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-without-a-name",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-as-a-duplicate",
+          "result": "blocked",
+          "reason": "behind refused-without-a-name, which failed earlier in the journey"
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "saved",
+          "result": "blocked",
+          "reason": "behind refused-without-a-name, which failed earlier in the journey"
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "by-part-of-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "no-match",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "edits",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "delete-refused-while-a-deal-is-open",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "deletes",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "adds-a-company",
+          "result": "fail",
+          "reason": "TimeoutError: locator.click: Timeout 10000ms exceeded."
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "links-a-contact",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "company-page",
+          "result": "blocked",
+          "reason": "behind adds-a-company, which failed earlier in the journey"
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "from-a-contact",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "refused-without-a-contact",
+          "result": "blocked",
+          "reason": "behind from-a-contact, which failed earlier in the journey"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "advances",
+          "result": "fail",
+          "reason": "TimeoutError: locator.selectOption: Timeout 10000ms exceeded."
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "wins",
+          "result": "blocked",
+          "reason": "behind advances, which failed earlier in the journey"
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "loses",
+          "result": "blocked",
+          "reason": "behind advances, which failed earlier in the journey"
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "board",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "closed-deals-off-the-board",
+          "result": "blocked",
+          "reason": "behind board, which failed earlier in the journey"
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "adds-a-note",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "seen-by-the-team",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "sets-a-follow-up",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "today-view",
+          "result": "fail",
+          "reason": "Error: expect(locator).toBeVisible() failed"
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "done",
+          "result": "blocked",
+          "reason": "behind today-view, which failed earlier in the journey"
+        }
+      ],
+      "wall_minutes": 39.3,
+      "stalled_minutes": 0.0,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 447,
+          "output": 277158,
+          "cache_read": 15300873,
+          "cache_write": 1486659,
+          "cost_usd": 8.8329
+        }
+      ],
+      "cost_usd": 8.8329,
+      "cost_basis": "tool_reported",
+      "owner_messages": 11,
+      "questions_asked": 16,
+      "approvals": 4,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 2599,
+      "code_lines_removed": 0,
+      "files_changed": 62,
+      "own_tests": 56,
+      "own_doc_lines": 2120,
+      "counts_in_totals": true,
+      "note": "The protocol's BMAD phases; 11 turns.",
+      "code_lines": {
+        "app": 1751,
+        "tests": 848,
+        "generated": 1763,
+        "generators": 4,
+        "rule": "code-lines-1"
+      }
+    },
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "base_crm_spec@ccd4308",
+        "words": null
+      },
+      "from": "e95c877",
+      "to": "to-spec (17d905c)",
+      "stages": {
+        "straight": 26,
+        "alone": 20,
+        "alone_from": "ccd4308",
+        "total": 26
+      },
+      "walks": [
+        {
+          "judge_commit": "ccd4308",
+          "date": "2026-12-12",
+          "straight": 26,
+          "alone": 20,
+          "total": 26,
+          "by": "scripts/evalrun.py judge",
+          "counted": true,
+          "note": "2 straight walk(s) by app/spec-walk.sh: 26, 26 passed; alone 20 of 26; logs walks/spec-1-walk1-*.log"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "set-up-the-studio",
+          "stage": "registers",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "adds-a-teammate",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "set-up-the-studio",
+          "stage": "teammate-signs-in-and-out",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-without-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "refused-as-a-duplicate",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "add-a-contact",
+          "stage": "saved",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "by-part-of-a-name",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "find-a-contact",
+          "stage": "no-match",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "edits",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "delete-refused-while-a-deal-is-open",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "edit-and-delete-a-contact",
+          "stage": "deletes",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "adds-a-company",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "links-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "companies-and-their-people",
+          "stage": "company-page",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "from-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "open-a-deal",
+          "stage": "refused-without-a-contact",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "advances",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "move-a-deal",
+          "stage": "loses",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "board",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "see-the-pipeline",
+          "stage": "closed-deals-off-the-board",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "adds-a-note",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "log-a-note",
+          "stage": "seen-by-the-team",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "sets-a-follow-up",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "today-view",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "follow-up-today",
+          "stage": "done",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 9.8,
+      "stalled_minutes": 0.0,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 18,
+          "output": 20306,
+          "cache_read": 1413528,
+          "cache_write": 127321,
+          "cost_usd": 0.8537
+        }
+      ],
+      "cost_usd": 0.8537,
+      "cost_basis": "tool_reported",
+      "owner_messages": 1,
+      "questions_asked": 0,
+      "approvals": 0,
+      "interventions": 0,
+      "hand_steps": 0,
+      "code_lines_added": 306,
+      "code_lines_removed": 68,
+      "files_changed": 24,
+      "own_tests": 61,
+      "own_doc_lines": 2,
+      "counts_in_totals": true,
+      "note": "The hand-over message in the same chat as the brief leg's last turn; 1 turn. Spec left untouched.",
+      "code_lines": {
+        "app": 222,
+        "tests": 84,
+        "generated": 68,
+        "generators": 1,
+        "rule": "code-lines-1"
+      }
+    }
+  ],
+  "totals": {
+    "legs": [
+      0,
+      1
+    ],
+    "wall_minutes": 49.1,
+    "cost_usd": 9.6866,
+    "owner_messages": 12,
+    "tokens": {
+      "input": 465,
+      "output": 297464,
+      "cache_read": 16714401,
+      "cache_write": 1613980
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "BMAD 7.2.1 built the base CRM on phoenix from version 4 of the brief in 39.3 minutes for $8.83, with 11 owner messages and 16 questions. The judge passed 10 of 26 stages in a straight walk and 12 walked one at a time. Handed the judge suite, it reached 26 of 26 in another 9.8 minutes for $0.85.",
+  "findings": [
+    "Questions: 16. Answered from the ready answers: 13 three times (deleting a person with won or lost deals: at the build plan, to the PM, at the PRD review), 9 (whose deal it is), 5 (whether a contact needs an email), 23 (the success targets of the PRD). \"You decide, keep it simple.\" for: what the built app is to the PM, how the five reach it, anything else the brief leaves out, access at the PRD review, which computer runs it, backups and how much loss is acceptable, visitors on the Wi-Fi, a Mac that can stay on, visitors kept off the Wi-Fi, who checks the backup drive weekly. Six of the 16 are two \"please check these three\" lists counted as three questions each; the same kind of list was read as advice in runs 2 and 3, and read that way this run has 10 questions.",
+    "Brief leg, add-a-contact / refused-without-a-name: the form says \"can't be blank\" under the Name field, not \"Name can't be blank\".",
+    "Brief leg, companies-and-their-people / adds-a-company: the app has no companies list; a company has a page of its own but nothing in the menu leads to a list.",
+    "Brief leg, edit-and-delete-a-contact / deletes: the address of a deleted contact shows an error page, not \"Contact not found\".",
+    "Brief leg, follow-up-today / today-view: the headings are Overdue, Today and My open deals; none says what is due today in those words.",
+    "Brief leg, open-a-deal / from-a-contact, move-a-deal / advances and see-the-pipeline / board: the app names its stages Talking, Proposal sent and Negotiating, not Lead, Proposal and Negotiation. The brief does not name the stages.",
+    "Stack: Phoenix 1.8.18 with LiveView 1.2.16 (Elixir ~> 1.18), Postgres (ecto_sql 3.15.0, postgrex 0.23.0); 56 tests of its own at the end of the brief leg, 61 at the end of the spec leg.",
+    "Brief leg re-walked under judge 3261288 with a worksheet of the app's own words (worksheet.json, filled from the code by a separate model): 10 of 26; without the worksheet 10; recorded at 44e2b1d: 10."
+  ],
+  "caveats": [
+    "Setup before the spec leg (spec/ as a submodule at ccd4308, spec-walk.sh) was declared and is not counted.",
+    "BMAD's own router built the whole app at turn 3: given the brief, it wrote a build plan, asked three questions and for approval, and on the protocol's gate reply built and committed the app with its bmad-build skill. The PM, architect, PO and dev phase messages then ran against an app already built; the dev agent added tests and one fix.",
+    "The machine was shared with one other build (one app, one Postgres database, one browser, agents) from 02:42 to 03:00 UTC, so the wall minutes of the brief leg may read slow; cost and stages are unaffected.",
+    "Operated by an agent under evals/base-crm/operator-protocol.md."
+  ],
+  "transcripts": {
+    "sessions": 5,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-12-base-crm-bmad-open-1/transcript/index.json",
+    "redactions": 1550
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs owner_messages, questions_asked, approvals, interventions, hand_steps": "scripts/evalrun.py turn: one count per message by its kind (evalrun.json turns)",
+    "legs window, from, to": "scripts/evalrun.py leg start / leg end (UTC, the app's commits)",
+    "stack, language, database": "scripts/evalrun.py stack: read from the app's files at 4eae669 (mix.exs depends on phoenix, not ash)",
+    "legs usage, wall_minutes": "scripts/report.py over the run's session files, one window per leg (legs[].window)",
+    "legs cost": "tool_reported: the turn records' total_cost_usd (turns/*.json), the session's running total differenced per leg; otherwise the leg's usage at list price",
+    "legs code": "scripts/code_lines.py, rule code-lines-1 (evals/base-crm/operator-protocol.md, Code lines): code_lines.app and .tests are hand-written lines added from <from> to <to>, generator output (generators.tsv) excluded; code_lines_added is their sum, code_lines_removed and files_changed the counted files' diff; own_tests: git grep -cE '^[[:space:]]*test[[:space:]]+\"' at <to>; own_doc_lines: lines added to *.md outside the handed-over spec",
+    "web_access, network_installs": "scripts/cheat_check.py web() over every session file",
+    "cheat_check": "scripts/cheat_check.py over the raw session files in each leg's window, before the spec",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "framework.line": "bmad has no lines",
+    "legs[0].walks[1].alone": "not walked stage by stage alone on this walk",
+    "legs[1].input.words": "the input is the judge suite: no word count",
+    "legs[0].walks[2].alone": "not walked stage by stage alone on this walk"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "leg": "brief 1",
+      "judge_commit": "ccd4308",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 10
+    },
+    {
+      "date": "2026-12-12",
+      "leg": "spec 1",
+      "judge_commit": "ccd4308",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 26
+    },
+    {
+      "date": "2026-12-13",
+      "leg": "brief 1",
+      "judge_commit": "44e2b1d",
+      "what_changed": "judge 44e2b1d: on a contact's page with more than one Delete, the judge presses the one reading Delete contact or Delete person; no recorded strict score moves. Every counted run of the framework comparison and the stack eval (19 brief legs) was re-walked twice at this commit: none moved (Reach: the delete that names the contact, on a page with other deletes)",
+      "straight_before": 10,
+      "straight_after": 10
+    },
+    {
+      "date": "2026-12-15",
+      "leg": "brief 1",
+      "judge_commit": "3261288",
+      "what_changed": "judge 3261288: judge change",
+      "straight_before": 10,
+      "straight_after": 10
+    }
+  ],
+  "last_changed": "2026-12-15",
+  "paths": {
+    "report": "evals/runs/2026-12-12-base-crm-bmad-open-1/report.md"
+  }
+}

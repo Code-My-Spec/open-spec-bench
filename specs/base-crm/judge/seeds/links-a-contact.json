@@ -1,0 +1,105 @@
+{
+  "stage": "links-a-contact",
+  "studio": {
+    "name": "Hollis & Pine"
+  },
+  "people": [
+    {
+      "name": "Maya Hollis",
+      "email": "maya@hollispine.test",
+      "password": "example-walk-1",
+      "role": "owner"
+    },
+    {
+      "name": "Sam Ortiz",
+      "email": "sam@hollispine.test",
+      "password": "example-walk-1",
+      "role": "teammate"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Brightwater Bakery",
+      "website": "brightwater.test"
+    },
+    {
+      "name": "Kestrel Bikes",
+      "website": "kestrelbikes.test"
+    },
+    {
+      "name": "Copper Kettle Cafe",
+      "website": "copperkettle.test"
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Priya Shah",
+      "email": "priya@brightwater.test",
+      "phone": null,
+      "company": "Brightwater Bakery"
+    },
+    {
+      "name": "Tom Becker",
+      "email": "tom@kestrelbikes.test",
+      "phone": null,
+      "company": "Kestrel Bikes"
+    },
+    {
+      "name": "Lena Fox",
+      "email": "lena@old-mail.test",
+      "phone": null,
+      "company": null
+    }
+  ],
+  "deals": [
+    {
+      "title": "Bakery rebrand",
+      "amount": 8000,
+      "contact": "Priya Shah",
+      "owner": "maya@hollispine.test",
+      "stage": 2,
+      "stage_name": "Proposal",
+      "closed_in_days": null
+    },
+    {
+      "title": "Kestrel spring campaign",
+      "amount": 3500,
+      "contact": "Tom Becker",
+      "owner": "sam@hollispine.test",
+      "stage": 1,
+      "stage_name": "Lead",
+      "closed_in_days": null
+    }
+  ],
+  "follow_ups": [
+    {
+      "contact": "Priya Shah",
+      "assignee": "maya@hollispine.test",
+      "title": "Send proposal revisions",
+      "due_in_days": 0,
+      "done": false
+    },
+    {
+      "contact": "Tom Becker",
+      "assignee": "maya@hollispine.test",
+      "title": "Call Tom about budget",
+      "due_in_days": -1,
+      "done": false
+    },
+    {
+      "contact": "Tom Becker",
+      "assignee": "sam@hollispine.test",
+      "title": "Book kickoff",
+      "due_in_days": 0,
+      "done": false
+    }
+  ],
+  "notes": [
+    {
+      "contact": "Priya Shah",
+      "author": "sam@hollispine.test",
+      "text": "First call, wants a refresh",
+      "written_minutes_ago": 10
+    }
+  ]
+}

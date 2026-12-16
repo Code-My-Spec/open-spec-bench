@@ -1,0 +1,10 @@
+slug: see-the-pipeline
+title: "See the pipeline"
+starts_on: the seed, signed in as Maya
+stages:
+  - id: board
+    name: Board
+    done_when: "The pipeline page has columns Lead, Proposal, Negotiation, each showing its deals and a total; Proposal shows Bakery rebrand and $8,000; Lead shows $3,500"
+  - id: closed-deals-off-the-board
+    name: Closed deals off the board
+    done_when: "After a deal is Won or Lost it no longer appears on the board, and the Closed list shows it"

@@ -1,0 +1,393 @@
+{
+ "run": "2026-12-08-auction-build-codemyspec-loop-dioxus",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "build",
+   "date": "2026-12-09",
+   "turns": 66,
+   "events": 199,
+   "bytes": 254924,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s01.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s02",
+   "label": "main",
+   "date": "2026-12-09",
+   "turns": 62,
+   "events": 178,
+   "bytes": 171236,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s02.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s03",
+   "label": "organiser-starts-an-auction",
+   "date": "2026-12-09",
+   "turns": 30,
+   "events": 87,
+   "bytes": 197149,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s03/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s03.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s04",
+   "label": "organiser-starts-an-auction",
+   "date": "2026-12-09",
+   "turns": 9,
+   "events": 19,
+   "bytes": 53507,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s04/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s04.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s05",
+   "label": "verify-organiser-starts-an-auction",
+   "date": "2026-12-09",
+   "turns": 26,
+   "events": 40,
+   "bytes": 126014,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s05/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s05.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s06",
+   "label": "verify-organiser-starts-an-auction",
+   "date": "2026-12-09",
+   "turns": 17,
+   "events": 25,
+   "bytes": 78709,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s06/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s06.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s07",
+   "label": "vendor-joins-the-auction",
+   "date": "2026-12-09",
+   "turns": 56,
+   "events": 117,
+   "bytes": 225784,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s07/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s07.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s08",
+   "label": "vendor-joins-the-auction",
+   "date": "2026-12-09",
+   "turns": 1,
+   "events": 3,
+   "bytes": 10717,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s08/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s08.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s09",
+   "label": "vendor-joins-the-auction",
+   "date": "2026-12-09",
+   "turns": 11,
+   "events": 29,
+   "bytes": 40881,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s09/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s09.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s10",
+   "label": "signed-out-visitors-see-auction-forms",
+   "date": "2026-12-09",
+   "turns": 22,
+   "events": 52,
+   "bytes": 90266,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s10/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s10.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s11",
+   "label": "vendor-joins-the-auction",
+   "date": "2026-12-09",
+   "turns": 16,
+   "events": 22,
+   "bytes": 83746,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s11/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s11.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s12",
+   "label": "signed-out-visitors-see-auction-forms",
+   "date": "2026-12-09",
+   "turns": 14,
+   "events": 30,
+   "bytes": 45005,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s12/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s12.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s13",
+   "label": "build",
+   "date": "2026-12-09",
+   "turns": 3,
+   "events": 9,
+   "bytes": 15967,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s13/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s13.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s14",
+   "label": "invitation-accept-not-in-one-transaction",
+   "date": "2026-12-09",
+   "turns": 14,
+   "events": 24,
+   "bytes": 60863,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s14/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s14.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s15",
+   "label": "invitation-accept-not-in-one-transaction",
+   "date": "2026-12-09",
+   "turns": 11,
+   "events": 31,
+   "bytes": 41746,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s15/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s15.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s16",
+   "label": "parent-bids-and-wins",
+   "date": "2026-12-09",
+   "turns": 29,
+   "events": 73,
+   "bytes": 186156,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s16/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s16.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s17",
+   "label": "parent-bids-and-wins",
+   "date": "2026-12-09",
+   "turns": 1,
+   "events": 3,
+   "bytes": 10715,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s17/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s17.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s18",
+   "label": "parent-bids-and-wins",
+   "date": "2026-12-09",
+   "turns": 24,
+   "events": 48,
+   "bytes": 103743,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s18/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s18.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s19",
+   "label": "invite-form-post-refusal-untested",
+   "date": "2026-12-09",
+   "turns": 20,
+   "events": 32,
+   "bytes": 97511,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s19/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s19.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s20",
+   "label": "invite-form-post-refusal-untested",
+   "date": "2026-12-09",
+   "turns": 13,
+   "events": 21,
+   "bytes": 41458,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s20/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s20.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s21",
+   "label": "one-time-notice-lost-on-double-page-load",
+   "date": "2026-12-09",
+   "turns": 17,
+   "events": 43,
+   "bytes": 100996,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s21/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s21.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s22",
+   "label": "one-time-notice-lost-on-double-page-load",
+   "date": "2026-12-09",
+   "turns": 9,
+   "events": 21,
+   "bytes": 27626,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s22/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s22.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s23",
+   "label": "parent-bids-and-wins",
+   "date": "2026-12-09",
+   "turns": 14,
+   "events": 26,
+   "bytes": 68533,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s23/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s23.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s24",
+   "label": "notice-grace-window-edge-cases",
+   "date": "2026-12-09",
+   "turns": 28,
+   "events": 40,
+   "bytes": 111729,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s24/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s24.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s25",
+   "label": "notice-grace-window-edge-cases",
+   "date": "2026-12-09",
+   "turns": 10,
+   "events": 21,
+   "bytes": 49970,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s25/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s25.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s26",
+   "label": "organiser-closes-and-hands-over",
+   "date": "2026-12-09",
+   "turns": 32,
+   "events": 78,
+   "bytes": 175597,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s26/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s26.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s27",
+   "label": "organiser-closes-and-hands-over",
+   "date": "2026-12-09",
+   "turns": 11,
+   "events": 21,
+   "bytes": 53924,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s27/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s27.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s28",
+   "label": "verify-parent-bids-and-wins",
+   "date": "2026-12-09",
+   "turns": 19,
+   "events": 44,
+   "bytes": 92768,
+   "chunks": [
+    "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s28/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-08-auction-build-codemyspec-loop-dioxus/s28.jsonl",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 28,
+  "chunks": 28,
+  "rendered_bytes": 2617240,
+  "cut": 0,
+  "redactions": {
+   "app_path": 871,
+   "assignment": 66,
+   "card_id": 35,
+   "email": 3,
+   "env_line": 6,
+   "header": 6,
+   "high_entropy": 35,
+   "identity": 87,
+   "ip": 5,
+   "path": 371,
+   "payment_id": 12,
+   "phone": 2,
+   "project": 191,
+   "tool_id": 587,
+   "url_userinfo": 46,
+   "uuid": 330
+  }
+ }
+}

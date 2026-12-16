@@ -1,0 +1,51 @@
+{
+ "run": "2026-12-12-base-crm-speckit-open-3",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "speckit-specify",
+   "date": "2026-12-12",
+   "turns": 10,
+   "events": 110,
+   "bytes": 124284,
+   "chunks": [
+    "transcripts/2026-12-12-base-crm-speckit-open-3/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-12-base-crm-speckit-open-3/s01.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 92,
+     "t": 4227.2
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "sessions": 1,
+  "chunks": 1,
+  "rendered_bytes": 124284,
+  "cut": 0,
+  "redactions": {
+   "app_path": 85,
+   "assignment": 11,
+   "email": 20,
+   "env_line": 3,
+   "high_entropy": 1,
+   "known_name": 2,
+   "local_host": 4,
+   "name_again": 10,
+   "name_pair": 3,
+   "path": 7
+  }
+ }
+}

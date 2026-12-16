@@ -1,0 +1,53 @@
+{
+ "run": "2026-12-10-auction-build-superpowers-dioxus-run1",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "build",
+   "date": "2026-12-11",
+   "turns": 4,
+   "events": 242,
+   "bytes": 221142,
+   "chunks": [
+    "transcripts/2026-12-10-auction-build-superpowers-dioxus-run1/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-auction-build-superpowers-dioxus-run1/s01.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s02",
+   "label": "agent: general-purpose / Whole-branch code review",
+   "date": "2026-12-11",
+   "turns": 1,
+   "events": 44,
+   "bytes": 50881,
+   "chunks": [
+    "transcripts/2026-12-10-auction-build-superpowers-dioxus-run1/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-auction-build-superpowers-dioxus-run1/s02.jsonl",
+   "parent": "s01",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 2,
+  "chunks": 2,
+  "rendered_bytes": 272023,
+  "cut": 0,
+  "redactions": {
+   "app_path": 126,
+   "assignment": 19,
+   "card_id": 20,
+   "env_line": 2,
+   "header": 5,
+   "high_entropy": 3,
+   "ip": 7,
+   "path": 49,
+   "payment_id": 9,
+   "phone": 2,
+   "tool_id": 1,
+   "url_userinfo": 6,
+   "uuid": 22
+  }
+ }
+}

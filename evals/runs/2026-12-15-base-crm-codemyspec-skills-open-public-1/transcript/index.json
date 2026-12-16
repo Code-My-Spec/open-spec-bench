@@ -1,0 +1,47 @@
+{
+ "run": "2026-12-15-base-crm-codemyspec-skills-open-public-1",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "codemyspec:specify",
+   "date": "2026-12-16",
+   "turns": 7,
+   "events": 148,
+   "bytes": 136692,
+   "chunks": [
+    "transcripts/2026-12-15-base-crm-codemyspec-skills-open-public-1/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-15-base-crm-codemyspec-skills-open-public-1/s01.jsonl",
+   "redactions": {
+    "app_path": 86,
+    "assignment": 7,
+    "env_line": 1,
+    "identity": 2,
+    "known_value": 12,
+    "name_pair": 1,
+    "path": 12,
+    "project": 6,
+    "uuid": 1
+   },
+   "start": "2026-12-16T01:26:43.915000Z",
+   "end": "2026-12-16T02:18:57.915000Z"
+  }
+ ],
+ "stats": {
+  "raw_bytes": 2404161,
+  "rendered_bytes": 136692,
+  "sessions": 1,
+  "chunks": 1,
+  "redactions": {
+   "app_path": 86,
+   "assignment": 7,
+   "env_line": 1,
+   "identity": 2,
+   "known_value": 12,
+   "name_pair": 1,
+   "path": 12,
+   "project": 6,
+   "uuid": 1
+  }
+ }
+}

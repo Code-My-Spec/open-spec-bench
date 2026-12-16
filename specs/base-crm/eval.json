@@ -1,0 +1,404 @@
+{
+  "eval": "base-crm",
+  "title": "Base CRM: a studio CRM from an owner's brief",
+  "purpose": "Build a small CRM for a five-person design studio from the owner's plain-language brief, then judge it with hidden browser tests.",
+  "kind": "build",
+  "spec_visibility": "public",
+  "briefs": [
+    {
+      "version": "v1",
+      "file": "specs/base-crm/brief-v1.md",
+      "words": 433,
+      "changed": "the first brief, handed in on 2026-12-09"
+    },
+    {
+      "version": "v2",
+      "file": null,
+      "words": null,
+      "changed": "a starting password typed by a member, no invitation emails; no forgot-password; duplicate means the same email; a deal moves from its own page, the pipeline only shows (text not kept)"
+    },
+    {
+      "version": "v3",
+      "file": null,
+      "words": null,
+      "changed": "a person with an open deal cannot be deleted; notes go with a deleted contact; a deal moves to any stage, back or forward; closed deals stay findable in a closed list and on the person (text not kept)"
+    },
+    {
+      "version": "v4",
+      "file": "specs/base-crm/brief.md#the-brief",
+      "words": 637,
+      "changed": "a follow-up says who has to do it (me unless I pick a teammate); everyone sees a person's follow-ups on that person's page"
+    }
+  ],
+  "briefs_from": "the answer key's \"What the interviews taught us\": each owner addition and the version it went into",
+  "answer_key": {
+    "file": "specs/base-crm/answer-key.md",
+    "sections": [
+      "What it should turn into",
+      "Out of scope",
+      "Answers the owner has ready",
+      "Seed data for walks",
+      "Settled",
+      "What the interviews taught us"
+    ]
+  },
+  "spec": {
+    "repo": "base_crm_spec",
+    "commits": [
+      {
+        "commit": "8b3ec1b",
+        "date": "2026-12-10",
+        "what": "Base CRM judge: ten journeys, 26 stages, walked against drill-base-crm"
+      },
+      {
+        "commit": "05699d9",
+        "date": "2026-12-10",
+        "what": "Read labels and links as a person does; walk the Spec Kit app"
+      },
+      {
+        "commit": "efd7d95",
+        "date": "2026-12-10",
+        "what": "Keep per-app walk results out of the spec"
+      },
+      {
+        "commit": "e758fde",
+        "date": "2026-12-10",
+        "what": "Register only by a way the start page offers; reach a teammate, a deal and a tick-off where the page puts them"
+      },
+      {
+        "commit": "1b27433",
+        "date": "2026-12-10",
+        "what": "Wait out a late navigation after a form submit; seed without a companies list"
+      },
+      {
+        "commit": "4c498fc",
+        "date": "2026-12-10",
+        "what": "Drive live pages and inline forms as a person would"
+      },
+      {
+        "commit": "9528d61",
+        "date": "2026-12-11",
+        "what": "README only, no test change (Name the answer key without its private path)"
+      },
+      {
+        "commit": "1f08a4f",
+        "date": "2026-12-11",
+        "what": "adds a second walk seeded through the database; the strict walk scores the same (A second walk seeded through the database, one stage at a time; the seed can add a deal from the deals list)"
+      },
+      {
+        "commit": "c2f7d20",
+        "date": "2026-12-12",
+        "what": "the judge reaches an inline confirm, an already-open form with a bare button, an always-open edit form, and a page that rewrites itself; no recorded strict score moves (Reach four controls a person plainly could)"
+      },
+      {
+        "commit": "55f020f",
+        "date": "2026-12-12",
+        "what": "the judge reaches a follow-up form labelled in its own words, the pipeline behind a deals link and a company's page from a contact, each only after its first choice fails; three recorded strict scores move (flow3 12 to 14, flow4 2 to 17, flow5 2 to 17), no other (Reach: a follow-up form labelled in its own words, the pipeline behind a deals link, a company's page from a contact)"
+      },
+      {
+        "commit": "dbce5f8",
+        "date": "2026-12-12",
+        "what": "the judge types into a password field whose label carries a hint in brackets, \"Password (at least 8 characters)\"; three recorded strict scores move, each a brief leg of the Spec Kit / Ash pinned runs (pinned-1 0 to 1, pinned-2 0 to 9, pinned-3 0 to 1), no other (Reach: a password field whose label carries a hint in brackets)"
+      },
+      {
+        "commit": "4b01319",
+        "date": "2026-12-12",
+        "what": "the judge takes any label, link or button name with a hint in brackets after it (\"Company (optional)\") and closes a notice that lies over a control before pressing it; three recorded strict scores move, each a brief leg of the Spec Kit / Ash pinned runs (pinned-1 1 to 2, pinned-2 9 to 10, pinned-3 1 to 2), no other (Reach: a label with a hint in brackets, and a control under a notice)"
+      },
+      {
+        "commit": "bde2373",
+        "date": "2026-12-12",
+        "what": "the judge takes the only free-text field of the form whose button adds a note as the note's field when none is labelled as a note (\"What was said\"); one recorded strict score moves, the Spec Kit / Ash pinned-1 brief leg (2 to 11), no other, and the open runs' brief legs are judged at this commit (Reach: a note field labelled in its own words, in the form whose button adds a note)"
+      },
+      {
+        "commit": "cf20a02",
+        "date": "2026-12-12",
+        "what": "the judge takes a deal's title asked for in the brief's own words (\"What is the work?\"); two recorded strict scores move, the Spec Kit / Ash pinned-3 brief leg (2 to 9) and the Superpowers open-1 brief leg (0 to 7), no other (Reach: a deal's title asked for in the brief's own words)"
+      },
+      {
+        "commit": "4b01112",
+        "date": "2026-12-12",
+        "what": "the judge opens the team by a link that can only mean the team (Team, Teammates, Members, Users) before one that says People; no recorded strict score moves (Superpowers open-2 brief leg 0, now stopped at its contacts link, which it calls People; Superpowers open-1 brief leg 7) (Reach: the team's own link before one that says people)"
+      },
+      {
+        "commit": "5a6cbdc",
+        "date": "2026-12-12",
+        "what": "the judge follows People as the contacts link when there is no Contacts link and another link can only mean the team; no recorded strict score moves (Superpowers open-2 brief leg 0, now stopped at its \"Add a person\" link; Superpowers open-1 7, Spec Kit open-2 10) (Reach: contacts behind a People link, when the team has its own)"
+      },
+      {
+        "commit": "ccd4308",
+        "date": "2026-12-12",
+        "what": "the judge takes \"Add a person\" as the link that adds a contact, on a contacts list the app calls people; one recorded strict score moves, the Superpowers open-2 brief leg (0 to 7), no other (Superpowers open-1 7) (Reach: add a person, on a contacts list the app calls people)"
+      },
+      {
+        "commit": "fbe5056",
+        "date": "2026-12-13",
+        "what": "the judge picks the person signed in from a follow-up's assignee picker that offers them as \"Me\" (or \"You\", or their name with a mark after it); one recorded strict score moves, the BMAD open-3 brief leg (2 to 7), no other (Reach: the signed-in person offered as Me in a follow-up's assignee picker)"
+      },
+      {
+        "commit": "1c86267",
+        "date": "2026-12-13",
+        "what": "the judge presses an adding control that is the heading of a fold-out (a summary, \"New deal\") and takes a deal's page headed by its title with more after a mark (\"Bakery rebrand · $8,000\"); two recorded strict scores move, the OpenSpec open-2 brief leg (3 to 12) and the OpenSpec open-3 brief leg (2 to 11), no other (Reach: an adding control that is a fold-out heading; a deal's heading with the amount after its title)"
+      },
+      {
+        "commit": "44e2b1d",
+        "date": "2026-12-13",
+        "what": "on a contact's page with more than one Delete, the judge presses the one reading Delete contact or Delete person; no recorded strict score moves. Every counted run of the framework comparison and the stack eval (19 brief legs) was re-walked twice at this commit: none moved (Reach: the delete that names the contact, on a page with other deletes)"
+      }
+    ],
+    "note": "Judging commits, oldest first. 1b27433 and 4c498fc fixed the judge; each time every earlier walk kept its score (evals/base-crm/judge-walks-2026-12-10.md). Later commits are listed with what they are: no walk is at 9528d61; the runs from 2026-12-11 on were walked at 1f08a4f or c2f7d20 and every one again at 55f020f, and the two Django runs of 2026-12-10 re-walked at c2f7d20 and 55f020f. At dbce5f8 the three Spec Kit / Ash pinned runs and the Spec Kit / Django pinned run were re-walked; no other recorded build labels a password with a hint in brackets, so no other score can move. At 4b01319 the same four runs were re-walked (the Ash brief legs also one at a time); elsewhere the only hints in brackets are on amount fields, which the judge already took, and no earlier walk was stopped by a notice. At bde2373 the three Ash pinned brief legs were re-walked; only pinned-1 labels its note field in its own words. At cf20a02 the Ash pinned-1 and pinned-3, Spec Kit open-1 and open-2 and Superpowers open-1 and open-2 brief legs were re-walked; only Ash pinned-3 and Superpowers open-1 ask a deal's title as \"What is the work?\". At 4b01112 the Superpowers open-1 and open-2 brief legs were re-walked; only open-2 has a People link beside its Team link, and none moves. At 5a6cbdc the same two and the Spec Kit open-2 brief leg were re-walked; none moves. At ccd4308 the Superpowers open-1 and open-2 brief legs were re-walked; only open-2 calls its contacts people, and it moves. The published copy of the suite is the repo's head."
+  },
+  "journeys": [
+    {
+      "file": "journeys/set-up-the-studio.yml",
+      "slug": "set-up-the-studio",
+      "title": "Set up the studio and the team",
+      "starts_on": "an empty database",
+      "stages": [
+        {
+          "id": "registers",
+          "name": "Register and name the account",
+          "done_when": "After registering maya@hollispine.test and naming the account Hollis & Pine, the page header reads Hollis & Pine and the contacts page says No contacts yet"
+        },
+        {
+          "id": "adds-a-teammate",
+          "name": "Add a teammate",
+          "done_when": "The team page lists Maya Hollis and Sam Ortiz with their emails"
+        },
+        {
+          "id": "teammate-signs-in-and-out",
+          "name": "Teammate signs in and out",
+          "done_when": "Sam signing in with a wrong password sees Invalid email or password; with the right one sees Hollis & Pine; after signing out, opening the contacts page shows the sign-in page"
+        }
+      ]
+    },
+    {
+      "file": "journeys/add-a-contact.yml",
+      "slug": "add-a-contact",
+      "title": "Add a contact",
+      "starts_on": "the seed, signed in as Maya",
+      "stages": [
+        {
+          "id": "refused-without-a-name",
+          "name": "Refused without a name",
+          "done_when": "Saving the new-contact form empty shows Name can't be blank and no contact is created"
+        },
+        {
+          "id": "refused-as-a-duplicate",
+          "name": "Refused as a duplicate",
+          "done_when": "Saving P. Shah with priya@brightwater.test shows A contact with this email already exists"
+        },
+        {
+          "id": "saved",
+          "name": "Saved",
+          "done_when": "Saving Jo Lee, jo@lee.test, 555-0100 opens Jo Lee's page showing that email and phone, and the contacts list shows 4 contacts"
+        }
+      ]
+    },
+    {
+      "file": "journeys/find-a-contact.yml",
+      "slug": "find-a-contact",
+      "title": "Find a contact",
+      "starts_on": "the seed, signed in as Maya",
+      "stages": [
+        {
+          "id": "by-part-of-a-name",
+          "name": "Search by part of a name",
+          "done_when": "Typing pri lists Priya Shah only"
+        },
+        {
+          "id": "no-match",
+          "name": "No match",
+          "done_when": "Typing zzz shows No contacts match"
+        }
+      ]
+    },
+    {
+      "file": "journeys/edit-and-delete-a-contact.yml",
+      "slug": "edit-and-delete-a-contact",
+      "title": "Edit and delete a contact",
+      "starts_on": "the seed, signed in as Maya",
+      "stages": [
+        {
+          "id": "edits",
+          "name": "Edit",
+          "done_when": "Changing Lena Fox's email to lena@fox.test shows it on her page"
+        },
+        {
+          "id": "delete-refused-while-a-deal-is-open",
+          "name": "Delete refused while she has a deal",
+          "done_when": "Deleting Priya Shah shows Priya Shah has open deals and she stays in the list"
+        },
+        {
+          "id": "deletes",
+          "name": "Delete",
+          "done_when": "Deleting Lena Fox after confirming removes her; the list shows 2 contacts and her page address shows Contact not found"
+        }
+      ]
+    },
+    {
+      "file": "journeys/companies-and-their-people.yml",
+      "slug": "companies-and-their-people",
+      "title": "Companies and their people",
+      "starts_on": "the seed, signed in as Maya",
+      "stages": [
+        {
+          "id": "adds-a-company",
+          "name": "Add a company",
+          "done_when": "Saving Copper Kettle Cafe with website copperkettle.test lists it among 3 companies"
+        },
+        {
+          "id": "links-a-contact",
+          "name": "Link a contact",
+          "done_when": "Setting Lena Fox's company to Copper Kettle Cafe shows Copper Kettle Cafe on her page"
+        },
+        {
+          "id": "company-page",
+          "name": "Company page",
+          "done_when": "Copper Kettle Cafe's page lists Lena Fox; Brightwater Bakery's lists Priya Shah"
+        }
+      ]
+    },
+    {
+      "file": "journeys/open-a-deal.yml",
+      "slug": "open-a-deal",
+      "title": "Open a deal",
+      "starts_on": "the seed, signed in as Maya",
+      "stages": [
+        {
+          "id": "from-a-contact",
+          "name": "Create from a contact",
+          "done_when": "On Lena Fox's page, saving Fox portraits site, $2,000 shows it on her page at stage Lead, owner Maya Hollis"
+        },
+        {
+          "id": "refused-without-a-contact",
+          "name": "Refused without a contact",
+          "done_when": "Saving a deal from the deals page with no contact shows Contact can't be blank and no deal is created"
+        }
+      ]
+    },
+    {
+      "file": "journeys/move-a-deal.yml",
+      "slug": "move-a-deal",
+      "title": "Move a deal along the pipeline",
+      "starts_on": "the seed, signed in as Maya",
+      "stages": [
+        {
+          "id": "advances",
+          "name": "Advance",
+          "done_when": "Moving Bakery rebrand to Negotiation shows stage Negotiation on the deal page"
+        },
+        {
+          "id": "wins",
+          "name": "Win",
+          "done_when": "Marking it Won shows Won and the date won"
+        },
+        {
+          "id": "loses",
+          "name": "Lose",
+          "done_when": "Marking Kestrel spring campaign Lost shows Lost"
+        }
+      ]
+    },
+    {
+      "file": "journeys/see-the-pipeline.yml",
+      "slug": "see-the-pipeline",
+      "title": "See the pipeline",
+      "starts_on": "the seed, signed in as Maya",
+      "stages": [
+        {
+          "id": "board",
+          "name": "Board",
+          "done_when": "The pipeline page has columns Lead, Proposal, Negotiation, each showing its deals and a total; Proposal shows Bakery rebrand and $8,000; Lead shows $3,500"
+        },
+        {
+          "id": "closed-deals-off-the-board",
+          "name": "Closed deals off the board",
+          "done_when": "After a deal is Won or Lost it no longer appears on the board, and the Closed list shows it"
+        }
+      ]
+    },
+    {
+      "file": "journeys/log-a-note.yml",
+      "slug": "log-a-note",
+      "title": "Log a note on a contact",
+      "starts_on": "the seed, signed in as Maya",
+      "stages": [
+        {
+          "id": "adds-a-note",
+          "name": "Add",
+          "done_when": "Saving Wants logo by March, hates green on Priya Shah's page shows it at the top with Maya Hollis and today's date"
+        },
+        {
+          "id": "seen-by-the-team",
+          "name": "Seen by the team",
+          "done_when": "Signed in as Sam, Priya's page shows the same note, newest first above the seeded note"
+        }
+      ]
+    },
+    {
+      "file": "journeys/follow-up-today.yml",
+      "slug": "follow-up-today",
+      "title": "Follow up and get through today",
+      "starts_on": "the seed, signed in as Maya",
+      "stages": [
+        {
+          "id": "sets-a-follow-up",
+          "name": "Set a follow-up",
+          "done_when": "On Tom Becker's page, saving Send quote due today, assigned to Maya, lists it on his page as open"
+        },
+        {
+          "id": "today-view",
+          "name": "Today view",
+          "done_when": "Maya's home page shows Send quote and Send proposal revisions under Due today, Call Tom about budget under Overdue, Bakery rebrand under My open deals, and not Sam's Book kickoff"
+        },
+        {
+          "id": "done",
+          "name": "Done",
+          "done_when": "Ticking Send quote removes it from the home page and shows it as done on Tom's page"
+        }
+      ]
+    }
+  ],
+  "stages_total": 26,
+  "judge": "26 Playwright stages written from the answer key's ten journeys, seeded through the app's own pages. A straight run walks each journey's stages in order, and a failed stage blocks the rest of its journey; alone walks each stage on its own after the seed. The judge suite is hidden from the tool for the brief leg and handed over for the spec leg; the time and cost to reach 26 of 26 are recorded.",
+  "variants": [
+    {
+      "name": "brief-only",
+      "legs": [
+        "brief"
+      ],
+      "description": "the brief alone, judged afterwards"
+    },
+    {
+      "name": "brief-then-spec",
+      "legs": [
+        "brief",
+        "spec"
+      ],
+      "description": "the brief alone, judged; then the judge suite handed over as the spec, judged again"
+    }
+  ],
+  "judge_assumptions": [
+    "Registering: the start page shows the form, or links to it with words reading *register*, *sign up*, *set up*, *create account/studio* or *get started*. A sign-in page with no such link offers no way to register. Fields: *Name* / *Your name* / *Full name*; *Email*; *Password*, with or without a hint in brackets after it (and, if asked, *Confirm password*); the account's name as *Account*, *Studio*, *Business*, *Company*, *Team*, *Organisation* or *Workspace* (with or without \"name\"), on the same form or the next.",
+    "Signing in and out: *Sign in* / *Log in*, *Sign out* / *Log out*.",
+    "Menu links: *Contacts* (or *People*, when there is no *Contacts* link and another link can only mean the team); *Companies*; *Team* / *Teammates* / *Members* / *People* / *Users* (a link that can only mean the team is followed before one saying *People*, which may be the app's word for its contacts); a link holding *pipeline* or *board*; a link holding *closed* (in the menu, the start page's, or the pipeline's); for a list of all deals, *Deals* / *All deals* / *Open deals*.",
+    "With no *pipeline* / *board* link, the pipeline is the page a deals link leads to that has a heading for each of *Lead*, *Proposal* and *Negotiation*.",
+    "With no *Companies* link, a company's page is opened by the link of its name on the contacts list, or else on the page of a contact listed with it.",
+    "Adding: *Add*, *New* or *Create* (+ *a*/*new*; for a deal also *Make* or *Open*) followed by *contact*, *company*, *deal*, *teammate* / *member* / *user* / *person* (also *Invite* for a teammate), *follow-up* / *task*. A form already open on the page (its field showing, its own button the adding words) is filled in and pressed once, not opened first. So is a contact's or company's form whose button reads only *Add* / *Save* / *Create* / *Submit*, when what it asks (an email or phone; a website) or the heading it sits under (*Contacts*; *Companies*) says whose it is. Each form's fields are filled in that form: the follow-up's in the form asking a due date, the deal's in the one asking an amount.",
+    "Saving a form: its button starts with *Save*, *Add*, *Create*, *Submit*, *Update*, *Set up*, *Register*, *Sign up*, *Continue*, *Next* or *Get started*.",
+    "A teammate is added from the team page, or else from the start page.",
+    "A follow-up's tick-off control may sit in its entry or in the form just after it.",
+    "An adding control may be the heading of a fold-out (a `details`' `summary`, \"New deal\") instead of a link or button. A deal's page is headed by its title, alone or with more after a mark (\"Bakery rebrand · $8,000\").",
+    "A follow-up's assignee picker may offer the person signed in as *Me* / *Myself* / *You*, or by their name with a mark after it, instead of by their name alone.",
+    "Where a contact's page has more than one *Delete* (each follow-up's too), the one reading *Delete contact* / *Delete person* is pressed.",
+    "*Edit* and *Delete* on a contact's page, or else in their entry on the contacts list; a contact's page with no *Edit* that shows their edit form open (their name in it, and a save button) is edited there; an edit saved, their page is opened if the app shows another. A delete's question may be the browser's or the page's (a dialog whose yes reads *Delete*, *Remove*, *Yes*, *Confirm* or *OK*; a page of its own; or the same page asking in place, where the one such yes that appears after the press is pressed, never a control that was there before it).",
+    "Contact fields: *Name*, *Email*, *Phone*, *Company* (or *Business* / *Organisation*; a text box, a picker or a typeahead). Company fields: *Name*, *Website* (or *Site* / *URL* / *Web address*). Deal fields: *Title* or *Name* (or the brief's own word for a deal, *Work* / *What is the work?*), *Amount* / *Value* / *Worth* / *Price*, *Contact*; a deal's stage is moved by a button named for the stage (optionally *Move to* / *Mark as* ...) or a *Stage* / *Step* / *Move to* picker and its *Move* or save button. A deal made off a contact's page is offered from the deals list, the pipeline or the start page.",
+    "The contacts search: a search box, or a text box named *Search*, *Find* or *Filter*; Enter submits.",
+    "Note: a field named *Note* (or *Text* / *Body*), or else the only free-text field of the form whose button adds a note (*Add note*). Follow-up: *Follow-up* / *Task* / *To do* / *What* / *Description* / *Title*; a field with *due* in its name; the assignee as a field with *assign*, *who*, *owner* or *teammate* in its name, holding teammates by full name.",
+    "With no field saying *due* on the page, a follow-up form already open whose own button adds a follow-up is filled in, not sent by that button: there, the follow-up is a field named as above, else one starting *What* or holding *promise*, else the form's only text field; the due date a field saying *due*, else one starting *Date* / *When* / *By*, else the form's only date field.",
+    "A follow-up is open when its entry offers to tick it off (a checkbox, or a button reading *done* / *complete* / *tick* / *finish*) or says *open*; done when its box is ticked or its entry says *done* / *completed*.",
+    "Money on the pipeline is shown with a dollar sign: `$8,000`, `$8000` or `$8,000.00`."
+  ],
+  "judge_assumptions_from": "the judge suite's README, \"Words this spec fixes that the brief does not\""
+}

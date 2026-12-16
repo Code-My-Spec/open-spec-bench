@@ -1,0 +1,317 @@
+{
+  "schema": 2,
+  "eval": "auction-build",
+  "eval_version": {
+    "brief": null,
+    "spec": "auction_spec@c9bd0aa"
+  },
+  "run_id": "2026-12-09-auction-build-codemyspec-factory-ash-run1",
+  "date": "2026-12-09",
+  "framework": {
+    "name": "codemyspec",
+    "version": null,
+    "line": "factory"
+  },
+  "framework_name": "codemyspec",
+  "language": "elixir",
+  "stack": "ash",
+  "database": "postgres",
+  "stack_chosen_by": "operator",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "harness": "codemyspec plant",
+  "operator": null,
+  "web_access": false,
+  "network_installs": false,
+  "attempt": 1,
+  "legs": [
+    {
+      "name": "spec",
+      "try": 1,
+      "input": {
+        "kind": "spec",
+        "file": "auction_spec@c9bd0aa",
+        "words": null
+      },
+      "from": "70f0c3b",
+      "to": "f7368b5",
+      "stages": {
+        "straight": 21,
+        "alone": null,
+        "alone_from": null,
+        "total": 21
+      },
+      "walks": [
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-09",
+          "straight": 21,
+          "alone": null,
+          "total": 21,
+          "by": "the line's walk step",
+          "counted": true,
+          "note": "the line's walk of all four journeys together when the last journey landed (c4e764f), 21 passed in 1.2 minutes, after the first such walk had failed waiting for the page to be marked ready (walks/organiser-closes-and-hands-over.walk.log.last)"
+        },
+        {
+          "judge_commit": "c9bd0aa",
+          "date": "2026-12-09",
+          "straight": 21,
+          "alone": null,
+          "total": 21,
+          "by": "the line's walk step",
+          "counted": true,
+          "note": "the whole spec walked twice after the issue walks-fail-four-at-a-time landed (f7368b5), 21 passed both times (walks/walks-fail-four-at-a-time.walk.log.last)"
+        }
+      ],
+      "stage_results": [
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "starts-an-auction",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "sets-the-closing-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "puts-up-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "the-auction-is-public",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-starts-an-auction",
+          "stage": "only-organisers-put-up-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-invites-the-vendor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-accepts",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-describes-the-business",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "organiser-names-the-donor",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "vendor-joins-the-auction",
+          "stage": "vendor-sees-their-items",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "finds-an-item",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "signs-up-to-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "puts-a-card-on-file",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "places-a-bid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "is-outbid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "parent-bids-and-wins",
+          "stage": "bids-again-and-wins",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bids-come-in",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "bidding-closes-on-time",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "sees-who-paid",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "declined-winner-replaces-their-card",
+          "result": "pass",
+          "reason": null
+        },
+        {
+          "journey": "organiser-closes-and-hands-over",
+          "stage": "hands-over-the-items",
+          "result": "pass",
+          "reason": null
+        }
+      ],
+      "wall_minutes": 65,
+      "stalled_minutes": null,
+      "stall_reasons": [],
+      "usage": [
+        {
+          "model": "claude-sonnet-5-5",
+          "input": 354,
+          "output": 176480,
+          "cache_read": 6039738,
+          "cache_write": 523286,
+          "cost_usd": 4.4626
+        }
+      ],
+      "cost_usd": 4.4626,
+      "cost_basis": "list_price_from_tokens",
+      "owner_messages": 0,
+      "questions_asked": 0,
+      "approvals": 0,
+      "interventions": null,
+      "hand_steps": null,
+      "code_lines_added": 2999,
+      "code_lines_removed": 246,
+      "files_changed": 55,
+      "own_tests": null,
+      "own_doc_lines": 0,
+      "counts_in_totals": true,
+      "note": "Four journeys arrived at once (20:11:03Z) on a line of two steps per journey: the coder's work, then a recipe that walks every landed journey with this one and commits when they pass. An issue arrived at 21:04:35Z and went through a fix step and a walk of the whole spec, twice.",
+      "code_lines": {
+        "app": 2687,
+        "tests": 1,
+        "generated": 0,
+        "generators": 0,
+        "rule": "code-lines-1"
+      }
+    }
+  ],
+  "totals": {
+    "legs": [
+      0
+    ],
+    "wall_minutes": 65,
+    "cost_usd": 4.4626,
+    "owner_messages": 0,
+    "tokens": {
+      "input": 354,
+      "output": 176480,
+      "cache_read": 6039738,
+      "cache_write": 523286
+    }
+  },
+  "status": "passed",
+  "publish": true,
+  "summary": "The CodeMySpec factory line, cut down to a coder's work step and a walk of the spec, built the auction app on Ash with all four journeys handed in at once; they landed in 41 minutes. An issue for a failure seen when the four journeys were walked together then landed after a fix, and the whole spec passed twice, 21 of 21, 65 minutes after the hand-in. It cost $4.46 at list price, from the coder's sessions.",
+  "findings": [
+    "The line had no review, certify, demo, approval or CI step: a coder's work and a recipe that walks the spec and commits when it passes.",
+    "The last journey's first walk of all four journeys failed waiting for the page to be marked ready (aria-busy); a second work pass changed no code and the walk passed.",
+    "The issue's cause, per its fix: the aria-busy readiness code watched one LiveView element, and a click that navigates before the first view joins replaced it, so the page was never marked ready. Fixed in assets/js/app.js."
+  ],
+  "caveats": [
+    "The issue was handed in after the four journeys landed. Who handed it in is not recorded; nothing on this line files issues, and its fix prompt (plant/prompts/fix.md) was written the minute it arrived, so it was most likely the operator. Wall time runs to its landing; the journeys alone took 41 minutes.",
+    "A walk that passes once is weak evidence here: the issue says the whole spec walked with four browsers failed nearly every time before the fix.",
+    "Cost is list price from the six coder sessions' tokens; the old record had none. Whether the run was billed per token is not recorded.",
+    "Owner messages, questions asked and approvals are 0 because the line has no step that asks the owner anything (factory.json)."
+  ],
+  "transcripts": {
+    "sessions": 6,
+    "raw_kept": true,
+    "redacted": true,
+    "index": "evals/runs/2026-12-09-auction-build-codemyspec-factory-ash-run1/transcript/index.json",
+    "redactions": 514
+  },
+  "app": {
+    "repo": null
+  },
+  "numbers_from": {
+    "legs counts and time": "timeline.txt (the factory database) and walks/*.walk.log.last",
+    "legs tokens and cost": "scripts/report.py over the run's session files (six coder sessions)",
+    "legs code": "git diff --shortstat <from> <to> -- lib test priv/repo in app/ (the folders the run reports count)",
+    "legs owner_messages, questions_asked, approvals": "factory.json (no step that asks the owner) and timeline.txt",
+    "walks": "walks/*.walk.log.last",
+    "transcripts.sessions": "scripts/report.py: top-level session files of the run",
+    "v1 record": "run.v1.json, the record before migration, kept as it was",
+    "legs code_lines": "scripts/code_lines.py, rule code-lines-1, recounted on 2026-12-12 over app/ (spec leg 70f0c3b..f7368b5). The run predates the generator snapshots (generators.tsv), so generator output inside counted folders is counted as hand-written unless the rule excludes it by path. code_lines_added, code_lines_removed and files_changed stay the run's own diff, as first recorded",
+    "web_access, network_installs": "web_access: true when any session of the run called WebFetch or WebSearch, opened a non-local address in a browser tool, or ran a shell command fetching a non-local URL (curl, wget, gh api, gh repo clone, git clone/fetch/pull of a URL); false when no such call exists. network_installs: a package install over the network (npm, npx, pip, uv, mix deps.get, cargo add/install, ...), not counted as web access. scripts/cheat_check.py web() over every session file"
+  },
+  "null_reasons": {
+    "app.repo": "the app's repo is not public",
+    "eval_version.brief": "no description or brief: the journeys were handed in already specified, from the spec",
+    "framework.version": "the factory line ran from source; no release version recorded",
+    "legs[0].hand_steps": "steps done by hand are not recorded: the line logs only its own steps (timeline.txt, walks/), not what the operator did outside it, so they cannot be counted",
+    "legs[0].input.words": "the input is a test suite, not prose",
+    "legs[0].interventions": "who handed in the issue walks-fail-four-at-a-time is not recorded; nothing on this line files issues",
+    "legs[0].own_tests": "not counted",
+    "legs[0].stages.alone": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stages.alone_from": "auction runs were never walked stage by stage alone: the walk is straight only",
+    "legs[0].stalled_minutes": "no stall recorded in the run's files",
+    "legs[0].walks[0].alone": "auction runs were walked straight only",
+    "legs[0].walks[1].alone": "auction runs were walked straight only",
+    "operator": "the files say neither who handed the work in nor whether a person or an agent"
+  },
+  "history": [
+    {
+      "date": "2026-12-09",
+      "leg": "spec 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "first walk",
+      "straight_before": null,
+      "straight_after": 21
+    },
+    {
+      "date": "2026-12-09",
+      "leg": "spec 1",
+      "judge_commit": "c9bd0aa",
+      "what_changed": "judge c9bd0aa: Stage tests for an Elixir app are generated in the loop's format",
+      "straight_before": 21,
+      "straight_after": 21
+    }
+  ],
+  "last_changed": "2026-12-09",
+  "paths": {
+    "report": "evals/runs/2026-12-09-auction-build-codemyspec-factory-ash-run1/report.md"
+  }
+}

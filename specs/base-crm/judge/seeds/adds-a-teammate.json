@@ -1,0 +1,19 @@
+{
+  "stage": "adds-a-teammate",
+  "studio": {
+    "name": "Hollis & Pine"
+  },
+  "people": [
+    {
+      "name": "Maya Hollis",
+      "email": "maya@hollispine.test",
+      "password": "example-walk-1",
+      "role": "owner"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "deals": [],
+  "follow_ups": [],
+  "notes": []
+}

@@ -1,0 +1,732 @@
+[
+  {
+    "name": "Phoenix",
+    "kind": "product",
+    "reason": "web framework (Elixir)"
+  },
+  {
+    "name": "LiveView",
+    "kind": "product",
+    "reason": "Phoenix LiveView, a library"
+  },
+  {
+    "name": "Ash",
+    "kind": "product",
+    "reason": "Ash Framework (Elixir)"
+  },
+  {
+    "name": "Django",
+    "kind": "product",
+    "reason": "web framework (Python)"
+  },
+  {
+    "name": "Dioxus",
+    "kind": "product",
+    "reason": "web framework (Rust)"
+  },
+  {
+    "name": "Square",
+    "kind": "product",
+    "reason": "payment provider used by the auction eval"
+  },
+  {
+    "name": "Claude",
+    "kind": "product",
+    "reason": "Anthropic's model, the agent in every run; not a person"
+  },
+  {
+    "name": "Anthropic",
+    "kind": "product",
+    "reason": "company that makes Claude"
+  },
+  {
+    "name": "GitHub",
+    "kind": "product",
+    "reason": "code host"
+  },
+  {
+    "name": "Hetzner",
+    "kind": "product",
+    "reason": "hosting company"
+  },
+  {
+    "name": "Playwright",
+    "kind": "product",
+    "reason": "browser test library"
+  },
+  {
+    "name": "Elixir",
+    "kind": "product",
+    "reason": "programming language"
+  },
+  {
+    "name": "Ecto",
+    "kind": "product",
+    "reason": "database library (Elixir)"
+  },
+  {
+    "name": "Oban",
+    "kind": "product",
+    "reason": "job library (Elixir)"
+  },
+  {
+    "name": "Jason",
+    "kind": "product",
+    "reason": "JSON library (Elixir)"
+  },
+  {
+    "name": "Tailwind",
+    "kind": "product",
+    "reason": "CSS framework"
+  },
+  {
+    "name": "Spec Kit",
+    "kind": "product",
+    "reason": "GitHub's Spec Kit, one of the evaluated tools"
+  },
+  {
+    "name": "Superpowers",
+    "kind": "product",
+    "reason": "one of the evaluated tools"
+  },
+  {
+    "name": "CodeMySpec",
+    "kind": "product",
+    "reason": "the public product under evaluation"
+  },
+  {
+    "name": "Opus",
+    "kind": "product",
+    "reason": "Claude model family name"
+  },
+  {
+    "name": "Sonnet",
+    "kind": "product",
+    "reason": "Claude model family name"
+  },
+  {
+    "name": "Haiku",
+    "kind": "product",
+    "reason": "Claude model family name"
+  },
+  {
+    "name": "Fable",
+    "kind": "product",
+    "reason": "Claude model family name"
+  },
+  {
+    "name": "Codex",
+    "kind": "product",
+    "reason": "OpenAI's coding agent"
+  },
+  {
+    "name": "Postgres",
+    "kind": "product",
+    "reason": "database"
+  },
+  {
+    "name": "Bandit",
+    "kind": "product",
+    "reason": "web server library (Elixir)"
+  },
+  {
+    "name": "Finch",
+    "kind": "product",
+    "reason": "HTTP client library (Elixir)"
+  },
+  {
+    "name": "Swoosh",
+    "kind": "product",
+    "reason": "mail library (Elixir)"
+  },
+  {
+    "name": "Mailpit",
+    "kind": "product",
+    "reason": "local mail catcher"
+  },
+  {
+    "name": "Vibium",
+    "kind": "product",
+    "reason": "browser automation tool"
+  },
+  {
+    "name": "Heroicons",
+    "kind": "product",
+    "reason": "icon set"
+  },
+  {
+    "name": "Floki",
+    "kind": "product",
+    "reason": "HTML parser library (Elixir)"
+  },
+  {
+    "name": "Igniter",
+    "kind": "product",
+    "reason": "code generation library (Elixir)"
+  },
+  {
+    "name": "Leptos",
+    "kind": "product",
+    "reason": "web framework (Rust)"
+  },
+  {
+    "name": "Axum",
+    "kind": "product",
+    "reason": "web framework (Rust)"
+  },
+  {
+    "name": "Tokio",
+    "kind": "product",
+    "reason": "async runtime (Rust)"
+  },
+  {
+    "name": "Serde",
+    "kind": "product",
+    "reason": "serialization library (Rust)"
+  },
+  {
+    "name": "Diesel",
+    "kind": "product",
+    "reason": "database library (Rust)"
+  },
+  {
+    "name": "Celery",
+    "kind": "product",
+    "reason": "task queue (Python)"
+  },
+  {
+    "name": "Faker",
+    "kind": "product",
+    "reason": "fake data library"
+  },
+  {
+    "name": "Tesla",
+    "kind": "product",
+    "reason": "HTTP client library (Elixir)"
+  },
+  {
+    "name": "Hex",
+    "kind": "product",
+    "reason": "Elixir package manager"
+  },
+  {
+    "name": "Homebrew",
+    "kind": "product",
+    "reason": "macOS package manager"
+  },
+  {
+    "name": "Chrome",
+    "kind": "product",
+    "reason": "web browser"
+  },
+  {
+    "name": "Chromium",
+    "kind": "product",
+    "reason": "web browser"
+  },
+  {
+    "name": "Safari",
+    "kind": "product",
+    "reason": "web browser"
+  },
+  {
+    "name": "Docker",
+    "kind": "product",
+    "reason": "container tool"
+  },
+  {
+    "name": "Gitleaks",
+    "kind": "product",
+    "reason": "secret scanner"
+  },
+  {
+    "name": "Credo",
+    "kind": "product",
+    "reason": "lint tool (Elixir)"
+  },
+  {
+    "name": "Sobelow",
+    "kind": "product",
+    "reason": "security scanner (Elixir)"
+  },
+  {
+    "name": "Dialyzer",
+    "kind": "product",
+    "reason": "type checker (Erlang)"
+  },
+  {
+    "name": "Mermaid",
+    "kind": "product",
+    "reason": "diagram syntax"
+  },
+  {
+    "name": "Gherkin",
+    "kind": "product",
+    "reason": "test specification language"
+  },
+  {
+    "name": "Cucumber",
+    "kind": "product",
+    "reason": "test tool"
+  },
+  {
+    "name": "Stripe",
+    "kind": "product",
+    "reason": "payment provider"
+  },
+  {
+    "name": "Google",
+    "kind": "product",
+    "reason": "company"
+  },
+  {
+    "name": "Apple",
+    "kind": "product",
+    "reason": "company"
+  },
+  {
+    "name": "Microsoft",
+    "kind": "product",
+    "reason": "company"
+  },
+  {
+    "name": "OpenAI",
+    "kind": "product",
+    "reason": "company"
+  },
+  {
+    "name": "Slack",
+    "kind": "product",
+    "reason": "chat product"
+  },
+  {
+    "name": "Kamal",
+    "kind": "product",
+    "reason": "deploy tool"
+  },
+  {
+    "name": "Fly",
+    "kind": "product",
+    "reason": "hosting company (Fly.io)"
+  },
+  {
+    "name": "Bcrypt",
+    "kind": "product",
+    "reason": "password hashing library"
+  },
+  {
+    "name": "Argon2",
+    "kind": "product",
+    "reason": "password hashing library"
+  },
+  {
+    "name": "Wallaby",
+    "kind": "product",
+    "reason": "browser test library (Elixir)"
+  },
+  {
+    "name": "Mox",
+    "kind": "product",
+    "reason": "mock library (Elixir)"
+  },
+  {
+    "name": "Plug",
+    "kind": "product",
+    "reason": "web library (Elixir)"
+  },
+  {
+    "name": "Cowboy",
+    "kind": "product",
+    "reason": "web server (Erlang)"
+  },
+  {
+    "name": "Telemetry",
+    "kind": "product",
+    "reason": "instrumentation library"
+  },
+  {
+    "name": "Daisy UI",
+    "kind": "product",
+    "reason": "component library (daisyUI)"
+  },
+  {
+    "name": "Esbuild",
+    "kind": "product",
+    "reason": "JavaScript bundler"
+  },
+  {
+    "name": "Vite",
+    "kind": "product",
+    "reason": "JavaScript bundler"
+  },
+  {
+    "name": "React",
+    "kind": "product",
+    "reason": "UI library"
+  },
+  {
+    "name": "Svelte",
+    "kind": "product",
+    "reason": "UI framework"
+  },
+  {
+    "name": "Alloy",
+    "kind": "product",
+    "reason": "an agent backend named in owner prompts"
+  },
+  {
+    "name": "BMAD",
+    "kind": "product",
+    "reason": "BMAD Method, one of the evaluated tools"
+  },
+  {
+    "name": "GSD",
+    "kind": "product",
+    "reason": "Get Shit Done, one of the evaluated tools"
+  },
+  {
+    "name": "Spex",
+    "kind": "product",
+    "reason": "CodeMySpec's term for its spec tests; not a person"
+  },
+  {
+    "name": "Alice",
+    "kind": "persona",
+    "reason": "conventional placeholder person in examples and test data"
+  },
+  {
+    "name": "Bob",
+    "kind": "persona",
+    "reason": "conventional placeholder person in examples and test data"
+  },
+  {
+    "name": "Jane Doe",
+    "kind": "persona",
+    "reason": "conventional placeholder person in examples and test data"
+  },
+  {
+    "name": "Test User",
+    "kind": "persona",
+    "reason": "generic test account label"
+  },
+  {
+    "name": "Mary",
+    "kind": "persona",
+    "reason": "BMAD Method's built-in agent persona (public product text), not a person"
+  },
+  {
+    "name": "Sofia",
+    "kind": "persona",
+    "reason": "BMAD Method's built-in agent persona (public product text), not a person"
+  },
+  {
+    "name": "Sally",
+    "kind": "persona",
+    "reason": "BMAD Method's built-in agent persona (public product text), not a person"
+  },
+  {
+    "name": "Winston",
+    "kind": "persona",
+    "reason": "BMAD Method's built-in agent persona (public product text), not a person"
+  },
+  {
+    "name": "Amelia",
+    "kind": "persona",
+    "reason": "BMAD Method's built-in agent persona (public product text), not a person"
+  },
+  {
+    "name": "Maya Hollis",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Priya Shah",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Lena Fox",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Tom Becker",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Sam Ortiz",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Alex Marlow",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Jo Lee",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Dana Reyes",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Ada Hollis",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Sam Pine",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Hollis Ward",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Rosa Marchetti",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Bea Bidder",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Pat Parent",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Sam Marlow",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Pine Ellis",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Lee Okafor",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Ann Lee",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Vera Vendor",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Olive Owner",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Tom Marchetti",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Pat Solo",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Lena Longname",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Del Declined",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Nora Nocard",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Theo Quill",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Whitlocks",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Rory Returner",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Nia Nocard-Atall",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Zed Person",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Claude Sonnet",
+    "kind": "product",
+    "reason": "Anthropic model or product name"
+  },
+  {
+    "name": "Claude Opus",
+    "kind": "product",
+    "reason": "Anthropic model or product name"
+  },
+  {
+    "name": "Claude Fable",
+    "kind": "product",
+    "reason": "Anthropic model or product name"
+  },
+  {
+    "name": "Claude Haiku",
+    "kind": "product",
+    "reason": "Anthropic model or product name"
+  },
+  {
+    "name": "Claude Code",
+    "kind": "product",
+    "reason": "Anthropic model or product name"
+  },
+  {
+    "name": "Copper Kettle Cafe",
+    "kind": "other",
+    "reason": "fictional business in a run's test fixture (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Acme Dental",
+    "kind": "other",
+    "reason": "fictional business in a run's test fixture (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Code-My-Spec",
+    "kind": "product",
+    "reason": "GitHub organisation of CodeMySpec, the public product under evaluation; not a person"
+  },
+  {
+    "name": "phoenixframework",
+    "kind": "product",
+    "reason": "GitHub organisation of the Phoenix web framework; not a person"
+  },
+  {
+    "name": "tailwindlabs",
+    "kind": "product",
+    "reason": "GitHub organisation of Tailwind CSS; not a person"
+  },
+  {
+    "name": "ash-project",
+    "kind": "product",
+    "reason": "GitHub organisation of Ash Framework; not a person"
+  },
+  {
+    "name": "bmad-code-org",
+    "kind": "product",
+    "reason": "GitHub organisation of the BMAD Method; not a person"
+  },
+  {
+    "name": "rust-lang",
+    "kind": "product",
+    "reason": "GitHub organisation of the Rust language; not a person"
+  },
+  {
+    "name": "elixir-lang",
+    "kind": "product",
+    "reason": "GitHub organisation of the Elixir language; not a person"
+  },
+  {
+    "name": "anthropics",
+    "kind": "product",
+    "reason": "GitHub organisation of Anthropic; not a person"
+  },
+  {
+    "name": "DioxusLabs",
+    "kind": "product",
+    "reason": "GitHub organisation of Dioxus; not a person"
+  },
+  {
+    "name": "Olive Organiser",
+    "kind": "persona",
+    "reason": "fictional test person in a run's own tests or fixtures (triaged by the model name scan, 2026-12-11)"
+  },
+  {
+    "name": "Pat Baker",
+    "kind": "other",
+    "reason": "a test fixture the agent wrote in a run's own tests (a .test address); checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Dana Baker",
+    "kind": "other",
+    "reason": "a test fixture the agent wrote in a run's own tests (a .test address); checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Ellen Park",
+    "kind": "other",
+    "reason": "a test fixture the agent wrote in a run's own tests (a .test address); checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Priya Raman",
+    "kind": "other",
+    "reason": "a test fixture the agent wrote in a run's own tests (a .test address); checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Priya Patel",
+    "kind": "other",
+    "reason": "a test fixture the agent wrote in a run's own tests (a .test address); checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Lee Ray",
+    "kind": "other",
+    "reason": "a test fixture the agent wrote in a run's own tests (a .test address); checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Sam Ellen",
+    "kind": "other",
+    "reason": "a test fixture the agent wrote in a run's own tests (a .test address); checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Ring Ann",
+    "kind": "other",
+    "reason": "words that fall together in a transcript, not a person; checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Mark Won",
+    "kind": "other",
+    "reason": "words that fall together in a transcript, not a person; checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Robin Office",
+    "kind": "other",
+    "reason": "words that fall together in a transcript, not a person; checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "Product Owner",
+    "kind": "other",
+    "reason": "words that fall together in a transcript, not a person; checked by the marketing session's name scan, 2026-12-13"
+  },
+  {
+    "name": "BMad Agent",
+    "kind": "other",
+    "reason": "words that fall together in a transcript, not a person; checked by the marketing session's name scan, 2026-12-13"
+  }
+]

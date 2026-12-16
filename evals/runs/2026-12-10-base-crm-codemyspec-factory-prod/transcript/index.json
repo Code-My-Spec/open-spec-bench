@@ -1,0 +1,305 @@
+{
+ "run": "2026-12-10-base-crm-codemyspec-factory-prod",
+ "sessions": [
+  {
+   "session": "s01",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 25,
+   "events": 91,
+   "bytes": 134129,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s01/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s01.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 53,
+     "t": 9464.1
+    }
+   ]
+  },
+  {
+   "session": "s02",
+   "label": "build",
+   "date": "2026-12-10",
+   "turns": 24,
+   "events": 78,
+   "bytes": 99920,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s02/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s02.jsonl",
+   "legs": [
+    "brief 1",
+    "spec 1"
+   ],
+   "leg_starts": [
+    {
+     "leg": "brief 1",
+     "event": 0,
+     "t": 0.0
+    },
+    {
+     "leg": "spec 1",
+     "event": 75,
+     "t": 9541.7
+    }
+   ]
+  },
+  {
+   "session": "s03",
+   "label": "build",
+   "date": "2026-12-10",
+   "turns": 15,
+   "events": 55,
+   "bytes": 83206,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s03/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s03.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s04",
+   "label": "build",
+   "date": "2026-12-10",
+   "turns": 23,
+   "events": 77,
+   "bytes": 122551,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s04/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s04.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s05",
+   "label": "build",
+   "date": "2026-12-10",
+   "turns": 3,
+   "events": 13,
+   "bytes": 21990,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s05/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s05.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s06",
+   "label": "build",
+   "date": "2026-12-10",
+   "turns": 5,
+   "events": 17,
+   "bytes": 20253,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s06/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s06.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s07",
+   "label": "build",
+   "date": "2026-12-10",
+   "turns": 4,
+   "events": 14,
+   "bytes": 24379,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s07/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s07.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s08",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 17,
+   "events": 63,
+   "bytes": 92684,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s08/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s08.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s09",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 23,
+   "events": 85,
+   "bytes": 102797,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s09/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s09.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s10",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 4,
+   "events": 14,
+   "bytes": 36989,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s10/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s10.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s11",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 12,
+   "events": 40,
+   "bytes": 68420,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s11/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s11.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s12",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 13,
+   "events": 43,
+   "bytes": 76384,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s12/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s12.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s13",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 2,
+   "events": 8,
+   "bytes": 20273,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s13/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s13.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s14",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 12,
+   "events": 44,
+   "bytes": 73436,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s14/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s14.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s15",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 31,
+   "events": 111,
+   "bytes": 145722,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s15/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s15.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s16",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 2,
+   "events": 10,
+   "bytes": 23489,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s16/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s16.jsonl",
+   "leg": "brief 1"
+  },
+  {
+   "session": "s17",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 83,
+   "events": 261,
+   "bytes": 336054,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s17/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s17.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s18",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 121,
+   "events": 379,
+   "bytes": 498465,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s18/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s18.jsonl",
+   "leg": "spec 1"
+  },
+  {
+   "session": "s19",
+   "label": "main",
+   "date": "2026-12-10",
+   "turns": 3,
+   "events": 13,
+   "bytes": 17621,
+   "chunks": [
+    "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s19/0001.jsonl"
+   ],
+   "whole": "transcripts/2026-12-10-base-crm-codemyspec-factory-prod/s19.jsonl",
+   "leg": "spec 1"
+  }
+ ],
+ "stats": {
+  "sessions": 19,
+  "chunks": 19,
+  "rendered_bytes": 1998762,
+  "cut": 0,
+  "redactions": {
+   "app_path": 122,
+   "assignment": 98,
+   "copy_id": 80,
+   "dom_id": 7,
+   "email": 4,
+   "env_line": 1,
+   "fixture_secret": 107,
+   "high_entropy": 7,
+   "identity": 40,
+   "jwt": 1,
+   "path": 694,
+   "project": 11,
+   "token_prefix": 2,
+   "url_query": 1,
+   "uuid": 13
+  }
+ }
+}
